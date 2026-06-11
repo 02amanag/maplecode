@@ -29,10 +29,10 @@ export default function WhatsAppWidget() {
             initial={{ opacity: 0, x: 8 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 8 }}
-            className="absolute right-16 top-1/2 -translate-y-1/2 bg-white text-midnight text-sm font-medium px-4 py-2 rounded-xl shadow-xl whitespace-nowrap"
+            className="absolute right-16 top-1/2 -translate-y-1/2 bg-ink text-paper text-sm font-medium px-4 py-2 rounded-xl shadow-xl whitespace-nowrap"
           >
             Chat with us!
-            <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1 w-2 h-2 bg-white rotate-45" />
+            <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1 w-2 h-2 bg-ink rotate-45" />
           </motion.div>
         )}
       </AnimatePresence>

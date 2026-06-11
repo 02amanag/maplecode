@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Inter, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WhatsAppWidget from "@/components/ui/WhatsAppWidget";
+import SmoothScroll from "@/components/motion/SmoothScroll";
+import PageTransition from "@/components/motion/PageTransition";
 import Script from "next/script";
 
-const plusJakarta = Plus_Jakarta_Sans({
+const spaceGrotesk = Space_Grotesk({
   variable: "--font-heading",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
@@ -29,13 +31,24 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Seasia Infotech — AI-Native Engineering for Enterprise Transformation",
-    template: "%s | Seasia Infotech",
+    default: "Maplecode — AI-Native Engineering for Enterprise Transformation",
+    template: "%s | Maplecode",
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon_io/favicon.ico", sizes: "any" },
+    ],
+    apple: "/favicon_io/apple-touch-icon.png",
+    other: [
+      { rel: "icon", url: "/favicon_io/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
+      { rel: "icon", url: "/favicon_io/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
+    ],
   },
   description:
-    "Seasia Infotech is a global IT services company with 25+ years of experience delivering AI-native engineering, cloud modernization, cybersecurity, and digital transformation for enterprises across 50+ countries.",
+    "Maplecode is a global IT services company with 25+ years of experience delivering AI-native engineering, cloud modernization, cybersecurity, and digital transformation for enterprises across 20+ countries.",
   keywords: [
-    "Seasia Infotech",
+    "Maplecode",
     "AI Engineering",
     "Enterprise Software",
     "Cloud Services",
@@ -46,15 +59,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.seasiainfotech.com",
-    siteName: "Seasia Infotech",
-    title: "Seasia Infotech — AI-Native Engineering for Enterprise Transformation",
+    url: "https://www.maplecode.com",
+    siteName: "Maplecode",
+    title: "Maplecode — AI-Native Engineering for Enterprise Transformation",
     description:
-      "Global IT services company with 25+ years of experience. 500+ clients, 1200+ engineers, 50+ countries.",
+      "Global IT services company with 25+ years of experience. 600+ clients, 500+ employees, 20+ countries.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Seasia Infotech — AI-Native Engineering",
+    title: "Maplecode — AI-Native Engineering",
     description:
       "Global IT services company with 25+ years of experience delivering enterprise transformation.",
   },
@@ -72,7 +85,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         {/* Google Tag Manager */}
@@ -99,10 +112,39 @@ export default function RootLayout({
           />
         </noscript>
 
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        {/* Global gradient used by stroke="url(#brandGrad)" icons */}
+        <svg width="0" height="0" className="absolute" aria-hidden focusable="false">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#337BFF" />
+              <stop offset="100%" stopColor="#06B6D4" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <SmoothScroll>
+          <Header />
+          <main className="flex-1">
+            <PageTransition>{children}</PageTransition>
+          </main>
+          <Footer />
+        </SmoothScroll>
         <WhatsAppWidget />
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Maplecode",
+              url: "https://www.maplecode.com",
+              description:
+                "Global IT services company delivering AI-native engineering, cloud modernization, cybersecurity and digital transformation.",
+              foundingDate: "1998",
+            }),
+          }}
+        />
       </body>
     </html>
   );

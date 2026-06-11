@@ -1,25 +1,29 @@
-import HeroSection from "@/components/home/HeroSection";
-import PainPointsSection from "@/components/home/PainPointsSection";
-import GovernanceSection from "@/components/home/GovernanceSection";
-import ServicesSection from "@/components/home/ServicesSection";
-import IndustriesSection from "@/components/home/IndustriesSection";
-import StatsSection from "@/components/home/StatsSection";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
-import PartnersSection from "@/components/home/PartnersSection";
-import { CTABanner } from "@/components/ui/Components";
+import Hero from "@/components/home/Hero";
+import LogoStrip from "@/components/home/LogoStrip";
+import HomeStats from "@/components/home/HomeStats";
+import Services from "@/components/home/Services";
+import TechStrip from "@/components/home/TechStrip";
+import WhySeasia from "@/components/home/WhySeasia";
+import Governance from "@/components/home/Governance";
+import Industries from "@/components/home/Industries";
+import FeaturedWork from "@/components/home/FeaturedWork";
+import ClientVoices from "@/components/home/ClientVoices";
+import CTASection from "@/components/ui/CTASection";
 
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
-      <PainPointsSection />
-      <GovernanceSection />
-      <ServicesSection />
-      <IndustriesSection />
-      <StatsSection />
-      <TestimonialsSection />
-      <PartnersSection />
-      <CTABanner />
+      <Hero />
+      <LogoStrip />
+      <HomeStats />
+      <Services />
+      <TechStrip />
+      <WhySeasia />
+      <Governance />
+      <Industries />
+      <FeaturedWork />
+      <ClientVoices />
+      <CTASection />
     </>
   );
 }

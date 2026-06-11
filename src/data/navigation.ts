@@ -187,11 +187,11 @@ export const navigation: NavItem[] = [
       {
         title: "Insights & More",
         items: [
-          { label: "Blog", href: "/blog" },
+          { label: "Tech Partnership", href: "/partnership" },
           { label: "News", href: "/news" },
+          { label: "Blog", href: "/blog" },
           { label: "Thought Leadership", href: "/thought-leadership" },
-          { label: "Testimonials", href: "/testimonials" },
-          { label: "Partnerships", href: "/partnership" },
+          { label: "Client Testimonial", href: "/testimonials" },
         ],
       },
     ],
@@ -251,19 +251,34 @@ export const footerNavigation = {
   ],
   offices: [
     {
-      city: "Mohali, India",
-      address: "E-320, Industrial Area, Phase 8B, Mohali, Punjab 160059",
-      phone: "+91-172-5088522",
+      city: "🇦🇺 Australia",
+      address: "Suite 4004, 11 Hassal St Parramatta, NSW 2150",
+      phone: "",
     },
     {
-      city: "California, USA",
-      address: "355 S Lemon Ave #1400, Walnut, CA 91789",
+      city: "🇦🇪 UAE",
+      address: "Meydan Grandstand, 6th Floor, NAD Ai Sheba, Dubai, U.A.E",
+      phone: "+971-50-362-3498",
+    },
+    {
+      city: "🇬🇧 United Kingdom",
+      address: "97 Hackney Rd London E2 BET",
+      phone: "",
+    },
+    {
+      city: "🇨🇦 Canada",
+      address: "17010, 103 Ave NW, Edmonton, AB T5S 1K7",
+      phone: "",
+    },
+    {
+      city: "🇺🇸 United States",
+      address: "5858 Horton Street, Suite 101 Emeryville, CA 94608",
       phone: "+1-909-503-4535",
     },
     {
-      city: "Dubai, UAE",
-      address: "Office 2401, JBC 5, JLT, Dubai",
-      phone: "+971-50-362-3498",
+      city: "🇮🇳 India (Development Office)",
+      address: "C-136, Industrial Area, Phase 8, Chandigarh, 160071",
+      phone: "+91-172-5088522",
     },
   ],
   social: [

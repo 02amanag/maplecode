@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1979_528)">
+<path fillRule="evenodd" clip-rule="evenodd" d="M11.9797 17.8658C17.2894 25.104 22.4858 15.8454 22.4781 10.2777C22.4691 3.69482 15.7969 0.015625 11.9754 0.015625C5.8416 0.015625 0 5.08502 0 12.021C0 19.7304 6.696 24.0008 11.9754 24.0008C10.7807 23.8288 6.7995 22.9757 6.74595 13.8057C6.70997 7.60367 8.76915 5.12582 11.9667 6.21587C12.0383 6.24243 15.4938 7.60555 15.4938 12.0585C15.4938 16.4925 11.9797 17.8658 11.9797 17.8658Z" fill="url(#paint0_linear_1979_528)"/>
+<path fillRule="evenodd" clip-rule="evenodd" d="M11.9734 6.21017C8.46494 5.00089 4.16699 7.89257 4.16699 13.6845C4.16699 23.1417 11.1751 24 12.0246 24C18.1584 24 24 18.9306 24 11.9946C24 4.28522 17.304 0.0148694 12.0246 0.0148694C13.4868 -0.187631 19.9057 1.59737 19.9057 10.3704C19.9057 16.0916 15.1128 19.2062 11.9955 17.8754C11.9239 17.8488 8.46839 16.4857 8.46839 12.0327C8.46839 7.59872 11.9734 6.21017 11.9734 6.21017Z" fill="url(#paint1_linear_1979_528)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1979_528" x1="3.54941" y1="3.55023" x2="20.4549" y2="20.4611" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1979_528" x1="20.4573" y1="20.458" x2="3.55177" y2="3.5486" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<clipPath id="clip0_1979_528">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
