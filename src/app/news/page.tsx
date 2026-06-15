@@ -9,7 +9,7 @@ import { getNewsIndex } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "News",
-  description: "Press, announcements and recognition from Maplecode.",
+  description: "Press, announcements and recognition from Mapelcode.",
   alternates: { canonical: "/news" },
 };
 

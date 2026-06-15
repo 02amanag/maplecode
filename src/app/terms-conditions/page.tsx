@@ -6,7 +6,7 @@ import CTASection from "@/components/ui/CTASection";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Terms and conditions for using Maplecode's website and services.",
+  description: "Terms and conditions for using Mapelcode's website and services.",
   alternates: { canonical: "/terms-conditions" },
 };
 
@@ -34,18 +34,18 @@ export default function TermsConditionsPage() {
 
           <Reveal delay={0.05} className="mt-10">
             <h2 className="mb-4 text-[length:var(--text-h2)] font-medium leading-tight tracking-tight text-ink">
-              Welcome to Maplecode
+              Welcome to Mapelcode
             </h2>
             <p className="mb-2 leading-relaxed text-ink-soft">
-              These terms and conditions outline the rules and regulations for the use of Maplecode
+              These terms and conditions outline the rules and regulations for the use of Mapelcode
               Infotech's Website, located at{" "}
-              <a href="https://www.maplecode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-                https://www.maplecode.com/
+              <a href="https://www.mapelcode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                https://www.mapelcode.com/
               </a>.
             </p>
             <p className="mb-2 leading-relaxed text-ink-soft">
               By accessing this Website, we assume you accept these Terms and Conditions in full.
-              Do not continue to use Maplecode if you do not agree to all the terms and
+              Do not continue to use Mapelcode if you do not agree to all the terms and
               conditions stated on this page.
             </p>
           </Reveal>
@@ -58,7 +58,7 @@ export default function TermsConditionsPage() {
             </p>
             <ul className="mb-3 list-disc space-y-1 pl-6 text-ink-soft">
               <li><span className="font-bold">&ldquo;Client&rdquo;, &ldquo;You&rdquo;, &ldquo;Your&rdquo;</span> refers to you, the person logging on to this website and compliant with the Company&rsquo;s terms and conditions.</li>
-              <li><span className="font-bold">&ldquo;The Company&rdquo;, &ldquo;Ourselves&rdquo;, &ldquo;We&rdquo;, &ldquo;Our&rdquo;, and &ldquo;Us&rdquo;</span> refers to Maplecode (Maplecode).</li>
+              <li><span className="font-bold">&ldquo;The Company&rdquo;, &ldquo;Ourselves&rdquo;, &ldquo;We&rdquo;, &ldquo;Our&rdquo;, and &ldquo;Us&rdquo;</span> refers to Mapelcode (Mapelcode).</li>
               <li><span className="font-bold">&ldquo;Party&rdquo;, &ldquo;Parties&rdquo;, or &ldquo;Us&rdquo;</span> refers to both the Client and ourselves.</li>
             </ul>
             <p className="leading-relaxed text-ink-soft">
@@ -72,7 +72,7 @@ export default function TermsConditionsPage() {
           <Reveal delay={0.06} className="mt-10">
             <h4 className="mb-4 text-lg font-bold text-ink">Cookies</h4>
             <p className="mb-2 leading-relaxed text-ink-soft">
-              Unless otherwise stated, Maplecode (Maplecode) and/or its licensors own the
+              Unless otherwise stated, Mapelcode (Mapelcode) and/or its licensors own the
               intellectual property rights for all material on this Website. All intellectual
               property rights are reserved.
             </p>
@@ -82,10 +82,10 @@ export default function TermsConditionsPage() {
             </p>
             <p className="mb-2 font-bold text-ink">You must not:</p>
             <ul className="mb-3 list-disc space-y-1 pl-6 text-ink-soft">
-              <li>Republish material from Maplecode</li>
-              <li>Sell, rent, or sub-license material from Maplecode</li>
-              <li>Reproduce, duplicate, or copy material from Maplecode</li>
-              <li>Redistribute content from Maplecode</li>
+              <li>Republish material from Mapelcode</li>
+              <li>Sell, rent, or sub-license material from Mapelcode</li>
+              <li>Reproduce, duplicate, or copy material from Mapelcode</li>
+              <li>Redistribute content from Mapelcode</li>
             </ul>
             <p className="leading-relaxed text-ink-soft">This Agreement shall begin on the date hereof.</p>
           </Reveal>
@@ -126,7 +126,7 @@ export default function TermsConditionsPage() {
               <li>Any other appropriate description of our Website.</li>
             </ul>
             <p className="font-bold text-ink">
-              No use of Maplecode&rsquo;s logo or other artwork will be allowed for linking without a trademark license agreement.
+              No use of Mapelcode&rsquo;s logo or other artwork will be allowed for linking without a trademark license agreement.
             </p>
           </Reveal>
 
@@ -221,15 +221,15 @@ export default function TermsConditionsPage() {
               <div className="flex items-center gap-2">
                 <span>📧</span>
                 <span className="font-semibold text-ink">Email:</span>
-                <a href="mailto:info@maplecode.com" className="text-accent underline underline-offset-2">
-                  info@maplecode.com
+                <a href="mailto:info@mapelcode.com" className="text-accent underline underline-offset-2">
+                  info@mapelcode.com
                 </a>
               </div>
               <div className="flex items-center gap-2">
                 <span>🌐</span>
                 <span className="font-semibold text-ink">Website:</span>
-                <a href="https://www.maplecode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-                  https://www.maplecode.com/
+                <a href="https://www.mapelcode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                  https://www.mapelcode.com/
                 </a>
               </div>
             </div>

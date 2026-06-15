@@ -10,7 +10,7 @@ export function generateStaticParams() {
 }
 
 function cleanTitle(raw: string, fallback: string) {
-  const t = raw.replace(/\s*[-|]\s*(Maplecode|Seasia(\s+Infotech)?)\s*$/i, "").trim();
+  const t = raw.replace(/\s*[-|]\s*(Mapelcode|Seasia(\s+Infotech)?)\s*$/i, "").trim();
   return t || fallback;
 }
 

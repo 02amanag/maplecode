@@ -2,14 +2,14 @@ import Link from "next/link";
 import { footerNavigation } from "@/data/navigation";
 import { socialIcons } from "@/components/ui/icons";
 
-function MaplecodeLogo({ className }: { className?: string }) {
+function MapelcodeLogo({ className }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 158 34"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="Maplecode"
+      aria-label="Mapelcode"
       role="img"
     >
       <path
@@ -26,7 +26,7 @@ function MaplecodeLogo({ className }: { className?: string }) {
         letterSpacing="-0.4"
         fill="currentColor"
       >
-        maplecode
+        mapelcode
       </text>
     </svg>
   );
@@ -46,8 +46,8 @@ export default function Footer() {
         {/* top: wordmark + nav */}
         <div className="grid gap-14 lg:grid-cols-[1.4fr_2fr]">
           <div>
-            <Link href="/" className="inline-flex items-center" aria-label="Maplecode home">
-              <MaplecodeLogo className="h-10 w-auto text-paper/85" />
+            <Link href="/" className="inline-flex items-center" aria-label="Mapelcode home">
+              <MapelcodeLogo className="h-10 w-auto text-paper/85" />
             </Link>
             <p className="mt-6 max-w-sm text-paper/60 leading-relaxed">
               AI-native engineering for enterprise transformation. 25+ years, 600+
@@ -115,7 +115,7 @@ export default function Footer() {
 
         {/* bottom row */}
         <div className="mt-16 flex flex-col gap-4 border-t border-paper/10 pt-8 text-sm text-paper/50 md:flex-row md:items-center md:justify-between">
-          <p>&copy; {year} Maplecode. All rights reserved.</p>
+          <p>&copy; {year} Mapelcode. All rights reserved.</p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             {footerNavigation.legal.map((link) => (
               <Link key={link.href} href={link.href} className="transition-colors hover:text-paper">
@@ -128,7 +128,7 @@ export default function Footer() {
 
       {/* oversized wordmark watermark */}
       <span className="pointer-events-none absolute -bottom-10 left-0 select-none px-4 font-heading text-[22vw] font-semibold leading-none text-paper/3">
-        Maplecode
+        Mapelcode
       </span>
     </footer>
   );

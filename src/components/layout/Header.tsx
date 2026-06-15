@@ -7,14 +7,14 @@ import { navigation, type NavItem } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "@/components/ui/icons";
 
-function MaplecodeLogo({ className }: { className?: string }) {
+function MapelcodeLogo({ className }: { className?: string }) {
   return (
     <svg
       viewBox="0 0 158 34"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="Maplecode"
+      aria-label="Mapelcode"
       role="img"
     >
       {/* Maple leaf */}
@@ -33,7 +33,7 @@ function MaplecodeLogo({ className }: { className?: string }) {
         letterSpacing="-0.4"
         fill="currentColor"
       >
-        maplecode
+        mapelcode
       </text>
     </svg>
   );
@@ -79,8 +79,8 @@ export default function Header() {
       >
         <nav className="container-wide">
           <div className="flex h-18 items-center justify-between lg:h-20">
-            <Link href="/" className="flex shrink-0 items-center" aria-label="Maplecode home">
-              <MaplecodeLogo className="h-8 w-auto md:h-9" />
+            <Link href="/" className="flex shrink-0 items-center" aria-label="Mapelcode home">
+              <MapelcodeLogo className="h-8 w-auto md:h-9" />
             </Link>
 
             {/* Desktop nav */}

@@ -34,7 +34,7 @@ const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; 
   testimonial: {
     eyebrow: "600+ happy clients",
     title: "Ready to join them?",
-    intro: "From early-stage startups to enterprise teams worldwide — see why 600+ clients trust Maplecode to ship what matters.",
+    intro: "From early-stage startups to enterprise teams worldwide — see why 600+ clients trust Mapelcode to ship what matters.",
     button: "Start your project",
   },
   blog: {

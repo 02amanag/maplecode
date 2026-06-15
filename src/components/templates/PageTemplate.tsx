@@ -20,7 +20,7 @@ const CTA_VARIANT: Record<string, CTAVariant> = {
 
 const toneCycle: SectionTone[] = ["paper", "muted", "paper", "tint"];
 const isBlogSection = (h?: string) =>
-  !!h && /engineering lab|from the (seasia|maplecode)|latest (insight|blog|article)|(seasia|maplecode) blog/i.test(h);
+  !!h && /engineering lab|from the (seasia|mapelcode)|latest (insight|blog|article)|(seasia|mapelcode) blog/i.test(h);
 
 export default function PageTemplate({ page }: { page: PageContent }) {
   const heroSrcs = [page.hero.image, page.hero.bgImage, page.ogImage].filter(

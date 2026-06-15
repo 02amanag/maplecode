@@ -10,7 +10,7 @@ import { getThoughtLeadershipIndex } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Thought Leadership",
   description:
-    "Perspectives from Maplecode's leaders and engineers on AI, modernization and the future of enterprise software.",
+    "Perspectives from Mapelcode's leaders and engineers on AI, modernization and the future of enterprise software.",
   alternates: { canonical: "/thought-leadership" },
 };
 

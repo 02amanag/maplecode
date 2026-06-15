@@ -25,7 +25,7 @@ export default function WhySeasia() {
     <section className="section bg-paper-2">
       <div className="container-wide">
         <SectionHeading
-          eyebrow="Why teams choose Maplecode"
+          eyebrow="Why teams choose Mapelcode"
           index="02"
           title={
             <>

@@ -20,7 +20,7 @@ const ReadMore = ({ light = false }: { light?: boolean }) => (
 
 export default function BlogTeaser({
   posts,
-  heading = "From the Maplecode Engineering Lab",
+  heading = "From the Mapelcode Engineering Lab",
   lead,
 }: {
   posts: BlogIndexEntry[];

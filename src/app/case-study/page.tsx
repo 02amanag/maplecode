@@ -4,7 +4,7 @@ import ListingPage from "@/components/templates/ListingPage";
 export const metadata: Metadata = {
   title: "Work & Case Studies",
   description:
-    "Products and platforms Maplecode has shipped — across healthcare, fintech, mobility, real estate, EdTech and more.",
+    "Products and platforms Mapelcode has shipped — across healthcare, fintech, mobility, real estate, EdTech and more.",
   alternates: { canonical: "/case-study" },
 };
 
