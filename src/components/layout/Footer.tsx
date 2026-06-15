@@ -53,6 +53,7 @@ export default function Footer() {
               AI-native engineering for enterprise transformation. 25+ years, 600+
               clients, delivered across 20+ countries.
             </p>
+            {footerNavigation.social.length > 0 && (
             <div className="mt-8 flex gap-3">
               {footerNavigation.social.map((s) => {
                 const Icon = socialIcons[s.icon];
@@ -70,6 +71,7 @@ export default function Footer() {
                 );
               })}
             </div>
+            )}
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">

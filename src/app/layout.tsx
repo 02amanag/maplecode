@@ -3,7 +3,6 @@ import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import WhatsAppWidget from "@/components/ui/WhatsAppWidget";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import PageTransition from "@/components/motion/PageTransition";
 import Script from "next/script";
@@ -129,8 +128,6 @@ export default function RootLayout({
           </main>
           <Footer />
         </SmoothScroll>
-        <WhatsAppWidget />
-
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

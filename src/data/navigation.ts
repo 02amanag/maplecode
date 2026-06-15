@@ -252,40 +252,29 @@ export const footerNavigation = {
   offices: [
     {
       city: "🇦🇺 Australia",
-      address: "Suite 4004, 11 Hassal St Parramatta, NSW 2150",
-      phone: "",
-    },
-    {
-      city: "🇦🇪 UAE",
-      address: "Meydan Grandstand, 6th Floor, NAD Ai Sheba, Dubai, U.A.E",
-      phone: "+971-50-362-3498",
-    },
-    {
-      city: "🇬🇧 United Kingdom",
-      address: "97 Hackney Rd London E2 BET",
+      address: "Suite 4010, 10 Hassal St Parramatta, NSW 2150",
       phone: "",
     },
     {
       city: "🇨🇦 Canada",
-      address: "17010, 103 Ave NW, Edmonton, AB T5S 1K7",
+      address: "17009, 102 Ave NW Edmonton, AB T5s 1K7",
+      phone: "",
+    },
+    {
+      city: "🇦🇪 UAE",
+      address: "Meydan Grandstand, 2nd Floor, NAD Ai Sheba, Dubai, U.A.E",
       phone: "",
     },
     {
       city: "🇺🇸 United States",
-      address: "5858 Horton Street, Suite 101 Emeryville, CA 94608",
-      phone: "+1-909-503-4535",
+      address: "5822 Horton Street, Suite 101 Emeryville, CA 94608",
+      phone: "",
     },
     {
-      city: "🇮🇳 India (Development Office)",
-      address: "C-136, Industrial Area, Phase 8, Chandigarh, 160071",
-      phone: "+91-172-5088522",
+      city: "🇬🇧 United Kingdom",
+      address: "67 Hackney Rd London E2 BET",
+      phone: "",
     },
   ],
-  social: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/company/seasiainfotech/", icon: "linkedin" },
-    { label: "Twitter", href: "https://twitter.com/SeasiaInfotech", icon: "twitter" },
-    { label: "Facebook", href: "https://www.facebook.com/SeasiaInfotech", icon: "facebook" },
-    { label: "Instagram", href: "https://www.instagram.com/seasiainfotech/", icon: "instagram" },
-    { label: "YouTube", href: "https://www.youtube.com/@SeasiaInfotech", icon: "youtube" },
-  ],
+  social: [] as { label: string; href: string; icon: string }[],
 };
