@@ -1,36 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { footerNavigation } from "@/data/navigation";
 import { socialIcons } from "@/components/ui/icons";
-
-function MapelcodeLogo({ className }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 158 34"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-label="Mapelcode"
-      role="img"
-    >
-      <path
-        d="M14 1.5L15.8 7.6L20.2 5.4L17.6 12.2L24.8 10.4L17.6 19.6L19.2 25L14 22.4L8.8 25L10.4 19.6L3.2 10.4L10.4 12.2L7.8 5.4L12.2 7.6Z"
-        fill="currentColor"
-      />
-      <line x1="14" y1="22.4" x2="14" y2="30.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
-      <text
-        x="31"
-        y="23.5"
-        fontFamily="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
-        fontSize="19.5"
-        fontWeight="500"
-        letterSpacing="-0.4"
-        fill="currentColor"
-      >
-        mapelcode
-      </text>
-    </svg>
-  );
-}
 
 const columns = [
   { title: "Services", links: footerNavigation.services },
@@ -46,8 +17,14 @@ export default function Footer() {
         {/* top: wordmark + nav */}
         <div className="grid gap-14 lg:grid-cols-[1.4fr_2fr]">
           <div>
-            <Link href="/" className="inline-flex items-center" aria-label="Mapelcode home">
-              <MapelcodeLogo className="h-10 w-auto text-paper/85" />
+            <Link href="/" className="inline-flex items-center" aria-label="Maple Code home">
+              <Image
+                src="/logo.png"
+                alt="Maple Code"
+                width={725}
+                height={381}
+                className="h-12 w-auto brightness-0 invert opacity-90"
+              />
             </Link>
             <p className="mt-6 max-w-sm text-paper/60 leading-relaxed">
               AI-native engineering for enterprise transformation. 25+ years, 600+

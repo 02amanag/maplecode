@@ -2,42 +2,11 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { navigation, type NavItem } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "@/components/ui/icons";
-
-function MapelcodeLogo({ className }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 158 34"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-label="Mapelcode"
-      role="img"
-    >
-      {/* Maple leaf */}
-      <path
-        d="M14 1.5L15.8 7.6L20.2 5.4L17.6 12.2L24.8 10.4L17.6 19.6L19.2 25L14 22.4L8.8 25L10.4 19.6L3.2 10.4L10.4 12.2L7.8 5.4L12.2 7.6Z"
-        fill="#337bff"
-      />
-      <line x1="14" y1="22.4" x2="14" y2="30.5" stroke="#337bff" strokeWidth="2.2" strokeLinecap="round" />
-      {/* Wordmark */}
-      <text
-        x="31"
-        y="23.5"
-        fontFamily="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
-        fontSize="19.5"
-        fontWeight="500"
-        letterSpacing="-0.4"
-        fill="currentColor"
-      >
-        mapelcode
-      </text>
-    </svg>
-  );
-}
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -80,7 +49,14 @@ export default function Header() {
         <nav className="container-wide">
           <div className="flex h-18 items-center justify-between lg:h-20">
             <Link href="/" className="flex shrink-0 items-center" aria-label="Mapelcode home">
-              <MapelcodeLogo className="h-8 w-auto md:h-9" />
+              <Image
+                src="/logo.png"
+                alt="Maple Code"
+                width={725}
+                height={381}
+                priority
+                className="h-10 w-auto md:h-12"
+              />
             </Link>
 
             {/* Desktop nav */}
