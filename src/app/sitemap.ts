@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAllPageSlugs, getAllBlogSlugs, getAllNewsSlugs } from "@/lib/content";
 
-const BASE = "https://www.mapelcode.com";
+const BASE = "https://www.maplecode.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

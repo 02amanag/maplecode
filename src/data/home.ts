@@ -140,25 +140,25 @@ export const homeIndustries: HomeIndustry[] = [
 
 export const homeTestimonials: Testimonial[] = [
   {
-    quote: "Mapelcode's AI team transformed our customer service operations. Their chatbot handles 78% of queries automatically and cut response time by 90%.",
+    quote: "Maplecode's AI team transformed our customer service operations. Their chatbot handles 78% of queries automatically and cut response time by 90%.",
     author: "Michael Chen",
     role: "CTO",
     company: "FinanceFlow Inc.",
   },
   {
-    quote: "Working with Mapelcode on our cloud migration was seamless. They moved our entire infrastructure to AWS with zero downtime. Truly impressive engineering.",
+    quote: "Working with Maplecode on our cloud migration was seamless. They moved our entire infrastructure to AWS with zero downtime. Truly impressive engineering.",
     author: "Sarah Johnson",
     role: "VP Engineering",
     company: "MedTech Solutions",
   },
   {
-    quote: "The mobile app Mapelcode developed exceeded every expectation. The UX is stunning and performance is flawless across all devices.",
+    quote: "The mobile app Maplecode developed exceeded every expectation. The UX is stunning and performance is flawless across all devices.",
     author: "Rajesh Patel",
     role: "Product Director",
     company: "RetailEdge",
   },
   {
-    quote: "Mapelcode's security team found critical vulnerabilities we didn't know existed. Their proactive approach gives us real peace of mind.",
+    quote: "Maplecode's security team found critical vulnerabilities we didn't know existed. Their proactive approach gives us real peace of mind.",
     author: "Amanda Torres",
     role: "CISO",
     company: "DataVault Corp",

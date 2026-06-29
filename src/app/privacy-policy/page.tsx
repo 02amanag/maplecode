@@ -6,7 +6,7 @@ import CTASection from "@/components/ui/CTASection";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy for Mapelcode — how we collect, use, and protect your personal information.",
+  description: "Privacy policy for Maplecode — how we collect, use, and protect your personal information.",
   alternates: { canonical: "/privacy-policy" },
 };
 
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
               Who We Are
             </h2>
             <p className="mb-2 leading-relaxed text-ink-soft">
-              Mapelcode Pvt. Ltd. is a global{" "}
+              Maplecode Pvt. Ltd. is a global{" "}
               <Link href="/software-development-services" className="text-accent underline underline-offset-2">
                 software development
               </Link>{" "}
@@ -56,8 +56,8 @@ export default function PrivacyPolicyPage() {
             <p className="leading-relaxed text-ink-soft">
               This Privacy Policy explains how we collect, use, share, and protect your personal
               information when you visit our website{" "}
-              <a href="https://www.mapelcode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-                https://www.mapelcode.com
+              <a href="https://www.maplecode.com" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                https://www.maplecode.com
               </a>{" "}
               or use our related services.
             </p>
@@ -69,7 +69,7 @@ export default function PrivacyPolicyPage() {
             <ul className="mb-4 list-disc space-y-1 pl-6 text-ink-soft">
               <li>Visitors to our website.</li>
               <li>Clients and potential clients engaging with our services.</li>
-              <li>Business partners, vendors, and affiliates interacting with Mapelcode</li>
+              <li>Business partners, vendors, and affiliates interacting with Maplecode</li>
             </ul>
             <p className="mb-2 font-bold text-ink-soft">This policy does not cover:</p>
             <ul className="mb-3 list-disc space-y-1 pl-6 text-ink-soft">
@@ -78,7 +78,7 @@ export default function PrivacyPolicyPage() {
               <li>Data collected under separate client or employment agreements.</li>
             </ul>
             <p className="leading-relaxed text-ink-soft">
-              Mapelcode operates globally, and your personal data may be processed and stored
+              Maplecode operates globally, and your personal data may be processed and stored
               in countries outside your own. We ensure that all cross-border data transfers comply
               with applicable data protection laws.
             </p>
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
 
             <h5 className="mb-2 font-bold text-ink">Sensitive Data</h5>
             <p className="leading-relaxed text-ink-soft">
-              Mapelcode does <strong>not</strong> collect sensitive personal data (e.g.,
+              Maplecode does <strong>not</strong> collect sensitive personal data (e.g.,
               financial, biometric, or health-related information) through its website.
             </p>
           </Reveal>
@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
               <li>Your consent</li>
               <li>Performance of a contract or pre-contractual steps</li>
               <li>Compliance with legal obligations</li>
-              <li>Legitimate interests pursued by Mapelcode</li>
+              <li>Legitimate interests pursued by Maplecode</li>
             </ul>
             <p className="mb-6 leading-relaxed text-ink-soft">
               You can opt out of marketing communications at any time by clicking the
@@ -149,7 +149,7 @@ export default function PrivacyPolicyPage() {
             <h4 className="mb-2 font-bold text-ink">How We Share / Disclose Your Personal Data</h4>
             <p className="mb-2 font-bold text-ink-soft">We may share your data with:</p>
             <ul className="mb-3 list-disc space-y-1 pl-6 text-ink-soft">
-              <li>Affiliates and subsidiaries within the Mapelcode Group</li>
+              <li>Affiliates and subsidiaries within the Maplecode Group</li>
               <li>Service providers assisting with hosting, analytics, email delivery, or customer support</li>
               <li>Business partners or marketing agencies involved in campaigns or referrals</li>
               <li>Legal or governmental authorities when required by law</li>
@@ -227,8 +227,8 @@ export default function PrivacyPolicyPage() {
             </ul>
             <p className="leading-relaxed text-ink-soft">
               To exercise these rights, please contact us at{" "}
-              <a href="mailto:info@mapelcode.com" className="text-accent underline underline-offset-2">
-                info@mapelcode.com
+              <a href="mailto:info@maplecode.com" className="text-accent underline underline-offset-2">
+                info@maplecode.com
               </a>. We will respond within applicable legal timeframes.
             </p>
           </Reveal>
@@ -250,8 +250,8 @@ export default function PrivacyPolicyPage() {
             <p className="mb-1 font-bold text-ink-soft">Data Protection Contact:</p>
             <p className="text-ink-soft">SEASIA LABS PVT LTD</p>
             <p className="text-ink-soft">C-136, Industrial Area, Phase 8, Mohali, Punjab, India – 160071</p>
-            <a href="mailto:info@mapelcode.com" className="text-accent underline underline-offset-2">
-              info@mapelcode.com
+            <a href="mailto:info@maplecode.com" className="text-accent underline underline-offset-2">
+              info@maplecode.com
             </a>
             <p className="mt-3 leading-relaxed text-ink-soft">
               For privacy-related inquiries or complaints, please reach out to us at the above
@@ -267,8 +267,8 @@ export default function PrivacyPolicyPage() {
             <p className="mb-3 leading-relaxed text-ink-soft">
               You may request information on how your data is collected, shared, and used, or
               request deletion by contacting us at{" "}
-              <a href="mailto:info@mapelcode.com" className="text-accent underline underline-offset-2">
-                info@mapelcode.com
+              <a href="mailto:info@maplecode.com" className="text-accent underline underline-offset-2">
+                info@maplecode.com
               </a>.
             </p>
             <p className="mb-2 font-bold text-ink-soft">Please also review our:</p>

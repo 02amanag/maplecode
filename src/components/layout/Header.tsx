@@ -48,7 +48,7 @@ export default function Header() {
       >
         <nav className="container-wide">
           <div className="flex h-18 items-center justify-between lg:h-20">
-            <Link href="/" className="flex shrink-0 items-center" aria-label="Mapelcode home">
+            <Link href="/" className="flex shrink-0 items-center" aria-label="Maplecode home">
               <Image
                 src="/logo.png"
                 alt="Maple Code"

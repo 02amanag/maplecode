@@ -13,7 +13,7 @@ import { formatDate } from "@/lib/format";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Engineering notes, AI deep-dives and industry perspectives from the Mapelcode team.",
+    "Engineering notes, AI deep-dives and industry perspectives from the Maplecode team.",
   alternates: { canonical: "/blog" },
 };
 
@@ -35,7 +35,7 @@ export default function BlogPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <h1 className="mt-6 max-w-3xl text-[length:var(--text-h1)] font-medium leading-[1.02] tracking-[-0.03em] text-ink">
-              From the Mapelcode engineering lab.
+              From the Maplecode engineering lab.
             </h1>
           </Reveal>
           <Reveal delay={0.16}>

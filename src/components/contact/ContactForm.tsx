@@ -117,7 +117,7 @@ export default function ContactForm() {
         </div>
         <h3 className="mt-6 text-2xl font-medium tracking-tight text-ink">Message received.</h3>
         <p className="mt-3 max-w-sm text-ink-soft">
-          Thanks, {values.name.split(" ")[0] || "there"}. A Mapelcode engineer will be in touch within one business day.
+          Thanks, {values.name.split(" ")[0] || "there"}. A Maplecode engineer will be in touch within one business day.
         </p>
         <button
           onClick={() => { setValues(empty); setNda(false); setSent(false); }}

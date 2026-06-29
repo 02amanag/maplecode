@@ -30,8 +30,8 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Mapelcode — AI-Native Engineering for Enterprise Transformation",
-    template: "%s | Mapelcode",
+    default: "Maplecode — AI-Native Engineering for Enterprise Transformation",
+    template: "%s | Maplecode",
   },
   icons: {
     icon: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     ],
   },
   description:
-    "Mapelcode is a global IT services company with 25+ years of experience delivering AI-native engineering, cloud modernization, cybersecurity, and digital transformation for enterprises across 20+ countries.",
+    "Maplecode is a global IT services company with 25+ years of experience delivering AI-native engineering, cloud modernization, cybersecurity, and digital transformation for enterprises across 20+ countries.",
   keywords: [
-    "Mapelcode",
+    "Maplecode",
     "AI Engineering",
     "Enterprise Software",
     "Cloud Services",
@@ -58,15 +58,15 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.mapelcode.com",
-    siteName: "Mapelcode",
-    title: "Mapelcode — AI-Native Engineering for Enterprise Transformation",
+    url: "https://www.maplecode.com",
+    siteName: "Maplecode",
+    title: "Maplecode — AI-Native Engineering for Enterprise Transformation",
     description:
       "Global IT services company with 25+ years of experience. 600+ clients, 500+ employees, 20+ countries.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mapelcode — AI-Native Engineering",
+    title: "Maplecode — AI-Native Engineering",
     description:
       "Global IT services company with 25+ years of experience delivering enterprise transformation.",
   },
@@ -134,8 +134,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Mapelcode",
-              url: "https://www.mapelcode.com",
+              name: "Maplecode",
+              url: "https://www.maplecode.com",
               description:
                 "Global IT services company delivering AI-native engineering, cloud modernization, cybersecurity and digital transformation.",
               foundingDate: "1998",

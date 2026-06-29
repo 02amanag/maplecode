@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/" },
-    sitemap: "https://www.mapelcode.com/sitemap.xml",
-    host: "https://www.mapelcode.com",
+    sitemap: "https://www.maplecode.com/sitemap.xml",
+    host: "https://www.maplecode.com",
   };
 }
