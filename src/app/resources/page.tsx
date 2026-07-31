@@ -8,15 +8,13 @@ import CTASection from "@/components/ui/CTASection";
 
 export const metadata: Metadata = {
   title: "Resources",
-  description:
-    "Insights, news, thought leadership, testimonials and partnerships from Maplecode.",
+  description: "Insights, news, testimonials and partnerships from Maplecode.",
   alternates: { canonical: "/resources" },
 };
 
 const resources = [
   { title: "Blog", href: "/blog", description: "Engineering notes, AI deep-dives and industry perspectives." },
   { title: "News", href: "/news", description: "Press, announcements and recognition." },
-  { title: "Thought Leadership", href: "/thought-leadership", description: "Perspectives on AI, modernization and enterprise software." },
   { title: "Testimonials", href: "/testimonials", description: "What clients say after shipping with us." },
   { title: "Partnerships", href: "/partnership", description: "Our technology alliances and certifications." },
   { title: "Case Studies", href: "/case-study", description: "Products and platforms we've shipped." },

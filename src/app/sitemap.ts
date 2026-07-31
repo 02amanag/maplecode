@@ -16,7 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources",
     "/blog",
     "/news",
-    "/thought-leadership",
     "/contact",
   ];
 

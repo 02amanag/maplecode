@@ -4,7 +4,6 @@ import path from "node:path";
 import { registry, registryBySlug } from "@/content/registry";
 import blogIndex from "@/content/blog-index.json";
 import newsIndex from "@/content/news-index.json";
-import thoughtLeadershipIndex from "@/content/thought-leadership-index.json";
 import type {
   PageContent,
   BlogPost,
@@ -77,20 +76,6 @@ export function getAllBlogSlugs(): string[] {
 
 export function getBlogPost(slug: string): BlogPost | null {
   const file = path.join(ROOT, "blog", `${slug}.json`);
-  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as BlogPost) : null;
-}
-
-/* ----------------------------- thought leadership ----------------------------- */
-export function getThoughtLeadershipIndex(): BlogIndexEntry[] {
-  return thoughtLeadershipIndex as BlogIndexEntry[];
-}
-
-export function getAllThoughtLeadershipSlugs(): string[] {
-  return (thoughtLeadershipIndex as BlogIndexEntry[]).map((e) => e.slug);
-}
-
-export function getThoughtLeadershipPost(slug: string): BlogPost | null {
-  const file = path.join(ROOT, "thought-leadership", `${slug}.json`);
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as BlogPost) : null;
 }
 
