@@ -2,16 +2,9 @@ import type { AssetImage } from "@/types/content";
 import type { Stat } from "@/components/ui/Stats";
 import type { Testimonial } from "@/components/ui/TestimonialSlider";
 
-const clientSlugs = [
-  "adani", "cisco", "drdo", "flipkart", "google", "harley", "itochu",
-  "mahindra", "microsoft", "orange", "samsung", "assurant", "drfirst",
-  "koodo", "vi", "swaraj", "target", "facebook", "galetti", "legalink",
-];
-
-export const clientLogos: AssetImage[] = clientSlugs.map((s) => ({
-  src: `/images/globaltrust/${s}.svg`,
-  alt: s.charAt(0).toUpperCase() + s.slice(1),
-}));
+// Only add a client logo here once Maplecode has delivered work for that client
+// and holds their permission to use the mark.
+export const clientLogos: AssetImage[] = [];
 
 const techStack: [string, string][] = [
   ["react-native", "React"],
@@ -42,12 +35,8 @@ export const techLogos: AssetImage[] = techStack.map(([slug, label]) => ({
   alt: label,
 }));
 
-export const homeStats: Stat[] = [
-  { value: 25, suffix: "+", label: "Years of experience" },
-  { value: 600, suffix: "+", label: "Global clients" },
-  { value: 500, suffix: "+", label: "Employees" },
-  { value: 20, suffix: "+", label: "Countries served" },
-];
+// TODO: fill in with Maplecode's own verifiable figures.
+export const homeStats: Stat[] = [];
 
 export const governanceMetrics = [
   { value: "92%", label: "Release confidence" },
@@ -67,52 +56,40 @@ export interface HomeService {
 
 export const homeServices: HomeService[] = [
   {
-    title: "AI & Cognitive Technology",
-    description: "AI consulting, ML, NLP, computer vision, generative & agentic AI — operationalized with governance.",
-    href: "/ai-cognitive-technology",
+    title: "AI Engineering",
+    description: "Retrieval systems, agent workflows and evaluation harnesses — built to survive production, not just demo well.",
+    href: "/ai-engineering",
     icon: "ai",
   },
   {
-    title: "Cloud Modernization",
-    description: "Migration, cloud-native apps, DevOps, platform engineering and multi-cloud strategy.",
-    href: "/cloud-modernization-services",
-    icon: "cloud",
-  },
-  {
-    title: "Enterprise Applications",
-    description: "Web, mobile, iOS, Android, cross-platform, API-first and microservices development.",
-    href: "/application-services",
+    title: "Custom Software Development",
+    description: "Product engineering in small senior teams, delivered in short cycles, handed over properly.",
+    href: "/custom-software-development",
     icon: "app",
   },
   {
-    title: "Cybersecurity",
-    description: "AI threat detection, CSPM, IAM, penetration testing and zero-trust architecture.",
-    href: "/cyber-security-services",
-    icon: "security",
+    title: "Cloud Modernization",
+    description: "Assessment, incremental cutover and the cost engineering that decides whether it was worth doing.",
+    href: "/cloud-modernization",
+    icon: "cloud",
   },
   {
-    title: "Data Analytics & BI",
-    description: "Big data, Power BI / Tableau, predictive analytics, data warehousing and DataOps.",
-    href: "/data-analytics-services",
+    title: "Data Platforms & Analytics",
+    description: "Pipelines and models people trust, tested like software and owned by the teams that depend on them.",
+    href: "/data-platforms",
     icon: "data",
   },
   {
-    title: "Digital Transformation",
-    description: "AI-driven RPA, BPM automation, document intelligence, IoT and system architecture.",
-    href: "/digital-transformation-services",
-    icon: "transform",
-  },
-  {
     title: "Quality Engineering",
-    description: "AI-powered testing, security testing and end-to-end quality assurance.",
-    href: "/quality-engineering-services",
+    description: "Test strategy and automation aimed at the failures that would actually cost you something.",
+    href: "/quality-engineering",
     icon: "quality",
   },
   {
-    title: "Managed IT Services",
-    description: "IT support, outsourcing, sustainable IT and full infrastructure management.",
-    href: "/managed-it-services",
-    icon: "managed",
+    title: "Security Engineering",
+    description: "Threat modelling and secure delivery built into how you ship, not audited afterwards.",
+    href: "/security-engineering",
+    icon: "security",
   },
 ];
 
@@ -122,51 +99,11 @@ export interface HomeIndustry {
   image?: string;
 }
 
-const I = "/images/industries";
 export const homeIndustries: HomeIndustry[] = [
-  { name: "Healthcare", href: "/healthcare-software-development", image: `${I}/healthcare.webp` },
-  { name: "BFSI", href: "/bfsi-software-development", image: `${I}/bfsi.webp` },
-  { name: "Fintech", href: "/fintech-software-development", image: `${I}/fintech.webp` },
-  { name: "Manufacturing", href: "/manufacturing-software-development", image: `${I}/manufacturing.webp` },
-  { name: "EdTech", href: "/education-software-development", image: `${I}/edtech.webp` },
-  { name: "Real Estate", href: "/real-estate-software-solutions", image: `${I}/realEstate.webp` },
-  { name: "Logistics", href: "/logistics-software-development", image: `${I}/logistics.webp` },
-  { name: "Telecom", href: "/telecom-software-development", image: `${I}/telecom.webp` },
-  { name: "Government", href: "/government-public-sector", image: `${I}/publicSector.webp` },
-  { name: "Electric Vehicle", href: "/electric-vehicle-software-development", image: `${I}/ev.webp` },
-  { name: "Communication & Media", href: "/communication-media-technology", image: `${I}/communication.webp` },
-  { name: "Retail & E-commerce", href: "/ecommerce-software-development" },
+  { name: "Healthcare", href: "/healthcare" },
+  { name: "Financial Services", href: "/financial-services" },
 ];
 
-export const homeTestimonials: Testimonial[] = [
-  {
-    quote: "Maplecode's AI team transformed our customer service operations. Their chatbot handles 78% of queries automatically and cut response time by 90%.",
-    author: "Michael Chen",
-    role: "CTO",
-    company: "FinanceFlow Inc.",
-  },
-  {
-    quote: "Working with Maplecode on our cloud migration was seamless. They moved our entire infrastructure to AWS with zero downtime. Truly impressive engineering.",
-    author: "Sarah Johnson",
-    role: "VP Engineering",
-    company: "MedTech Solutions",
-  },
-  {
-    quote: "The mobile app Maplecode developed exceeded every expectation. The UX is stunning and performance is flawless across all devices.",
-    author: "Rajesh Patel",
-    role: "Product Director",
-    company: "RetailEdge",
-  },
-  {
-    quote: "Maplecode's security team found critical vulnerabilities we didn't know existed. Their proactive approach gives us real peace of mind.",
-    author: "Amanda Torres",
-    role: "CISO",
-    company: "DataVault Corp",
-  },
-  {
-    quote: "From concept to deployment in four months. Their agile model and dedicated team delivered our enterprise platform ahead of schedule.",
-    author: "James Wilson",
-    role: "CEO",
-    company: "LogiTrack Systems",
-  },
-];
+// These were placeholder quotes from people who do not exist. Replace with real,
+// attributable testimonials or leave empty.
+export const homeTestimonials: Testimonial[] = [];

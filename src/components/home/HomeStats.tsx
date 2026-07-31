@@ -2,6 +2,7 @@ import StatsRow from "@/components/ui/Stats";
 import { homeStats } from "@/data/home";
 
 export default function HomeStats() {
+  if (homeStats.length === 0) return null;
   return (
     <section className="bg-ink-glow grain relative overflow-hidden">
       <div className="container-wide relative z-10 py-16 lg:py-20">

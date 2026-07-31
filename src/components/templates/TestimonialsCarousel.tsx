@@ -23,84 +23,9 @@ interface Slide {
   right: TextCard;
 }
 
-const slides: Slide[] = [
-  {
-    left: {
-      quote:
-        "It is when things don't go perfectly that you can tell the caliber of the team that you are working with; and this team they rose to the occasion to solve the challenges that came up.",
-      name: "AnnMarie Stephens",
-      role: "CEO at Precise Portions",
-      avatar: "https://assets.goodfirms.co/profile/thumb/4352-annmarie-stephens.jpg",
-      initials: "AS",
-    },
-    center: { name: "Simmi Walia", role: "CEO at Realesta", youtubeId: "x_gFSniaoZ4", avatar: "/thumbnails/Simmi-walia.png" },
-    right: {
-      quote:
-        "If Seasia Infotech wasn't helping me, the business would definitely not be where it is today. They have been able to implement every project that was asked of them to a very high standard.",
-      name: "Y. Chung",
-      role: "Founder, Online Estate Directory",
-      avatar: "/images/ychung.webp",
-      initials: "YC",
-    },
-  },
-  {
-    left: {
-      quote:
-        "The app helped us reach a larger customer base, resulting in an increase in their business. Exhibiting a high level of professionalism and punctuality throughout the project.",
-      name: "Mohamed El-Ayoubi",
-      role: "Director (Air Gifter)",
-      avatar: "/images/mohmad.png",
-      initials: "ME",
-    },
-    center: { name: "An Esteemed Client", role: "New York, USA", youtubeId: "pbH-kN5R4dg", avatar: "/thumbnails/client2.png" },
-    right: {
-      quote:
-        "Working with Seasia Infotech has been an incredible experience from start to finish. What began as a vision for a centralized real estate marketplace became a full reality.",
-      name: "Vish Walia",
-      role: "CEO at Realesta",
-      avatar: "https://assets.goodfirms.co/profile/thumb/d83ea06ea6c27a68d1bc752d77e019fb.jpg",
-      initials: "VW",
-    },
-  },
-  {
-    left: {
-      quote:
-        "Seasia understood how the app was supposed to behave and function. What really cemented the relationship were several visits to Seasia's offices in Chandigarh.",
-      name: "Gary Colins",
-      role: "Director, Drivermatics Limited",
-      avatar: "/images/gary-collins.png",
-      initials: "GC",
-    },
-    center: { name: "Mrs. Arshpreet Kaur", role: "Director, WELRM", youtubeId: "OICbuXJgdsg", avatar: "/thumbnails/client3.png" },
-    right: {
-      quote:
-        "I have access to a full resource package at the click of a button. After finishing beta testing, the launched app will likely attract up to 10,000 downloads.",
-      name: "Aemal Sayer",
-      role: "CEO, 24Geeks",
-      avatar: "/images/aemal-sayer.png",
-      initials: "AS",
-    },
-  },
-  {
-    left: {
-      quote:
-        "We noticed a significant increase in user engagement and registrations. The Seasia team delivered milestones on time, communicated transparently, and exceeded expectations.",
-      name: "Veena Kaul",
-      role: "VP, Dublin Technology Center",
-      avatar: "/images/veena-kaul.jpg",
-      initials: "VK",
-    },
-    center: { name: "Nigel Teags", role: "CEO - TrackNinja", youtubeId: "xttC2XMm3EE", avatar: "/thumbnails/client4.png" },
-    right: {
-      quote:
-        "Seasia Infotech's work resulted in increased user activity and interaction and high App Store ratings. The team delivered timely items, responded to needs quickly.",
-      name: "George Chrysochou",
-      role: "CEO, Sociobright Ltd",
-      avatar: "/images/george-chrysochou.jpg",
-      initials: "GC",
-    },
-  },
-];
+// Populate only with testimonials given to Maplecode directly, and only where the
+// client has agreed in writing to their name, likeness and video being published.
+const slides: Slide[] = [];
 
 function Avatar({ avatar, initials }: { avatar?: string; initials: string }) {
   if (avatar) {
@@ -212,6 +137,7 @@ export default function TestimonialsCarousel() {
   const next = () => setActive((i) => (i + 1) % slides.length);
 
   const slide = slides[active];
+  if (!slide) return null;
 
   return (
     <section className="relative bg-[#1B1B1B] py-16 sm:py-20">

@@ -11,7 +11,7 @@ import { testimonials } from "@/data/testimonials";
 export const metadata: Metadata = {
   title: "Testimonials",
   description:
-    "What clients say about working with Seasia Infotech — real reviews across AI, cloud, mobile, web and design engagements.",
+    "What clients say about working with Maplecode — reviews across AI, cloud, mobile, web and design engagements.",
   alternates: { canonical: "/testimonials" },
 };
 
@@ -43,6 +43,7 @@ export default function TestimonialsPage() {
       </section>
 
       {/* featured */}
+      {featured && (
       <section className="pb-12">
         <div className="container-wide">
           <Reveal>
@@ -86,8 +87,10 @@ export default function TestimonialsPage() {
           </Reveal>
         </div>
       </section>
+      )}
 
       {/* grid */}
+      {rest.length > 0 && (
       <section className="pb-24">
         <div className="container-wide">
           <Stagger className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -99,6 +102,20 @@ export default function TestimonialsPage() {
           </Stagger>
         </div>
       </section>
+      )}
+
+      {testimonials.length === 0 && (
+        <section className="pb-24">
+          <div className="container-wide">
+            <Reveal>
+              <p className="max-w-2xl text-lg leading-relaxed text-ink-soft">
+                We&rsquo;re collecting references from current engagements and will publish
+                them here once clients have signed off on their quotes.
+              </p>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       <CTASection />
     </>

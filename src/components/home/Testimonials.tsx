@@ -3,6 +3,7 @@ import TestimonialSlider from "@/components/ui/TestimonialSlider";
 import { homeTestimonials } from "@/data/home";
 
 export default function Testimonials() {
+  if (homeTestimonials.length === 0) return null;
   return (
     <section className="section">
       <div className="container-wide">

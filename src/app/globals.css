@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ============================================================
-   SEASIA INFOTECH — LIGHT EDITORIAL DESIGN SYSTEM
+   MAPLECODE — LIGHT EDITORIAL DESIGN SYSTEM
    Warm paper canvas · near-black ink · one disciplined accent
    Oversized fluid type · hairline rules · generous whitespace
    ============================================================ */
@@ -19,7 +19,9 @@
   --color-line: rgba(14, 14, 16, 0.10);       /* hairline rules / borders */
   --color-line-strong: rgba(14, 14, 16, 0.18);
 
-  /* --- Accent (Seasia brand blue) --- */
+  /* --- Accent --- */
+  /* TODO: #337BFF was carried over from the scraped source site. Replace the
+     accent ramp below with Maplecode's own brand colours. */
   --color-accent: #337BFF;         /* brand blue — links, CTA, focus */
   --color-accent-hover: #1E63E6;
   --color-accent-ink: #0B3FA8;     /* deep blue for text on tint */

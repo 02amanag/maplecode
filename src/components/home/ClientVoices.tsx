@@ -6,6 +6,7 @@ import { testimonials } from "@/data/testimonials";
 
 export default function ClientVoices() {
   const featured = testimonials.slice(0, 6);
+  if (featured.length === 0) return null;
   return (
     <section className="section">
       <div className="container-wide">

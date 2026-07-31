@@ -3,6 +3,7 @@ import Reveal from "@/components/motion/Reveal";
 import { clientLogos } from "@/data/home";
 
 export default function LogoStrip() {
+  if (clientLogos.length === 0) return null;
   return (
     <section className="section-tight border-y border-line">
       <div className="container-wide">

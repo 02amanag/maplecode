@@ -3,7 +3,7 @@ import LogoStrip from "@/components/home/LogoStrip";
 import HomeStats from "@/components/home/HomeStats";
 import Services from "@/components/home/Services";
 import TechStrip from "@/components/home/TechStrip";
-import WhySeasia from "@/components/home/WhySeasia";
+import WhyMaplecode from "@/components/home/WhyMaplecode";
 import Governance from "@/components/home/Governance";
 import Industries from "@/components/home/Industries";
 import FeaturedWork from "@/components/home/FeaturedWork";
@@ -18,7 +18,7 @@ export default function HomePage() {
       <HomeStats />
       <Services />
       <TechStrip />
-      <WhySeasia />
+      <WhyMaplecode />
       <Governance />
       <Industries />
       <FeaturedWork />

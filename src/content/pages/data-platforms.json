@@ -1,0 +1,99 @@
+{
+  "slug": "data-platforms",
+  "type": "service",
+  "title": "Data Platforms & Analytics",
+  "metaTitle": "Data Platform & Analytics Engineering | Maplecode",
+  "description": "Pipelines, warehouses and reporting that people actually trust — modelled deliberately, tested like software, and owned by the teams who depend on them.",
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Data Platforms & Analytics",
+    "lead": [
+      "Every organisation past a certain size has dashboards nobody believes. The fix is rarely a new tool. It is definitions people agree on, pipelines that fail loudly, and a model someone is accountable for."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Trust is the actual deliverable",
+      "paragraphs": [
+        "When two reports disagree about revenue, the cost is not the reconciliation meeting. It is that every number in every report is now provisional, and decisions quietly revert to intuition. Rebuilding that trust is slow, which is why it is worth protecting deliberately.",
+        "So we start with definitions. What counts as an active customer, when a booking is recognised, how refunds are handled. These are business decisions rather than technical ones, and getting them written down and agreed is most of the work. The pipeline is what enforces the agreement afterwards."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "What we build",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Ingestion",
+          "text": "Reliable movement from operational systems, SaaS tools and third-party feeds, with schema changes detected before they quietly corrupt a downstream table."
+        },
+        {
+          "title": "Modelling",
+          "text": "A warehouse layered from raw through cleaned to business-defined marts, so analysts work against stable definitions instead of rediscovering the joins each time."
+        },
+        {
+          "title": "Testing and observability",
+          "text": "Freshness, volume, uniqueness and referential checks running on every load. When something breaks you hear it from the pipeline, not from a director looking at a wrong chart."
+        },
+        {
+          "title": "Reporting",
+          "text": "A small set of well-built dashboards against the modelled layer, plus self-service for teams who need to ask their own questions without starting from raw tables."
+        },
+        {
+          "title": "Governance",
+          "text": "Documented lineage, access aligned to your obligations, and retention rules that are enforced rather than aspirational."
+        },
+        {
+          "title": "Cost control",
+          "text": "Warehouse spend is easy to lose control of. We partition sensibly, schedule deliberately, and make consumption visible per team."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Treating data work as engineering",
+      "paragraphs": [
+        "Transformations belong in version control, get reviewed before merge, and run through the same deployment pipeline as any other code. Analysts work in a development environment rather than editing production. None of this is novel in software delivery, and it remains surprisingly rare in data teams.",
+        "Adopting it is what makes a platform maintainable by people who were not there when it was built."
+      ],
+      "bullets": [
+        "All transformation logic in version control and code review",
+        "Automated tests on every load, with alerting that reaches a human",
+        "Separate development, staging and production environments",
+        "Documented lineage from source system through to dashboard"
+      ],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Do we need a data warehouse, or is our operational database enough?",
+          "a": "If reporting queries are slowing your production system, if you need to join data across several systems, or if you need history your operational schema overwrites, then a warehouse earns its place. Below that, it is overhead. Plenty of organisations are well served by a read replica and some discipline, and we will say so."
+        },
+        {
+          "q": "How long before we see something useful?",
+          "a": "Our aim is one genuinely trustworthy dashboard within four to six weeks, covering a domain that matters. That forces the definitional arguments early, on a scope small enough to resolve them, and gives everyone something concrete to react to."
+        },
+        {
+          "q": "Can you work with the tools we already have?",
+          "a": "Usually, and we would rather. Most platforms fail on modelling and ownership rather than tooling, and replacing a stack that works is an expensive way to avoid the harder conversation. Where a tool is genuinely the constraint we will make that case with evidence."
+        },
+        {
+          "q": "Who maintains it afterwards?",
+          "a": "Your team, and we design for that. Layered models, documented tests and conventions that are easy to follow mean adding a new source is a well-worn path rather than an archaeology exercise."
+        }
+      ]
+    }
+  ]
+}

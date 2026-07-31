@@ -3,31 +3,19 @@ import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { ArrowUpRight } from "@/components/ui/icons";
-import { getPage } from "@/lib/content";
-
-const featuredSlugs = [
-  "ai-learning-management-system",
-  "better-fleet-platform",
-  "healthcare-app",
-  "escooter-app-development",
-  "luxury-furniture-website-development-ateliers-london",
-  "election-management-software",
-];
+import { getPageSummaries } from "@/lib/content";
 
 export default function FeaturedWork() {
-  const items = featuredSlugs
-    .map((slug) => {
-      const p = getPage(slug);
-      if (!p) return null;
-      return {
-        slug,
-        title: p.title,
-        description: p.description,
-        image: p.hero.image || p.hero.bgImage || p.ogImage,
-      };
-    })
-    .filter(Boolean)
-    .slice(0, 6) as { slug: string; title: string; description: string; image?: string }[];
+  // Driven by the page registry so this can never surface a page that is not a
+  // published, registered Maplecode case study.
+  const items = getPageSummaries("case-study")
+    .slice(0, 6)
+    .map((p) => ({
+      slug: p.slug,
+      title: p.title,
+      description: p.description,
+      image: p.image,
+    }));
 
   if (!items.length) return null;
 

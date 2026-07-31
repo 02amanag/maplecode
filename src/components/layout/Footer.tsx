@@ -7,7 +7,7 @@ const columns = [
   { title: "Services", links: footerNavigation.services },
   { title: "Technologies", links: footerNavigation.technologies },
   { title: "Company", links: footerNavigation.company },
-];
+].filter((c) => c.links.length > 0);
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -75,6 +75,7 @@ export default function Footer() {
         </div>
 
         {/* offices */}
+        {footerNavigation.offices.length > 0 && (
         <div className="mt-16 grid gap-8 border-t border-paper/10 pt-12 sm:grid-cols-2 lg:grid-cols-3">
           {footerNavigation.offices.map((office) => (
             <div key={office.city}>
@@ -91,6 +92,7 @@ export default function Footer() {
             </div>
           ))}
         </div>
+        )}
 
         {/* bottom row */}
         <div className="mt-16 flex flex-col gap-4 border-t border-paper/10 pt-8 text-sm text-paper/50 md:flex-row md:items-center md:justify-between">

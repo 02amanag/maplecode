@@ -1,0 +1,99 @@
+{
+  "slug": "financial-services",
+  "type": "industry",
+  "title": "Financial Services",
+  "metaTitle": "Software Engineering for Financial Services | Maplecode",
+  "description": "Payments, lending and banking systems where correctness is not negotiable — built with the reconciliation, auditability and controls the domain demands.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Financial Services",
+    "lead": [
+      "In most software, a rare inconsistency is a defect to schedule. When the records describe money, it is a reconciliation break, a customer complaint and potentially a regulatory conversation. The engineering has to reflect that."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Money systems have their own rules",
+      "paragraphs": [
+        "Distributed systems normally trade consistency for availability, and for most products that is the right call. Financial systems change the calculus. A duplicated payment or a lost ledger entry is not degraded service; it is a defect with a legal dimension, and eventual consistency is not an acceptable answer to a customer whose balance is wrong.",
+        "That pushes toward particular patterns — idempotency on anything that moves value, append-only ledgers rather than mutable balances, explicit reconciliation between systems, and integer arithmetic with defined rounding. None of it is exotic. It is simply non-optional here, and it is where inherited systems most often turn out to be fragile."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Payments",
+          "text": "Integration with schemes and processors, handling of the partial-failure cases that dominate real traffic, and reconciliation that surfaces breaks quickly rather than at month end."
+        },
+        {
+          "title": "Lending",
+          "text": "Origination, decisioning and servicing, with the auditability to explain any individual decision long after it was made."
+        },
+        {
+          "title": "Core banking integration",
+          "text": "Building modern services over cores that were not designed to be extended, without destabilising the system of record."
+        },
+        {
+          "title": "Regulatory reporting",
+          "text": "Pipelines where the numbers reconcile to the source, the lineage is demonstrable, and a restatement can be produced without heroics."
+        },
+        {
+          "title": "Risk and fraud",
+          "text": "Detection systems with tunable thresholds, clear analyst workflows, and honest measurement of the cost of false positives."
+        },
+        {
+          "title": "Customer platforms",
+          "text": "Onboarding, identity verification and self-service, built to satisfy know-your-customer obligations without an abandonment rate that undermines the product."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Controls without paralysis",
+      "paragraphs": [
+        "Regulated organisations often end up with change processes so heavy that shipping a small fix takes weeks — and the resulting batched, infrequent releases are considerably riskier than the frequent small ones the process was meant to protect against.",
+        "Better controls are usually automated ones. Segregation of duties enforced in the pipeline, immutable deployment records, environments that cannot be changed by hand. That satisfies an auditor more convincingly than a signature on a form, and it lets teams move at a reasonable pace."
+      ],
+      "bullets": [
+        "Idempotency and reconciliation designed in from the start",
+        "Immutable audit trails covering both data and deployments",
+        "Segregation of duties enforced automatically, not procedurally",
+        "Disaster recovery demonstrated by rehearsal, with real numbers"
+      ],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can regulated workloads run in public cloud?",
+          "a": "In most jurisdictions yes, and it is now common, subject to requirements around data residency, exit planning and oversight of the provider. The engineering questions are usually settled; the work is in the governance evidence. We would establish your specific obligations with your compliance function before designing, because the answer varies by regulator and by what the workload does."
+        },
+        {
+          "q": "How do you approach testing systems that move money?",
+          "a": "Property-based testing for invariants that must always hold, plus deterministic scenario tests covering the partial-failure paths that cause real incidents — timeouts, duplicate callbacks, out-of-order settlement. We also test the reconciliation itself, since it is the control that catches everything else."
+        },
+        {
+          "q": "We have a mainframe core. Is replacement realistic?",
+          "a": "Sometimes, rarely quickly, and often it is not the highest-value move. The pattern that works is building new capability alongside the core, moving read traffic first, and shrinking the core's responsibilities over years. Programmes that attempt a single cutover have a poor record and the failures are well documented."
+        },
+        {
+          "q": "How do you handle audit requirements during a build?",
+          "a": "By generating the evidence as a by-product of delivery. Version control, code review records, deployment logs and automated policy checks produce most of what an auditor wants, provided the process is designed with that in mind. Assembling it retrospectively is where teams lose weeks."
+        }
+      ]
+    }
+  ]
+}

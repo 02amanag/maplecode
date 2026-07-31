@@ -7,12 +7,8 @@ import Reveal from "@/components/motion/Reveal";
 import type { PageContent } from "@/types/content";
 import { typeMeta } from "@/lib/page-meta";
 
-const CERTS = [
-  { label: "CMMI Level 5" },
-  { label: "ISO 27001" },
-  { label: "25+ years" },
-  { label: "600+ clients" },
-];
+// TODO: add only certifications Maplecode actually holds. Empty hides the strip.
+const CERTS: { label: string }[] = [];
 
 function CheckIcon() {
   return (
@@ -98,6 +94,7 @@ export default function PageHero({ page }: { page: PageContent }) {
         </Reveal>
 
         {/* Trust certifications strip */}
+        {CERTS.length > 0 && (
         <Reveal delay={0.28}>
           <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-7">
             <span className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-muted">Certified &amp; trusted</span>
@@ -110,6 +107,7 @@ export default function PageHero({ page }: { page: PageContent }) {
             ))}
           </div>
         </Reveal>
+        )}
 
         {page.hero.image && (
           <Reveal delay={0.34}>

@@ -1,0 +1,99 @@
+{
+  "slug": "quality-engineering",
+  "type": "service",
+  "title": "Quality Engineering",
+  "metaTitle": "Quality Engineering & Test Automation | Maplecode",
+  "description": "Testing strategy, automation and release practice that makes shipping routine — built around the failures that would actually hurt you.",
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Quality Engineering",
+    "lead": [
+      "A test suite is not a safety net by default. Slow, flaky suites teach teams to ignore red builds, which is worse than having no suite at all. We build the kind engineers trust enough to act on."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Start from what failure costs",
+      "paragraphs": [
+        "Not all defects are equal. A misaligned button and a mispriced order are both bugs; only one of them ends up in a regulatory conversation. Testing effort should follow that difference, and surprisingly often it does not.",
+        "We begin by mapping where failure is genuinely expensive — money movement, permissions, data integrity, anything with a compliance obligation attached. That map decides where deep coverage goes and where a lighter touch is a reasonable trade rather than negligence."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "What we do",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Test strategy",
+          "text": "An explicit decision about what is covered by unit, integration, end-to-end and manual testing — written down, so the shape of the suite is intentional rather than emergent."
+        },
+        {
+          "title": "Automation that holds up",
+          "text": "Deterministic tests with controlled data and no reliance on timing luck. A flaky test is a defect in its own right and we treat it as one."
+        },
+        {
+          "title": "Pipeline design",
+          "text": "Fast feedback on every commit, deeper suites on a schedule. If the pipeline takes an hour, people stop waiting for it, and the feedback stops being feedback."
+        },
+        {
+          "title": "Performance testing",
+          "text": "Load profiles drawn from real traffic, run against production-like infrastructure, with results that point at a bottleneck rather than a verdict."
+        },
+        {
+          "title": "Security testing",
+          "text": "Dependency scanning, static analysis and targeted review folded into normal delivery, so findings arrive while the code is still fresh."
+        },
+        {
+          "title": "Release practice",
+          "text": "Feature flags, staged rollout and monitoring that catches a bad release in minutes. Detection and recovery matter more than the pretence that nothing will slip."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Signals we watch",
+      "paragraphs": [
+        "The useful measures are about confidence and recovery, not raw counts. How long from commit to feedback. What share of builds fail for reasons unrelated to the change. How quickly a bad release is detected and reversed. How many defects reach production in a category you had decided mattered.",
+        "Coverage percentage is not on that list. It is easy to raise and tells you very little about whether a change is safe."
+      ],
+      "bullets": [
+        "Commit-to-feedback time under ten minutes for the core suite",
+        "Flake rate tracked and driven toward zero",
+        "Time to detect and reverse a bad release, measured by rehearsal",
+        "Escaped defects triaged by severity, not counted in aggregate"
+      ],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Our suite is slow and unreliable. Rewrite or repair?",
+          "a": "Usually repair, selectively. We measure which tests fail intermittently and which actually catch regressions, then delete the ones earning nothing. Suites are often a third smaller and considerably more useful afterwards. A full rewrite is warranted when the tests are coupled to an architecture you are replacing anyway."
+        },
+        {
+          "q": "How much test automation is enough?",
+          "a": "Enough that your team will deploy on a Friday afternoon without anxiety. That is a real threshold and it varies by system. Chasing a coverage number instead tends to produce tests written to satisfy the metric, which are the least valuable kind."
+        },
+        {
+          "q": "Do you provide manual testing?",
+          "a": "For exploratory work, accessibility and usability review, yes — because those genuinely need human judgement. We do not staff people to re-run the same regression script every release; that is what automation is for and it is a poor use of a tester's skill."
+        },
+        {
+          "q": "Can you help us adopt this without pausing delivery?",
+          "a": "That is the normal case. We start with the highest-risk path, get it covered and running in the pipeline, and expand from there while feature work continues. Pausing delivery to build a test suite tends to produce a test suite nobody has used in anger."
+        }
+      ]
+    }
+  ]
+}

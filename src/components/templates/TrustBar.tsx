@@ -1,13 +1,11 @@
 import Reveal from "@/components/motion/Reveal";
 
-const items = [
-  { label: "Process maturity", value: "CMMI Level 5", accent: true },
-  { label: "Information security", value: "ISO 27001", accent: false },
-  { label: "Industry experience", value: "25+ years", accent: false },
-  { label: "Global clients served", value: "600+", accent: false },
-];
+// TODO: add only certifications Maplecode actually holds and figures it can
+// evidence. Leaving this empty hides the bar entirely.
+const items: { label: string; value: string; accent: boolean }[] = [];
 
 export default function TrustBar() {
+  if (items.length === 0) return null;
   return (
     <section className="border-y border-line bg-surface">
       <div className="container-wide">

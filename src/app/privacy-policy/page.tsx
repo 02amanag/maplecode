@@ -248,8 +248,10 @@ export default function PrivacyPolicyPage() {
           <Reveal delay={0.05} className="mt-10">
             <h4 className="mb-4 font-bold text-ink">How to Contact Us</h4>
             <p className="mb-1 font-bold text-ink-soft">Data Protection Contact:</p>
-            <p className="text-ink-soft">SEASIA LABS PVT LTD</p>
-            <p className="text-ink-soft">C-136, Industrial Area, Phase 8, Mohali, Punjab, India – 160071</p>
+            {/* TODO: replace with Maplecode's own registered entity name and address
+                before this page goes live. */}
+            <p className="text-ink-soft">[Registered entity name]</p>
+            <p className="text-ink-soft">[Registered office address]</p>
             <a href="mailto:info@maplecode.com" className="text-accent underline underline-offset-2">
               info@maplecode.com
             </a>
