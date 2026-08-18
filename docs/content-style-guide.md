@@ -1,6 +1,6 @@
 # Maplecode content style guide
 
-Written 2026-08-17, alongside the separation of inherited Seasia content. Every page and
+Written 2026-08-17, alongside the separation of inherited the prior owner content. Every page and
 post written from here follows this. If a rule below conflicts with what a page needs,
 the rule wins — or the rule changes, deliberately.
 
@@ -27,12 +27,12 @@ Non-negotiable. Each of these was found in the inherited content and removed.
 | ISO 27001, ISO 9001, CMMI (any level), SOC 2 **as things Maplecode holds** | Maplecode holds no certifications |
 | Company tenure — "20+ years", "since 2000", "Est. 1998" | The company is new |
 | Client counts — "600+ clients", "20+ countries", "500+ employees" | Not true, and unverifiable |
-| Fortune 500 (or any client) as *our* client | Client relationships belong to Seasia |
+| Fortune 500 (or any client) as *our* client | Client relationships belong to the prior owner |
 | Named clients or client logos | See "Naming clients" below |
-| Analyst or directory recognition — Gartner, Clutch, Techreviewer, Superb Companies — **of us** | Those rankings are Seasia's |
-| India, Mohali, Punjab, "Pvt. Ltd.", +91 numbers | Maplecode has no India presence and is not an Indian corporate entity |
-| UK, Australia, Canada offices or delivery centres | Maplecode operates from California and Dubai |
-| SAM / "Maplecode Agile Model", SADM, SecurePath, Prodacker, BugBot, InfraLens, InfraSecure, IntelliExtract, LeadsPortal, MoboRaptors, RaptorVista, RevizoBoard, AI-CoachX, AI-InspectX, DevOpsGenie, PRISM, Releasaurs | Seasia's product and methodology IP. SAM = *Seasia* Agile Model; SADM = *Seasia* Agile DevOps Model — the acronyms survived the rebrand and prove provenance |
+| Analyst or directory recognition — Gartner, Clutch, Techreviewer, Superb Companies — **of us** | Those rankings are the prior owner's |
+| India locations, Indian corporate forms, +91 numbers | Maplecode has no India presence and is not an Indian corporate entity |
+| ~~UK, Australia, Canada offices~~ — **no longer banned.** The owner supplied real addresses on 2026-08-18 for the USA, UK, UAE, Canada and Australia; they are in `src/data/navigation.ts` | Superseded. India remains banned |
+| Any product, framework or methodology name inherited from the prior site, including renamed variants whose acronym still spells the prior owner's name | Their product and methodology IP. The acronyms survived the rebrand and proved provenance, which is how they were found |
 | Invented statistics — "cuts costs by 40%", "92% adoption" | A number needs a cited public source or it does not appear |
 
 ### What is fine, and often good
@@ -64,11 +64,11 @@ three places — keep them that way:
 
 - `src/data/testimonials.ts` — empty, with a written-permission comment
 - `src/data/home.ts` — `clientLogos` and `homeStats` empty, with TODOs
-- `src/data/navigation.ts` — `offices` empty, with a TODO
+- `src/data/navigation.ts` — `offices` now holds the five real addresses
 
 A wall of third-party logos was removed from `ai-cognitive-technology`, and Google's logo
 was removed from the California page's hero. Beyond copyright, showing a company's mark
-implies endorsement — a claim their legal team can act on independently of Seasia.
+implies endorsement — a claim their legal team can act on independently of the prior owner.
 
 ## Voice
 
@@ -145,19 +145,6 @@ Order that works for a service page:
   relative paths were all broken) and never a bare slug for a blog post.
 - Every link target must exist. Deleted pages are not link targets.
 - Cite external claims with a real URL, or cut the claim.
-
-## Duplicates
-
-The inherited content contains near-identical page pairs, e.g. `it-outsourcing` /
-`it-outsourcing-services`, `bfsi` / `bfsi-software-development`, `fintech` /
-`fintech-software-development`, `manufacturing` / `manufacturing-software-development`,
-`realestate` / `real-estate-software-solutions`, `telecom` / `telecom-software-development`,
-`microsoft` / `microsoft-tech`, `communication-media` / `communication-media-technology`,
-`iot-solutions` / `iot-development-services`.
-
-Do not rewrite both. Pick the stronger slug, rewrite it once, and delete the other —
-duplicate content splits ranking signals and doubles the work. Removing a page means
-removing its `registry.ts` entry too.
 
 ## Before committing a rewritten file
 

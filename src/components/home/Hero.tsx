@@ -75,14 +75,16 @@ export default function Hero() {
           >
             <HeroArt className="h-full w-full" />
 
-            {/* floating metric card */}
+            {/* floating capability card. No metric here: a percentage on a
+                marketing page reads as a track record, and Maplecode has no
+                published figure to stand behind yet. */}
             <div className="glass absolute left-0 top-6 flex items-center gap-3 rounded-2xl p-3.5 sm:top-10">
-              <span className="bg-brand-gradient grid h-11 w-11 place-items-center rounded-xl font-heading text-sm font-semibold text-white">
-                92%
+              <span className="bg-brand-gradient grid h-11 w-11 place-items-center rounded-xl font-heading text-lg font-semibold text-white">
+                ↺
               </span>
               <div>
-                <p className="font-heading text-sm font-medium leading-tight text-ink">Release confidence</p>
-                <p className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted">AI-governed</p>
+                <p className="font-heading text-sm font-medium leading-tight text-ink">Reversible releases</p>
+                <p className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-muted">Roll back in minutes</p>
               </div>
             </div>
 

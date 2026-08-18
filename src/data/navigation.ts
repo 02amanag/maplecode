@@ -104,13 +104,37 @@ export const footerNavigation = {
     { label: "Blog", href: "/blog" },
     { label: "Contact Us", href: "/contact" },
   ],
-  legal: [
-    { label: "Privacy Policy", href: "/privacy-policy" },
-    { label: "Terms & Conditions", href: "/terms-conditions" },
-    { label: "Cookie Policy", href: "/cookie-policy" },
-    { label: "Sitemap", href: "/sitemap.xml" },
-  ],
-  // TODO: list only offices Maplecode actually operates from.
-  offices: [] as { city: string; address: string; phone: string }[],
+  // Privacy, terms, cookie policy and the sitemap were all withdrawn. Add
+  // entries back only when counsel has supplied originals.
+  legal: [] as { label: string; href: string }[],
+  // Supplied by the owner 2026-08-18. Phone numbers are not published yet;
+  // the renderers treat `phone` as optional.
+  offices: [
+    {
+      city: "USA",
+      address: "5822 Horton Street, Suite 101, Emeryville, CA 94608, USA",
+      phone: "",
+    },
+    {
+      city: "UAE",
+      address: "Meydan Grandstand, 2nd Floor, Nad Al Sheba, Dubai, U.A.E.",
+      phone: "",
+    },
+    {
+      city: "UK",
+      address: "67 Hackney Rd, London E2 8ET, UK",
+      phone: "",
+    },
+    {
+      city: "Canada",
+      address: "17009, 102 Ave NW, Edmonton, AB T5s 1K7, Canada",
+      phone: "",
+    },
+    {
+      city: "Australia",
+      address: "Suite 4010, 10 Hassall St, Parramatta, NSW 2150, Australia",
+      phone: "",
+    },
+  ] as { city: string; address: string; phone: string }[],
   social: [] as { label: string; href: string; icon: string }[],
 };

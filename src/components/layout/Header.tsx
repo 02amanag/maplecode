@@ -215,7 +215,7 @@ function MegaMenu({ item }: { item: NavItem }) {
                 href="/contact"
                 className="mt-6 inline-flex w-fit items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-medium text-ink transition-colors hover:bg-paper-2"
               >
-                Talk to an expert
+                Talk with us
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </Link>
             </div>

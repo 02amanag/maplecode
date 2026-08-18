@@ -6,26 +6,24 @@ import { techLogos, type TechLogo } from "@/data/tech-logos";
  * Logos are drawn from path data rather than loaded as files — see
  * scripts/build-tech-logos.mjs for the source and the licence. Four entries
  * carry no mark, because those rights holders asked for theirs not to be
- * redistributed; they show their name instead.
+ * redistributed. This strip is marks only, so those are skipped.
  */
 function TechItem({ logo }: { logo: TechLogo }) {
+  if (!logo.path) return null;
   return (
-    <div className="mx-6 flex h-20 shrink-0 items-center gap-3 md:mx-8">
-      {logo.path ? (
-        <svg
-          viewBox="0 0 24 24"
-          aria-hidden
-          className="h-8 w-8 shrink-0 opacity-90 transition-opacity duration-300 hover:opacity-100 md:h-9 md:w-9"
-          style={{ fill: logo.hex ?? "currentColor" }}
-        >
-          <path d={logo.path} />
-        </svg>
-      ) : (
-        <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-line-strong" />
-      )}
-      <span className="whitespace-nowrap font-heading text-lg font-medium tracking-tight text-ink-soft md:text-xl">
-        {logo.name}
-      </span>
+    <div
+      title={logo.name}
+      className="mx-7 flex h-20 shrink-0 items-center md:mx-10"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        role="img"
+        aria-label={logo.name}
+        className="h-10 w-10 opacity-85 transition-opacity duration-300 hover:opacity-100 md:h-12 md:w-12"
+        style={{ fill: logo.hex ?? "currentColor" }}
+      >
+        <path d={logo.path} />
+      </svg>
     </div>
   );
 }
@@ -45,7 +43,10 @@ function Lane({ logos, reverse = false }: { logos: TechLogo[]; reverse?: boolean
 }
 
 export default function TechStrip() {
-  const half = Math.ceil(techLogos.length / 2);
+  // Logos only. The four entries with no redistributable mark (Java, AWS,
+  // Azure, OpenAI) are omitted here rather than shown as bare text.
+  const marks = techLogos.filter((l) => l.path);
+  const half = Math.ceil(marks.length / 2);
   return (
     <section className="section bg-tint">
       <div className="container-wide">
@@ -61,9 +62,9 @@ export default function TechStrip() {
           className="mb-14"
         />
       </div>
-      <Lane logos={techLogos.slice(0, half)} />
+      <Lane logos={marks.slice(0, half)} />
       <div className="mt-2">
-        <Lane logos={techLogos.slice(half)} reverse />
+        <Lane logos={marks.slice(half)} reverse />
       </div>
     </section>
   );

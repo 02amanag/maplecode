@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A12"/>
+      <stop offset="100%" stop-color="#111524"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(61)">
+      <stop offset="0%" stop-color="#7DB0FF"/>
+      <stop offset="100%" stop-color="#337BFF"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="46" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="meshBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="120"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#ground)"/>
+  <g filter="url(#meshBlur)">
+    <ellipse cx="751.6" cy="809.1" rx="483.8" ry="402.2" fill="#337BFF" opacity="0.4"/>
+    <ellipse cx="119" cy="584" rx="336.7" ry="458.1" fill="#06B6D4" opacity="0.3"/>
+    <ellipse cx="442.6" cy="911" rx="454" ry="569.3" fill="#0B3FA8" opacity="0.3"/>
+  </g>
+  <rect width="900" height="1125" fill="url(#grid)"/>
+  <g>
+    <rect x="81.5" y="614" width="18.6" height="308.5" rx="9.3" fill="url(#ramp)" opacity="0.6" filter="none"/>
+    <rect x="128.7" y="551.6" width="21.8" height="370.9" rx="10.9" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <rect x="176" y="526.4" width="27" height="396.1" rx="13.5" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <rect x="223.2" y="467.9" width="23.4" height="454.6" rx="11.7" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <rect x="270.5" y="487.3" width="26.7" height="435.2" rx="13.3" fill="url(#ramp)" opacity="0.7" filter="url(#glow)"/>
+    <rect x="317.7" y="273" width="25.9" height="649.5" rx="12.9" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="365" y="274" width="21.4" height="648.5" rx="10.7" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="412.2" y="270.6" width="25.8" height="651.9" rx="12.9" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="459.5" y="273.9" width="24.4" height="648.6" rx="12.2" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="506.7" y="366.1" width="17.9" height="556.4" rx="8.9" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="554" y="381.3" width="21.8" height="541.2" rx="10.9" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <rect x="601.2" y="306.2" width="25.4" height="616.3" rx="12.7" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="648.5" y="567.4" width="16.5" height="355.1" rx="8.2" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <rect x="695.7" y="640.6" width="25.8" height="281.9" rx="12.9" fill="url(#ramp)" opacity="0.6" filter="none"/>
+    <rect x="743" y="699.8" width="16.8" height="222.7" rx="8.4" fill="url(#ramp)" opacity="0.5" filter="none"/>
+    <rect x="790.2" y="325" width="22.6" height="597.5" rx="11.3" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <rect x="0" y="922.5" width="900" height="2" fill="#7DB0FF" opacity="0.3"/>
+  </g>
+  <rect width="900" height="1125" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:overlay"/>
+  <rect x="0.5" y="0.5" width="899" height="1124" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.18"/>
+</svg>

@@ -83,7 +83,7 @@ export default function PageHero({ page }: { page: PageContent }) {
         <Reveal delay={0.22}>
           <div className="mt-9 flex flex-wrap gap-4">
             <Button href="/contact" size="lg" arrow>
-              Talk to an expert
+              Talk with us
             </Button>
             {meta.parent && (
               <Button href={meta.parent.href} variant="outline" size="lg">

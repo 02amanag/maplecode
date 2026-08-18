@@ -17,7 +17,7 @@ const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; 
     eyebrow: "Start here",
     title: "Let's build what's next.",
     intro: "Tell us where you are and where you want to be. We'll bring the engineering, the AI, and the governance to get you there.",
-    button: "Talk to an expert",
+    button: "Talk with us",
   },
   service: {
     eyebrow: "Free consultation",
@@ -41,7 +41,7 @@ const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; 
     eyebrow: "Work with us",
     title: "Insights into action.",
     intro: "We don't just write about engineering — we build it. Tell us your challenge and let's turn this into something real.",
-    button: "Talk to an expert",
+    button: "Talk with us",
   },
 };
 

@@ -17,7 +17,6 @@ const resources = [
   { title: "Services", href: "/services", description: "How we build, modernize and run enterprise software." },
   { title: "Industries", href: "/industries", description: "Domains where we know the constraints going in." },
   { title: "Partnerships", href: "/partnership", description: "How we work alongside in-house teams and vendors." },
-  { title: "Testimonials", href: "/testimonials", description: "What clients say after shipping with us." },
 ];
 
 export default function ResourcesPage() {

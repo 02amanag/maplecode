@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A12"/>
+      <stop offset="100%" stop-color="#111524"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(26)">
+      <stop offset="0%" stop-color="#337BFF"/>
+      <stop offset="100%" stop-color="#0B3FA8"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="46" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="meshBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="120"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#ground)"/>
+  <g filter="url(#meshBlur)">
+    <ellipse cx="1132.2" cy="609.3" rx="871.6" ry="316.1" fill="#337BFF" opacity="0.4"/>
+    <ellipse cx="1550.9" cy="162.9" rx="750.4" ry="531.7" fill="#06B6D4" opacity="0.3"/>
+    <ellipse cx="420.8" cy="70" rx="919" ry="443.2" fill="#0B3FA8" opacity="0.4"/>
+  </g>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <g>
+    <line x1="206.2" y1="756" x2="233" y2="614.5" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="206.2" y1="756" x2="352" y2="803.4" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="680.5" y1="337.7" x2="705.8" y2="405.7" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="680.5" y1="337.7" x2="591.1" y2="242.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="352" y1="803.4" x2="233" y2="614.5" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="475.1" y1="241.3" x2="591.1" y2="242.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="475.1" y1="241.3" x2="570" y2="161.6" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="885.7" y1="831.2" x2="942.2" y2="686.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="885.7" y1="831.2" x2="806.3" y2="649.3" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="591.1" y1="242.2" x2="570" y2="161.6" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="1203.1" y1="189.3" x2="1193.4" y2="291.6" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1203.1" y1="189.3" x2="1086.6" y2="187.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="942.2" y1="686.2" x2="1002.8" y2="632.3" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="942.2" y1="686.2" x2="994" y2="577.8" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1129.1" y1="638.7" x2="1072.9" y2="595.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1129.1" y1="638.7" x2="1132.1" y2="527.9" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="806.3" y1="649.3" x2="1002.8" y2="632.3" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="1086.6" y1="187.2" x2="1075.9" y2="227.7" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1002.8" y1="632.3" x2="994" y2="577.8" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1002.8" y1="632.3" x2="1072.9" y2="595.2" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1193.4" y1="291.6" x2="1075.9" y2="227.7" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="281.5" y1="442.4" x2="386.6" y2="554.5" stroke="#9FC4FF" stroke-width="1.3" opacity="0.2"/>
+    <line x1="281.5" y1="442.4" x2="386.4" y2="567.7" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="386.6" y1="554.5" x2="386.4" y2="567.7" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="386.4" y1="567.7" x2="233" y2="614.5" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1034.5" y1="431.8" x2="1132.1" y2="527.9" stroke="#9FC4FF" stroke-width="1.3" opacity="0.3"/>
+    <line x1="1034.5" y1="431.8" x2="994" y2="577.8" stroke="#9FC4FF" stroke-width="1.3" opacity="0.4"/>
+    <circle cx="206.2" cy="756" r="3.5" fill="url(#ramp)" opacity="0.9" filter="none"/>
+    <circle cx="680.5" cy="337.7" r="6.5" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <circle cx="352" cy="803.4" r="8.1" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <circle cx="475.1" cy="241.3" r="7.8" fill="url(#ramp)" opacity="0.8" filter="none"/>
+    <circle cx="885.7" cy="831.2" r="14.3" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <circle cx="591.1" cy="242.2" r="10.1" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <circle cx="1203.1" cy="189.3" r="14" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <circle cx="942.2" cy="686.2" r="13" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <circle cx="1129.1" cy="638.7" r="5" fill="url(#ramp)" opacity="0.8" filter="none"/>
+    <circle cx="806.3" cy="649.3" r="12.8" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <circle cx="1086.6" cy="187.2" r="3.8" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <circle cx="1002.8" cy="632.3" r="3.4" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <circle cx="1193.4" cy="291.6" r="9" fill="url(#ramp)" opacity="0.7" filter="url(#glow)"/>
+    <circle cx="281.5" cy="442.4" r="11.4" fill="url(#ramp)" opacity="0.6" filter="url(#glow)"/>
+    <circle cx="653.7" cy="838.9" r="13" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <circle cx="570" cy="161.6" r="6.6" fill="url(#ramp)" opacity="0.7" filter="none"/>
+    <circle cx="386.6" cy="554.5" r="11.1" fill="url(#ramp)" opacity="0.7" filter="url(#glow)"/>
+    <circle cx="1075.9" cy="227.7" r="13.3" fill="url(#ramp)" opacity="0.7" filter="url(#glow)"/>
+    <circle cx="386.4" cy="567.7" r="5.8" fill="url(#ramp)" opacity="1" filter="none"/>
+    <circle cx="1072.9" cy="595.2" r="10.3" fill="url(#ramp)" opacity="0.6" filter="url(#glow)"/>
+    <circle cx="1034.5" cy="431.8" r="12.5" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <circle cx="233" cy="614.5" r="7.5" fill="url(#ramp)" opacity="0.9" filter="none"/>
+    <circle cx="705.8" cy="405.7" r="5.4" fill="url(#ramp)" opacity="0.6" filter="none"/>
+    <circle cx="1132.1" cy="527.9" r="10.1" fill="url(#ramp)" opacity="0.9" filter="url(#glow)"/>
+    <circle cx="347.2" cy="162.4" r="11.5" fill="url(#ramp)" opacity="0.8" filter="url(#glow)"/>
+    <circle cx="994" cy="577.8" r="10.5" fill="url(#ramp)" opacity="0.7" filter="url(#glow)"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:overlay"/>
+  <rect x="0.5" y="0.5" width="1599" height="999" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.18"/>
+</svg>

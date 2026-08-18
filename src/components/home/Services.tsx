@@ -23,8 +23,8 @@ export default function Services() {
             index="01"
             title={
               <>
-                Deep expertise across every layer of the{" "}
-                <span className="text-gradient-brand">enterprise stack.</span>
+                Six practices, and the judgement to say{" "}
+                <span className="text-gradient-brand">which one you need.</span>
               </>
             }
             className="max-w-2xl"

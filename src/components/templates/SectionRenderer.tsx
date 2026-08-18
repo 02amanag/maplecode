@@ -163,7 +163,7 @@ export default function SectionRenderer({ section, index, tone, variant, heroSrc
             )}
             <div className="mt-8 flex justify-center">
               <Button href="/contact" size="lg" arrow>
-                Talk to an expert
+                Talk with us
               </Button>
             </div>
           </Reveal>

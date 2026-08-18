@@ -9,12 +9,6 @@ export const clientLogos: AssetImage[] = [];
 // TODO: fill in with Maplecode's own verifiable figures.
 export const homeStats: Stat[] = [];
 
-export const governanceMetrics = [
-  { value: "92%", label: "Release confidence" },
-  { value: "Low", label: "Deployment risk" },
-  { value: "Ship", label: "AI recommendation" },
-];
-
 export type ServiceIconKey =
   | "ai" | "cloud" | "app" | "security" | "data" | "transform" | "quality" | "managed";
 
@@ -71,8 +65,14 @@ export interface HomeIndustry {
 }
 
 export const homeIndustries: HomeIndustry[] = [
-  { name: "Healthcare", href: "/healthcare" },
-  { name: "Financial Services", href: "/financial-services" },
+  { name: "Healthcare", href: "/healthcare", image: "/generated/industries/healthcare.svg" },
+  { name: "Financial Services", href: "/financial-services", image: "/generated/industries/financial-services.svg" },
+  { name: "Manufacturing", href: "/manufacturing", image: "/generated/industries/manufacturing.svg" },
+  { name: "Logistics", href: "/logistics", image: "/generated/industries/logistics.svg" },
+  { name: "Retail & E-commerce", href: "/retail-ecommerce", image: "/generated/industries/retail-ecommerce.svg" },
+  { name: "Telecom", href: "/telecom", image: "/generated/industries/telecom.svg" },
+  { name: "Education", href: "/edtech", image: "/generated/industries/edtech.svg" },
+  { name: "Public Sector", href: "/government-public-sector", image: "/generated/industries/government-public-sector.svg" },
 ];
 
 // These were placeholder quotes from people who do not exist. Replace with real,

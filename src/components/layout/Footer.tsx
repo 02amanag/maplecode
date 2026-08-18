@@ -97,13 +97,15 @@ export default function Footer() {
         {/* bottom row */}
         <div className="mt-16 flex flex-col gap-4 border-t border-paper/10 pt-8 text-sm text-paper/50 md:flex-row md:items-center md:justify-between">
           <p>&copy; {year} Maplecode. All rights reserved.</p>
-          <div className="flex flex-wrap gap-x-6 gap-y-2">
-            {footerNavigation.legal.map((link) => (
-              <Link key={link.href} href={link.href} className="transition-colors hover:text-paper">
-                {link.label}
-              </Link>
-            ))}
-          </div>
+          {footerNavigation.legal.length > 0 && (
+            <div className="flex flex-wrap gap-x-6 gap-y-2">
+              {footerNavigation.legal.map((link) => (
+                <Link key={link.href} href={link.href} className="transition-colors hover:text-paper">
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       </div>
 

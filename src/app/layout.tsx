@@ -123,8 +123,43 @@ export default function RootLayout({
               // prior entity's history, not Maplecode's. Add one only when it is
               // Maplecode's own incorporation date.
               address: [
-                { "@type": "PostalAddress", addressRegion: "California", addressCountry: "US" },
-                { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
+                {
+                  "@type": "PostalAddress",
+                  streetAddress: "5822 Horton Street, Suite 101",
+                  addressLocality: "Emeryville",
+                  addressRegion: "CA",
+                  postalCode: "94608",
+                  addressCountry: "US",
+                },
+                {
+                  "@type": "PostalAddress",
+                  streetAddress: "Meydan Grandstand, 2nd Floor, Nad Al Sheba",
+                  addressLocality: "Dubai",
+                  addressCountry: "AE",
+                },
+                {
+                  "@type": "PostalAddress",
+                  streetAddress: "67 Hackney Rd",
+                  addressLocality: "London",
+                  postalCode: "E2 8ET",
+                  addressCountry: "GB",
+                },
+                {
+                  "@type": "PostalAddress",
+                  streetAddress: "17009, 102 Ave NW",
+                  addressLocality: "Edmonton",
+                  addressRegion: "AB",
+                  postalCode: "T5S 1K7",
+                  addressCountry: "CA",
+                },
+                {
+                  "@type": "PostalAddress",
+                  streetAddress: "Suite 4010, 10 Hassall St",
+                  addressLocality: "Parramatta",
+                  addressRegion: "NSW",
+                  postalCode: "2150",
+                  addressCountry: "AU",
+                },
               ],
             }),
           }}

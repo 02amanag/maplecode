@@ -45,12 +45,14 @@ export default function ContactPage() {
                   <div key={office.city}>
                     <p className="font-heading font-medium text-ink">{office.city}</p>
                     <p className="mt-2 text-sm leading-relaxed text-ink-soft">{office.address}</p>
-                    <a
-                      href={`tel:${office.phone.replace(/[^+\d]/g, "")}`}
-                      className="mt-2 inline-block font-mono text-xs text-muted hover:text-ink"
-                    >
-                      {office.phone}
-                    </a>
+                    {office.phone && (
+                      <a
+                        href={`tel:${office.phone.replace(/[^+\d]/g, "")}`}
+                        className="mt-2 inline-block font-mono text-xs text-muted hover:text-ink"
+                      >
+                        {office.phone}
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>

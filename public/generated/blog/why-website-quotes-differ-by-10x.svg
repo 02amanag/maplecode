@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0A12"/>
+      <stop offset="100%" stop-color="#111524"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(23)">
+      <stop offset="0%" stop-color="#337BFF"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="46" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="meshBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="120"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#ground)"/>
+  <g filter="url(#meshBlur)">
+    <ellipse cx="1393.8" cy="502" rx="688.9" ry="364.9" fill="#337BFF" opacity="0.5"/>
+    <ellipse cx="1133.6" cy="919.8" rx="769.3" ry="518.9" fill="#06B6D4" opacity="0.3"/>
+    <ellipse cx="436.3" cy="706.7" rx="459.4" ry="472.1" fill="#0B3FA8" opacity="0.3"/>
+  </g>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <g>
+    <path d="M -60 290.7 C 400 64.1, 720 517.4, 992 290.7 S 1408 109.4, 1660 358.7" fill="none" stroke="url(#ramp)" stroke-width="48.9" stroke-linecap="round" opacity="0.7" filter="url(#soft)"/>
+    <path d="M -60 290.7 C 400 64.1, 720 517.4, 992 290.7 S 1408 109.4, 1660 358.7" fill="none" stroke="#7DB0FF" stroke-width="2.5" opacity="0.3"/>
+    <path d="M -60 423.1 C 400 293.2, 720 553.1, 992 423.1 S 1408 319.2, 1660 462.1" fill="none" stroke="url(#ramp)" stroke-width="36.1" stroke-linecap="round" opacity="0.7" filter="url(#soft)"/>
+    <path d="M -60 423.1 C 400 293.2, 720 553.1, 992 423.1 S 1408 319.2, 1660 462.1" fill="none" stroke="#7DB0FF" stroke-width="2.1" opacity="0.4"/>
+    <path d="M -60 424.8 C 400 221, 720 628.7, 992 424.8 S 1408 261.7, 1660 486" fill="none" stroke="url(#ramp)" stroke-width="24.4" stroke-linecap="round" opacity="0.7" filter="url(#soft)"/>
+    <path d="M -60 424.8 C 400 221, 720 628.7, 992 424.8 S 1408 261.7, 1660 486" fill="none" stroke="#7DB0FF" stroke-width="1.2" opacity="0.4"/>
+    <path d="M -60 513.9 C 400 308.7, 720 719, 992 513.9 S 1408 349.8, 1660 575.4" fill="none" stroke="url(#ramp)" stroke-width="40.2" stroke-linecap="round" opacity="0.7" filter="url(#soft)"/>
+    <path d="M -60 513.9 C 400 308.7, 720 719, 992 513.9 S 1408 349.8, 1660 575.4" fill="none" stroke="#7DB0FF" stroke-width="1.5" opacity="0.6"/>
+    <path d="M -60 666.8 C 400 421, 720 912.6, 992 666.8 S 1408 470.1, 1660 740.5" fill="none" stroke="url(#ramp)" stroke-width="39.2" stroke-linecap="round" opacity="0.6" filter="url(#soft)"/>
+    <path d="M -60 666.8 C 400 421, 720 912.6, 992 666.8 S 1408 470.1, 1660 740.5" fill="none" stroke="#7DB0FF" stroke-width="1.9" opacity="0.5"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:overlay"/>
+  <rect x="0.5" y="0.5" width="1599" height="999" fill="none" stroke="#9FC4FF" stroke-width="1" opacity="0.18"/>
+</svg>

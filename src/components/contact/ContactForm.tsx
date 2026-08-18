@@ -58,7 +58,7 @@ function BudgetDropdown({
         )}
       >
         <span className={cn("text-sm", value ? "text-ink" : "text-muted")}>
-          {value || "Select your budget range"}
+          {value || "Pick a range"}
         </span>
         <ChevronDown className={cn("h-4 w-4 shrink-0 text-muted transition-transform duration-200", open && "rotate-180")} />
       </button>
@@ -162,7 +162,7 @@ export default function ContactForm() {
           {errors.email && <p className="mt-1.5 text-sm text-rose">{errors.email}</p>}
         </div>
         <div>
-          {label("budget", "Budget idea")}
+          {label("budget", "Approximate budget")}
           <BudgetDropdown
             value={values.budget}
             onChange={(v) => setValues((f) => ({ ...f, budget: v }))}

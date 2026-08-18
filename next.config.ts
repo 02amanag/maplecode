@@ -32,6 +32,13 @@ const removedSections: Record<string, string> = {
   "/case-study": "/services",
   "/accelerators": "/services",
   "/news": "/blog",
+  // Legal pages were withdrawn rather than shipped. Privacy and terms carried
+  // unfilled entity, address and jurisdiction fields; the cookie policy was
+  // still substantially the inherited text. All three URLs were indexed, so
+  // they redirect rather than 404.
+  "/privacy-policy": "/",
+  "/terms-conditions": "/",
+  "/cookie-policy": "/",
 };
 
 const nextConfig: NextConfig = {
