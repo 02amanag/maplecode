@@ -31,7 +31,7 @@ export default function BlogPage() {
             <Breadcrumb items={[{ label: "Blog" }]} />
           </Reveal>
           <Reveal delay={0.05} className="mt-8">
-            <Badge>Insights</Badge>
+            <Badge>Writing</Badge>
           </Reveal>
           <Reveal delay={0.1}>
             <h1 className="mt-6 max-w-3xl text-[length:var(--text-h1)] font-medium leading-[1.02] tracking-[-0.03em] text-ink">
@@ -40,7 +40,7 @@ export default function BlogPage() {
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">
-              Field notes on AI, cloud, security and the craft of shipping
+              Notes on AI, cloud, security and the craft of shipping
               enterprise software.
             </p>
           </Reveal>

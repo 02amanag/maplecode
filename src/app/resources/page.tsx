@@ -13,9 +13,9 @@ export const metadata: Metadata = {
 };
 
 const resources = [
-  { title: "Blog", href: "/blog", description: "Engineering notes, AI deep-dives and industry perspectives." },
-  { title: "Services", href: "/services", description: "How we build, modernize and run enterprise software." },
-  { title: "Industries", href: "/industries", description: "Domains where we know the constraints going in." },
+  { title: "Writing", href: "/blog", description: "Engineering notes, AI deep-dives and industry perspectives." },
+  { title: "What we do", href: "/services", description: "How we build, modernize and run enterprise software." },
+  { title: "Sectors", href: "/industries", description: "Domains where we know the constraints going in." },
   { title: "Partnerships", href: "/partnership", description: "How we work alongside in-house teams and vendors." },
 ];
 

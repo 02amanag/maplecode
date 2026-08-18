@@ -10,16 +10,17 @@ export interface NavGroup {
   items: { label: string; href: string; description?: string }[];
 }
 
-// Curated menu — deliberately narrower than the page set. Every page in
-// src/content/registry.ts still routes and is reachable via listing pages,
-// search and the sitemap; the menu only carries what we want to lead with.
+// Curated menu — deliberately narrower than the page set, and named the way we
+// talk rather than with the generic Services / Industries / Insights triad every
+// agency ships. Every page in src/content/registry.ts still routes and stays
+// reachable through the listing pages.
 export const navigation: NavItem[] = [
   {
-    label: "Services",
+    label: "What we do",
     href: "/services",
     children: [
       {
-        title: "What we do",
+        title: "Practices",
         items: [
           {
             label: "AI Engineering",
@@ -56,35 +57,23 @@ export const navigation: NavItem[] = [
     ],
   },
   {
-    label: "Industries",
+    label: "Sectors",
     href: "/industries",
     children: [
       {
-        title: "Where we work",
+        title: "Where we have depth",
         items: [
           { label: "Healthcare", href: "/healthcare" },
           { label: "Financial Services", href: "/financial-services" },
           { label: "Manufacturing", href: "/manufacturing" },
           { label: "Logistics", href: "/logistics" },
           { label: "Public Sector", href: "/government-public-sector" },
-          { label: "All industries", href: "/industries" },
+          { label: "Every sector", href: "/industries" },
         ],
       },
     ],
   },
-  {
-    label: "Insights",
-    href: "/blog",
-    children: [
-      {
-        title: "Reading",
-        items: [
-          { label: "Blog", href: "/blog" },
-          { label: "Resources", href: "/resources" },
-        ],
-      },
-    ],
-  },
+  { label: "Writing", href: "/blog" },
   { label: "About", href: "/about-us" },
   { label: "Contact", href: "/contact" },
 ];
@@ -100,9 +89,10 @@ export const footerNavigation = {
   ],
   technologies: [] as { label: string; href: string }[],
   company: [
-    { label: "About Us", href: "/about-us" },
-    { label: "Blog", href: "/blog" },
-    { label: "Contact Us", href: "/contact" },
+    { label: "About", href: "/about-us" },
+    { label: "Writing", href: "/blog" },
+    { label: "How we engage", href: "/engagement-models" },
+    { label: "Contact", href: "/contact" },
   ],
   // Privacy, terms, cookie policy and the sitemap were all withdrawn. Add
   // entries back only when counsel has supplied originals.

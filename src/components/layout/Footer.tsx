@@ -4,7 +4,7 @@ import { footerNavigation } from "@/data/navigation";
 import { socialIcons } from "@/components/ui/icons";
 
 const columns = [
-  { title: "Services", links: footerNavigation.services },
+  { title: "Practices", links: footerNavigation.services },
   { title: "Technologies", links: footerNavigation.technologies },
   { title: "Company", links: footerNavigation.company },
 ].filter((c) => c.links.length > 0);

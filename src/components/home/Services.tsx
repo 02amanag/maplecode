@@ -30,7 +30,7 @@ export default function Services() {
             className="max-w-2xl"
           />
           <Link href="/services" className="link-underline self-start font-mono text-sm text-ink md:self-end">
-            All services
+            Every practice
           </Link>
         </div>
 

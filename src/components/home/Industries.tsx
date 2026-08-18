@@ -11,7 +11,7 @@ export default function Industries() {
       <div className="container-wide">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <SectionHeading
-            eyebrow="Industries"
+            eyebrow="Sectors"
             index="03"
             title={
               <>
@@ -22,7 +22,7 @@ export default function Industries() {
             className="max-w-2xl"
           />
           <Link href="/industries" className="link-underline self-start font-mono text-sm text-ink md:self-end">
-            All industries
+            Every sector
           </Link>
         </div>
 

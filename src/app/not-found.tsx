@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 
 const quickLinks = [
-  { label: "Services", href: "/services" },
+  { label: "What we do", href: "/services" },
   { label: "Technologies", href: "/technologies" },
-  { label: "Industries", href: "/industries" },
+  { label: "Sectors", href: "/industries" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
