@@ -8,7 +8,7 @@ import CTASection from "@/components/ui/CTASection";
 
 export const metadata: Metadata = {
   title: "Resources",
-  description: "Insights, news, testimonials and partnerships from Maplecode.",
+  description: "Engineering notes, service and industry overviews, and how we work alongside in-house teams.",
   alternates: { canonical: "/resources" },
 };
 

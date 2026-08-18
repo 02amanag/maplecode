@@ -1,6 +1,5 @@
 import type { AssetImage } from "@/types/content";
 import type { Stat } from "@/components/ui/Stats";
-import type { Testimonial } from "@/components/ui/TestimonialSlider";
 
 // Only add a client logo here once Maplecode has delivered work for that client
 // and holds their permission to use the mark.
@@ -74,7 +73,3 @@ export const homeIndustries: HomeIndustry[] = [
   { name: "Education", href: "/edtech", image: "/generated/industries/edtech.svg" },
   { name: "Public Sector", href: "/government-public-sector", image: "/generated/industries/government-public-sector.svg" },
 ];
-
-// These were placeholder quotes from people who do not exist. Replace with real,
-// attributable testimonials or leave empty.
-export const homeTestimonials: Testimonial[] = [];

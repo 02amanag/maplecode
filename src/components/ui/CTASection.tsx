@@ -1,7 +1,7 @@
 import { Button } from "./Button";
 import Reveal from "@/components/motion/Reveal";
 
-export type CTAVariant = "default" | "service" | "casestudy" | "testimonial" | "blog";
+export type CTAVariant = "default" | "service" | "casestudy" | "blog";
 
 interface CTASectionProps {
   title?: string;
@@ -30,12 +30,6 @@ const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; 
     title: "Let's build something like this.",
     intro: "Share your challenge and we'll put together the right team, stack, and approach.",
     button: "Start a conversation",
-  },
-  testimonial: {
-    eyebrow: "Work with us",
-    title: "Ready to start?",
-    intro: "Tell us what you're building and what's in the way. We'll tell you how we'd approach it — and whether we're the right team for it.",
-    button: "Start your project",
   },
   blog: {
     eyebrow: "Work with us",

@@ -39,6 +39,9 @@ const removedSections: Record<string, string> = {
   "/privacy-policy": "/",
   "/terms-conditions": "/",
   "/cookie-policy": "/",
+  // Testimonials were never published: no client has given written permission,
+  // so the page and its whole subsystem were removed rather than left empty.
+  "/testimonials": "/",
 };
 
 const nextConfig: NextConfig = {

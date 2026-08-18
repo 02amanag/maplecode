@@ -6,7 +6,6 @@ import TechStrip from "@/components/home/TechStrip";
 import WhyMaplecode from "@/components/home/WhyMaplecode";
 import Industries from "@/components/home/Industries";
 import FeaturedWork from "@/components/home/FeaturedWork";
-import ClientVoices from "@/components/home/ClientVoices";
 import CTASection from "@/components/ui/CTASection";
 
 export default function HomePage() {
@@ -20,7 +19,6 @@ export default function HomePage() {
       <WhyMaplecode />
       <Industries />
       <FeaturedWork />
-      <ClientVoices />
       <CTASection />
     </>
   );

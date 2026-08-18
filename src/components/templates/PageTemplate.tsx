@@ -3,12 +3,10 @@ import TrustBar from "./TrustBar";
 import SectionRenderer, { type SectionTone } from "./SectionRenderer";
 import RelatedPages from "./RelatedPages";
 import BlogTeaser from "./BlogTeaser";
-import TestimonialsCarousel from "./TestimonialsCarousel";
 import CTASection, { type CTAVariant } from "@/components/ui/CTASection";
 import { getBlogIndex } from "@/lib/content";
 import type { PageContent } from "@/types/content";
 
-const TESTIMONIAL_TYPES = new Set(["service", "technology", "industry", "accelerator"]);
 
 const CTA_VARIANT: Record<string, CTAVariant> = {
   service: "service",
@@ -54,7 +52,6 @@ export default function PageTemplate({ page }: { page: PageContent }) {
           />
         )
       )}
-      {TESTIMONIAL_TYPES.has(page.type) && <TestimonialsCarousel />}
       <RelatedPages type={page.type} slug={page.slug} />
       <CTASection variant={CTA_VARIANT[page.type] ?? "default"} />
     </>
