@@ -30,13 +30,13 @@ export default function TestimonialsPage() {
           </Reveal>
           <Reveal delay={0.1}>
             <h1 className="mt-6 max-w-3xl text-[length:var(--text-h1)] font-medium leading-[1.02] tracking-[-0.03em] text-ink">
-              Trusted by founders and teams worldwide.
+              What clients say.
             </h1>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">
-              Real words from the people we&rsquo;ve shipped with — across AI, cloud,
-              mobile, web and design.
+              Published only with the client&rsquo;s written sign-off on their own words.
+              No paraphrases, no anonymous quotes.
             </p>
           </Reveal>
         </div>

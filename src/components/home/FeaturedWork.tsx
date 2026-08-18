@@ -8,6 +8,10 @@ import { getPageSummaries } from "@/lib/content";
 export default function FeaturedWork() {
   // Driven by the page registry so this can never surface a page that is not a
   // published, registered Maplecode case study.
+  //
+  // Dormant: there are no case studies yet, so this renders nothing. Restoring it
+  // means adding pages with type "case-study" AND re-adding the /case-study listing
+  // route, which was removed along with the inherited content.
   const items = getPageSummaries("case-study")
     .slice(0, 6)
     .map((p) => ({
@@ -29,8 +33,8 @@ export default function FeaturedWork() {
             title="Products and platforms we've shipped."
             className="max-w-2xl"
           />
-          <Link href="/case-study" className="link-underline self-start font-mono text-sm text-ink md:self-end">
-            All case studies
+          <Link href="/services" className="link-underline self-start font-mono text-sm text-ink md:self-end">
+            What we do
           </Link>
         </div>
 

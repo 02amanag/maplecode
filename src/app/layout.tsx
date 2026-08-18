@@ -5,7 +5,6 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import PageTransition from "@/components/motion/PageTransition";
-import Script from "next/script";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-heading",
@@ -45,7 +44,7 @@ export const metadata: Metadata = {
     ],
   },
   description:
-    "Maplecode is a global IT services company with 25+ years of experience delivering AI-native engineering, cloud modernization, cybersecurity, and digital transformation for enterprises across 20+ countries.",
+    "Maplecode is an engineering partner for AI-native software, cloud modernization, cybersecurity, and data platforms — senior teams that take ownership of the hard parts and hand back systems your own engineers can run.",
   keywords: [
     "Maplecode",
     "AI Engineering",
@@ -62,13 +61,13 @@ export const metadata: Metadata = {
     siteName: "Maplecode",
     title: "Maplecode — AI-Native Engineering for Enterprise Transformation",
     description:
-      "Global IT services company with 25+ years of experience. 600+ clients, 500+ employees, 20+ countries.",
+      "Engineering partner for AI-native software, cloud modernization and data platforms. Senior teams, documented handover, systems you can run without us.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Maplecode — AI-Native Engineering",
     description:
-      "Global IT services company with 25+ years of experience delivering enterprise transformation.",
+      "Engineering partner for AI-native software, cloud modernization and data platforms.",
   },
   robots: {
     index: true,
@@ -87,30 +86,12 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
-        {/* Google Tag Manager */}
-        <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-              j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-              })(window,document,'script','dataLayer','GTM-WC82ML5');`,
-          }}
-        />
+        {/* TODO: analytics. The container that used to load here, GTM-WC82ML5,
+            belongs to the site this content was inherited from — every visit was
+            reporting into their property, and any tag they added to it ran here.
+            Removed. Add Maplecode's own container id before relying on analytics. */}
       </head>
       <body className="min-h-screen flex flex-col">
-        {/* GTM noscript */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-WC82ML5"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
-
         {/* Global gradient used by stroke="url(#brandGrad)" icons */}
         <svg width="0" height="0" className="absolute" aria-hidden focusable="false">
           <defs>
@@ -137,8 +118,14 @@ export default function RootLayout({
               name: "Maplecode",
               url: "https://www.maplecode.com",
               description:
-                "Global IT services company delivering AI-native engineering, cloud modernization, cybersecurity and digital transformation.",
-              foundingDate: "1998",
+                "Engineering partner for AI-native software, cloud modernization, cybersecurity and data platforms.",
+              // No foundingDate. The inherited value claimed 1998, which is the
+              // prior entity's history, not Maplecode's. Add one only when it is
+              // Maplecode's own incorporation date.
+              address: [
+                { "@type": "PostalAddress", addressRegion: "California", addressCountry: "US" },
+                { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
+              ],
             }),
           }}
         />

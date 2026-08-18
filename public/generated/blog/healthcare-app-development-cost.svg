@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFAF7"/>
+      <stop offset="100%" stop-color="#F2F1EC"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(68)">
+      <stop offset="0%" stop-color="#337BFF"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#0E0E10" stroke-width="1" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#ground)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <g>
+    <line x1="182.02" y1="201.69" x2="198.63" y2="421.28" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="182.02" y1="201.69" x2="402.33" y2="188.42" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="198.63" y1="421.28" x2="406.38" y2="399.45" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="159.16" y1="822.53" x2="407.87" y2="807.37" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="159.16" y1="822.53" x2="454.81" y2="589.33" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="402.33" y1="188.42" x2="406.38" y2="399.45" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="406.38" y1="399.45" x2="454.81" y2="589.33" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="454.81" y1="589.33" x2="407.87" y2="807.37" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="703.97" y1="178.91" x2="676.6" y2="376.3" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="703.97" y1="178.91" x2="907.19" y2="226" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="674.21" y1="788.42" x2="940.87" y2="827.58" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="907.19" y1="226" x2="945.77" y2="417.69" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="945.77" y1="417.69" x2="943.31" y2="568.74" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="943.31" y1="568.74" x2="1143.01" y2="605.42" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="1181.8" y1="400.21" x2="1375.63" y2="391.8" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="1181.8" y1="400.21" x2="1143.01" y2="605.42" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <line x1="1423.71" y1="226.46" x2="1375.63" y2="391.8" stroke="#0B3FA8" stroke-width="1.4" opacity="0.22"/>
+    <circle cx="182.02" cy="201.69" r="18.03" fill="url(#ramp)" opacity="0.62"/>
+    <circle cx="198.63" cy="421.28" r="10.48" fill="url(#ramp)" opacity="0.83"/>
+    <circle cx="159.16" cy="822.53" r="9.94" fill="url(#ramp)" opacity="0.79"/>
+    <circle cx="402.33" cy="188.42" r="11.18" fill="url(#ramp)" opacity="0.94"/>
+    <circle cx="406.38" cy="399.45" r="14.51" fill="url(#ramp)" opacity="0.87"/>
+    <circle cx="454.81" cy="589.33" r="10.44" fill="url(#ramp)" opacity="0.8"/>
+    <circle cx="407.87" cy="807.37" r="6.7" fill="url(#ramp)" opacity="0.78"/>
+    <circle cx="703.97" cy="178.91" r="5.74" fill="url(#ramp)" opacity="0.59"/>
+    <circle cx="676.6" cy="376.3" r="15.14" fill="url(#ramp)" opacity="0.67"/>
+    <circle cx="674.21" cy="788.42" r="16.96" fill="url(#ramp)" opacity="0.9"/>
+    <circle cx="907.19" cy="226" r="13.88" fill="url(#ramp)" opacity="0.94"/>
+    <circle cx="945.77" cy="417.69" r="13.05" fill="url(#ramp)" opacity="0.68"/>
+    <circle cx="943.31" cy="568.74" r="9.26" fill="url(#ramp)" opacity="0.99"/>
+    <circle cx="940.87" cy="827.58" r="5.47" fill="url(#ramp)" opacity="0.71"/>
+    <circle cx="1181.8" cy="400.21" r="5.06" fill="url(#ramp)" opacity="0.72"/>
+    <circle cx="1143.01" cy="605.42" r="7.08" fill="url(#ramp)" opacity="0.73"/>
+    <circle cx="1423.71" cy="226.46" r="16.71" fill="url(#ramp)" opacity="0.88"/>
+    <circle cx="1375.63" cy="391.8" r="9.53" fill="url(#ramp)" opacity="0.95"/>
+    <circle cx="1388.03" cy="776.17" r="19.3" fill="url(#ramp)" opacity="0.62"/>
+  </g>
+  <rect x="24" y="24" width="1552" height="952" fill="none" stroke="#0E0E10" stroke-width="1.5" opacity="0.10"/>
+</svg>

@@ -9,7 +9,7 @@ import { socialIcons } from "@/components/ui/icons";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Talk to Maplecode. Offices in Mohali (India), California (USA) and Dubai (UAE).",
+    "Talk to Maplecode. Offices in California (USA) and Dubai (UAE).",
   alternates: { canonical: "/contact" },
 };
 

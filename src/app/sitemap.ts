@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getAllPageSlugs, getAllBlogSlugs, getAllNewsSlugs } from "@/lib/content";
+import { getAllPageSlugs, getAllBlogSlugs } from "@/lib/content";
 
 const BASE = "https://www.maplecode.com";
 
@@ -11,11 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     "/technologies",
     "/industries",
-    "/accelerators",
-    "/case-study",
     "/resources",
     "/blog",
-    "/news",
     "/contact",
   ];
 
@@ -32,9 +29,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of getAllBlogSlugs()) {
     entries.push({ url: `${BASE}/blog/${slug}`, lastModified: now, changeFrequency: "yearly", priority: 0.5 });
   }
-  for (const slug of getAllNewsSlugs()) {
-    entries.push({ url: `${BASE}/news/${slug}`, lastModified: now, changeFrequency: "yearly", priority: 0.5 });
-  }
-
   return entries;
 }

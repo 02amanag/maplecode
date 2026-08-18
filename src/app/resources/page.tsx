@@ -14,10 +14,10 @@ export const metadata: Metadata = {
 
 const resources = [
   { title: "Blog", href: "/blog", description: "Engineering notes, AI deep-dives and industry perspectives." },
-  { title: "News", href: "/news", description: "Press, announcements and recognition." },
+  { title: "Services", href: "/services", description: "How we build, modernize and run enterprise software." },
+  { title: "Industries", href: "/industries", description: "Domains where we know the constraints going in." },
+  { title: "Partnerships", href: "/partnership", description: "How we work alongside in-house teams and vendors." },
   { title: "Testimonials", href: "/testimonials", description: "What clients say after shipping with us." },
-  { title: "Partnerships", href: "/partnership", description: "Our technology alliances and certifications." },
-  { title: "Case Studies", href: "/case-study", description: "Products and platforms we've shipped." },
 ];
 
 export default function ResourcesPage() {

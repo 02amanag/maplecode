@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/Button";
 
 const quickLinks = [
   { label: "Services", href: "/services" },
-  { label: "Work", href: "/case-study" },
+  { label: "Technologies", href: "/technologies" },
   { label: "Industries", href: "/industries" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },

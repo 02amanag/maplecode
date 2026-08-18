@@ -1,15 +1,17 @@
 "use client";
 
-import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
+import { techLogos } from "@/data/tech-logos";
 import HeroArt from "./HeroArt";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-const heroTech = [
-  "react-native", "aws", "python", "openAi", "kubernetes", "azure",
-] as const;
+// Five marks from the stack strip — see scripts/build-tech-logos.mjs.
+const heroTech = ["React", "Python", "TypeScript", "Kubernetes", "Docker"];
+const heroMarks = heroTech
+  .map((name) => techLogos.find((l) => l.name === name))
+  .filter((l): l is (typeof techLogos)[number] => Boolean(l?.path));
 
 export default function Hero() {
   const reduce = useReducedMotion();
@@ -31,7 +33,6 @@ export default function Hero() {
           <div>
             <motion.div {...rise(0)} className="flex items-center gap-3">
               <span className="eyebrow">Enterprise AI Engineering</span>
-              <span className="font-mono text-xs text-muted">Est. 1998</span>
             </motion.div>
 
             <h1 className="mt-7 text-[clamp(2.6rem,1.6rem+4vw,5.2rem)] font-medium leading-[0.98] tracking-[-0.035em] text-ink">
@@ -47,27 +48,22 @@ export default function Hero() {
             </h1>
 
             <motion.p {...rise(0.3)} className="mt-7 max-w-lg text-lg leading-relaxed text-ink-soft">
-              An AI-native engineering partner. Twenty-five years, 600+ clients,
-              20+ countries — shipping enterprise software with governance built in.
+              An AI-native engineering partner. Senior teams that take ownership of
+              the hard parts — legacy migration, data correctness, release risk — and
+              leave you with systems your own engineers can run.
             </motion.p>
 
             <motion.div {...rise(0.4)} className="mt-9 flex flex-wrap items-center gap-4">
               <Button href="/contact" size="lg" arrow>
                 Start a project
               </Button>
-              <Button href="/case-study" variant="outline" size="lg">
-                View our work
+              <Button href="/services" variant="outline" size="lg">
+                What we do
               </Button>
             </motion.div>
 
-            <motion.div
-              {...rise(0.52)}
-              className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-2 font-mono text-xs uppercase tracking-[0.14em] text-muted"
-            >
-              <span>AWS · Microsoft · Google Cloud Partner</span>
-              <span>ISO 27001</span>
-              <span>CMMI Level 5</span>
-            </motion.div>
+            {/* Trust bar intentionally omitted. Add a claim here only when Maplecode
+                itself holds it — no inherited certifications or partner badges. */}
           </div>
 
           {/* AI-core illustration + floating cards */}
@@ -93,20 +89,27 @@ export default function Hero() {
             {/* floating tech cluster */}
             <div className="glass animate-float absolute bottom-4 right-0 rounded-2xl p-4">
               <div className="flex gap-2">
-                {heroTech.slice(0, 5).map((t) => (
-                  <span key={t} className="relative grid h-8 w-8 place-items-center rounded-lg border border-line bg-white">
-                    <Image src={`/images/icons/${t}.svg`} alt={t} width={18} height={18} className="h-4 w-4 object-contain" />
+                {heroMarks.map((logo) => (
+                  <span
+                    key={logo.name}
+                    title={logo.name}
+                    className="relative grid h-8 w-8 place-items-center rounded-lg border border-line bg-white"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label={logo.name}
+                      role="img"
+                      className="h-4 w-4"
+                      style={{ fill: logo.hex ?? "currentColor" }}
+                    >
+                      <path d={logo.path ?? ""} />
+                    </svg>
                   </span>
                 ))}
               </div>
               <p className="mt-3 font-heading text-xs font-medium text-ink">20+ technologies, one team</p>
             </div>
 
-            {/* floating stat chip */}
-            <div className="glass absolute -bottom-2 left-6 hidden items-baseline gap-1.5 rounded-full px-4 py-2 sm:flex">
-              <span className="font-heading text-lg font-semibold text-ink">500+</span>
-              <span className="text-xs text-muted">employees</span>
-            </div>
           </motion.div>
         </div>
       </div>

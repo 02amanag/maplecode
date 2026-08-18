@@ -6,35 +6,6 @@ import type { Testimonial } from "@/components/ui/TestimonialSlider";
 // and holds their permission to use the mark.
 export const clientLogos: AssetImage[] = [];
 
-const techStack: [string, string][] = [
-  ["react-native", "React"],
-  ["nodejs", "Node.js"],
-  ["python", "Python"],
-  ["java", "Java"],
-  ["typescript", "TypeScript"],
-  ["angular", "Angular"],
-  ["nextjs", "Next.js"],
-  ["dotNet", ".NET"],
-  ["php", "PHP"],
-  ["flutter", "Flutter"],
-  ["swift", "Swift"],
-  ["kotlin", "Kotlin"],
-  ["aws", "AWS"],
-  ["azure", "Azure"],
-  ["googleCloud", "Google Cloud"],
-  ["kubernetes", "Kubernetes"],
-  ["docker", "Docker"],
-  ["mongodb", "MongoDB"],
-  ["postgresql", "PostgreSQL"],
-  ["tensorflow", "TensorFlow"],
-  ["openAi", "OpenAI"],
-];
-
-export const techLogos: AssetImage[] = techStack.map(([slug, label]) => ({
-  src: `/images/icons/${slug}.svg`,
-  alt: label,
-}));
-
 // TODO: fill in with Maplecode's own verifiable figures.
 export const homeStats: Stat[] = [];
 

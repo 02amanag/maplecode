@@ -42,16 +42,15 @@ export default function PrivacyPolicyPage() {
               Who We Are
             </h2>
             <p className="mb-2 leading-relaxed text-ink-soft">
-              Maplecode Pvt. Ltd. is a global{" "}
-              <Link href="/software-development-services" className="text-accent underline underline-offset-2">
+              Maplecode is a{" "}
+              <Link href="/custom-software-development" className="text-accent underline underline-offset-2">
                 software development
               </Link>{" "}
               and{" "}
-              <Link href="/it-consulting-services" className="text-accent underline underline-offset-2">
-                IT consulting company
+              <Link href="/services" className="text-accent underline underline-offset-2">
+                engineering services company
               </Link>{" "}
-              with development office in Mohali, India, and presence across the United States,
-              United Kingdom, Australia, Canada and the United Arab Emirates.
+              with offices in California, United States and Dubai, United Arab Emirates.
             </p>
             <p className="leading-relaxed text-ink-soft">
               This Privacy Policy explains how we collect, use, share, and protect your personal
@@ -161,8 +160,8 @@ export default function PrivacyPolicyPage() {
             <p className="mb-1 font-bold text-ink">Cross-border Transfers:</p>
             <p className="leading-relaxed text-ink-soft">
               Your data may be transferred to and processed in countries outside your own,
-              including the US, UK, and India. We ensure adequate safeguards (such as standard
-              contractual clauses) are in place for such transfers.
+              including the United States and the United Arab Emirates. We ensure adequate
+              safeguards (such as standard contractual clauses) are in place for such transfers.
             </p>
           </Reveal>
 
@@ -265,7 +264,7 @@ export default function PrivacyPolicyPage() {
             <h4 className="mb-4 font-bold text-ink">Additional Notices</h4>
             <p className="mb-1 font-bold text-ink-soft">For EU/UK Users:</p>
             <p className="mb-3 leading-relaxed text-ink-soft">We comply with GDPR requirements for data transfers and processing.</p>
-            <p className="mb-1 font-bold text-ink-soft">For California (CCPA) and India Users:</p>
+            <p className="mb-1 font-bold text-ink-soft">For California (CCPA) Users:</p>
             <p className="mb-3 leading-relaxed text-ink-soft">
               You may request information on how your data is collected, shared, and used, or
               request deletion by contacting us at{" "}

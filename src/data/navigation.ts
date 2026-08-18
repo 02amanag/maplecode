@@ -73,10 +73,6 @@ export const navigation: NavItem[] = [
     ],
   },
   {
-    label: "Work",
-    href: "/case-study",
-  },
-  {
     label: "Insights",
     href: "/blog",
     children: [
@@ -84,7 +80,7 @@ export const navigation: NavItem[] = [
         title: "Reading",
         items: [
           { label: "Blog", href: "/blog" },
-          { label: "News", href: "/news" },
+          { label: "Resources", href: "/resources" },
         ],
       },
     ],
@@ -105,7 +101,6 @@ export const footerNavigation = {
   technologies: [] as { label: string; href: string }[],
   company: [
     { label: "About Us", href: "/about-us" },
-    { label: "Work", href: "/case-study" },
     { label: "Blog", href: "/blog" },
     { label: "Contact Us", href: "/contact" },
   ],

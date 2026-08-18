@@ -65,7 +65,7 @@ export default function TermsConditionsPage() {
               All terms refer to the offer, acceptance, and consideration of payment necessary to
               undertake our services to the Client in the most appropriate manner for the purpose
               of meeting the Client&rsquo;s needs in respect of the provision of the Company&rsquo;s stated
-              services, in accordance with the applicable laws of India.
+              services, in accordance with applicable law.
             </p>
           </Reveal>
 
@@ -205,10 +205,15 @@ export default function TermsConditionsPage() {
 
           <Reveal delay={0.06} className="mt-10">
             <h4 className="mb-4 text-lg font-bold text-ink">Governing Law</h4>
+            {/*
+              TODO (legal): governing law and venue must be set by Maplecode's counsel.
+              The inherited text named a jurisdiction Maplecode has no presence in.
+              Do not publish this page until the clause below is completed.
+            */}
             <p className="leading-relaxed text-ink-soft">
               These Terms and Conditions are governed by and construed in accordance with the laws
-              of India, and you submit to the non-exclusive jurisdiction of the courts located in
-              Mohali, Punjab for the resolution of any disputes.
+              of the jurisdiction in which Maplecode is established, and you submit to the
+              non-exclusive jurisdiction of its competent courts for the resolution of any disputes.
             </p>
           </Reveal>
 

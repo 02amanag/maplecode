@@ -3,7 +3,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { registry, registryBySlug } from "@/content/registry";
 import blogIndex from "@/content/blog-index.json";
-import newsIndex from "@/content/news-index.json";
 import type {
   PageContent,
   BlogPost,
@@ -76,19 +75,5 @@ export function getAllBlogSlugs(): string[] {
 
 export function getBlogPost(slug: string): BlogPost | null {
   const file = path.join(ROOT, "blog", `${slug}.json`);
-  return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as BlogPost) : null;
-}
-
-/* ----------------------------- news ----------------------------- */
-export function getNewsIndex(): BlogIndexEntry[] {
-  return newsIndex as BlogIndexEntry[];
-}
-
-export function getAllNewsSlugs(): string[] {
-  return (newsIndex as BlogIndexEntry[]).map((e) => e.slug);
-}
-
-export function getNewsPost(slug: string): BlogPost | null {
-  const file = path.join(ROOT, "news", `${slug}.json`);
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as BlogPost) : null;
 }

@@ -28,13 +28,13 @@ const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; 
   casestudy: {
     eyebrow: "Your project next",
     title: "Let's build something like this.",
-    intro: "Share your challenge and we'll put together the right team, stack, and approach — just like we did for these clients.",
+    intro: "Share your challenge and we'll put together the right team, stack, and approach.",
     button: "Start a conversation",
   },
   testimonial: {
-    eyebrow: "600+ happy clients",
-    title: "Ready to join them?",
-    intro: "From early-stage startups to enterprise teams worldwide — see why 600+ clients trust Maplecode to ship what matters.",
+    eyebrow: "Work with us",
+    title: "Ready to start?",
+    intro: "Tell us what you're building and what's in the way. We'll tell you how we'd approach it — and whether we're the right team for it.",
     button: "Start your project",
   },
   blog: {
@@ -76,8 +76,8 @@ export default function CTASection({
               <Button href={buttonHref} variant="light" size="lg" arrow>
                 {resolvedButton}
               </Button>
-              <Button href="/case-study" variant="outline" size="lg" className="border-paper/25 text-paper hover:bg-paper hover:text-ink">
-                View our work
+              <Button href="/services" variant="outline" size="lg" className="border-paper/25 text-paper hover:bg-paper hover:text-ink">
+                What we do
               </Button>
             </div>
           </div>

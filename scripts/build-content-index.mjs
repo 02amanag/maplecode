@@ -14,8 +14,6 @@ const CONTENT = new URL("../src/content/", import.meta.url).pathname;
 
 const COLLECTIONS = [
   { dir: "blog", index: "blog-index.json" },
-  { dir: "news", index: "news-index.json" },
-  { dir: "thought-leadership", index: "thought-leadership-index.json" },
 ];
 
 /** Index entries carry only what the listing cards render. */

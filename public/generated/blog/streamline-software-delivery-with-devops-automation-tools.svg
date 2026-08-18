@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFAF7"/>
+      <stop offset="100%" stop-color="#F2F1EC"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(43)">
+      <stop offset="0%" stop-color="#337BFF"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#0E0E10" stroke-width="1" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#ground)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <g>
+    <circle cx="1093.52" cy="560.89" r="90" fill="none" stroke="#0B3FA8" stroke-width="2.05" opacity="0.23"/>
+    <circle cx="1079.72" cy="471.96" r="10.8" fill="url(#ramp)" opacity="0.72"/>
+    <circle cx="1093.52" cy="560.89" r="161.62" fill="none" stroke="#0B3FA8" stroke-width="2.5" opacity="0.15"/>
+    <circle cx="974.29" cy="451.78" r="15.11" fill="url(#ramp)" opacity="0.78"/>
+    <circle cx="1093.52" cy="560.89" r="270.74" fill="none" stroke="#0B3FA8" stroke-width="1.06" opacity="0.24"/>
+    <circle cx="1353.78" cy="635.49" r="21.07" fill="url(#ramp)" opacity="0.81"/>
+    <circle cx="1093.52" cy="560.89" r="292.24" fill="none" stroke="#0B3FA8" stroke-width="2.18" opacity="0.27" stroke-dasharray="25.67 34.09"/>
+    <circle cx="1093.52" cy="560.89" r="429.91" fill="none" stroke="#0B3FA8" stroke-width="1.98" opacity="0.21"/>
+    <circle cx="1523.17" cy="575.9" r="9.18" fill="url(#ramp)" opacity="0.85"/>
+    <circle cx="1093.52" cy="560.89" r="488.9" fill="none" stroke="#0B3FA8" stroke-width="1.42" opacity="0.26"/>
+    <circle cx="1093.52" cy="560.89" r="47.33" fill="url(#ramp)" opacity="0.9"/>
+  </g>
+  <rect x="24" y="24" width="1552" height="952" fill="none" stroke="#0E0E10" stroke-width="1.5" opacity="0.10"/>
+</svg>

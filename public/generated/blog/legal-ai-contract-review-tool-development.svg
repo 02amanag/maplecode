@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFAF7"/>
+      <stop offset="100%" stop-color="#F2F1EC"/>
+    </linearGradient>
+    <linearGradient id="ramp" gradientTransform="rotate(24)">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#337BFF"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#0E0E10" stroke-width="1" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#ground)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <g>
+    <rect x="222.17" y="255.15" width="911.47" height="17.14" rx="8.57" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="105.1" y="288.54" width="909.75" height="46.01" rx="23" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="110.6" y="349.08" width="786.57" height="30.8" rx="15.4" fill="url(#ramp)" opacity="0.74"/>
+    <rect x="129.22" y="417.53" width="1281.65" height="31.04" rx="15.52" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="268.86" y="480.36" width="744.7" height="9.18" rx="4.59" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="246.38" y="504.37" width="757.38" height="29.71" rx="14.85" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="181.23" y="555.48" width="1108.76" height="28.43" rx="14.22" fill="none" stroke="#0B3FA8" stroke-width="1.5" opacity="0.32"/>
+    <rect x="227.39" y="621.96" width="755.65" height="23.15" rx="11.58" fill="url(#ramp)" opacity="0.84"/>
+  </g>
+  <rect x="24" y="24" width="1552" height="952" fill="none" stroke="#0E0E10" stroke-width="1.5" opacity="0.10"/>
+</svg>

@@ -27,8 +27,8 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-6 max-w-sm text-paper/60 leading-relaxed">
-              AI-native engineering for enterprise transformation. 25+ years, 600+
-              clients, delivered across 20+ countries.
+              AI-native engineering for enterprise transformation. Senior teams,
+              documented handover, systems you can run without us.
             </p>
             {footerNavigation.social.length > 0 && (
             <div className="mt-8 flex gap-3">
