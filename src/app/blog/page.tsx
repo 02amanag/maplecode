@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Breadcrumb from "@/components/ui/Breadcrumb";
-import Badge from "@/components/ui/Badge";
 import Reveal from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import PostCard from "@/components/blog/PostCard";
@@ -25,25 +24,24 @@ export default function BlogPage() {
 
   return (
     <>
-      <section className="pt-32 pb-12 md:pt-40">
+      <section className="wash-top pt-32 pb-12 md:pt-40">
         <div className="container-wide">
-          <Reveal>
+          <div className="rise">
             <Breadcrumb items={[{ label: "Blog" }]} />
-          </Reveal>
-          <Reveal delay={0.05} className="mt-8">
-            <Badge>Writing</Badge>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h1 className="mt-6 max-w-3xl text-[length:var(--text-h1)] font-medium leading-[1.02] tracking-[-0.03em] text-ink">
-              From the Maplecode engineering lab.
+          </div>
+          <div className="rise" style={{ "--d": "0.06s" } as React.CSSProperties}>
+            <span className="label mt-9 block">Writing</span>
+            <h1 className="mt-6 max-w-3xl text-[length:var(--text-h1)]">
+              Notes from the work.
             </h1>
-          </Reveal>
-          <Reveal delay={0.16}>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">
-              Notes on AI, cloud, security and the craft of shipping
-              enterprise software.
+          </div>
+          <div className="rise" style={{ "--d": "0.12s" } as React.CSSProperties}>
+            <p className="mt-8 max-w-2xl text-[1.1rem] leading-relaxed text-ink-soft">
+              Written when we learn something worth writing down, not on a content
+              calendar. Mostly the parts of a build that went differently than
+              expected.
             </p>
-          </Reveal>
+          </div>
         </div>
       </section>
 
@@ -52,7 +50,7 @@ export default function BlogPage() {
           <div className="container-wide">
             <Reveal>
               <Link href={`/blog/${featured.slug}`} className="group grid gap-8 lg:grid-cols-2 lg:items-center">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-3xl border border-line bg-surface">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[4px] border border-line bg-surface">
                   {featured.heroImage ? (
                     <Image
                       src={featured.heroImage}
@@ -63,18 +61,18 @@ export default function BlogPage() {
                       className="object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                   ) : (
-                    <div className="absolute inset-0 grid place-items-center p-8 text-center font-heading text-xl text-muted">
+                    <div className="absolute inset-0 grid place-items-center p-8 text-center font-display text-xl text-muted">
                       {featured.title}
                     </div>
                   )}
                 </div>
                 <div>
                   <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.12em] text-muted">
-                    <span className="text-accent">Latest</span>
+                    <span className="text-accent-ink">Latest</span>
                     {formatDate(featured.date) && <span>{formatDate(featured.date)}</span>}
                     {featured.readingTime && <span>{featured.readingTime} min read</span>}
                   </div>
-                  <h2 className="mt-5 text-[length:var(--text-h2)] font-medium leading-tight tracking-tight text-ink transition-colors group-hover:text-accent">
+                  <h2 className="mt-5 text-[length:var(--text-h2)] font-medium leading-tight tracking-tight text-ink transition-colors group-hover:text-accent-ink">
                     {featured.title}
                   </h2>
                   <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-soft line-clamp-3">

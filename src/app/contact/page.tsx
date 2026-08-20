@@ -9,7 +9,7 @@ import { socialIcons } from "@/components/ui/icons";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Talk to Maplecode. Offices in California (USA) and Dubai (UAE).",
+    "Talk to Maplecode. Describe the system and the deadline, and we will tell you what we would do first.",
   alternates: { canonical: "/contact" },
 };
 
@@ -34,8 +34,8 @@ export default function ContactPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-6 max-w-md text-lg leading-relaxed text-ink-soft">
-                Tell us where you are and where you want to be. We&rsquo;ll bring the
-                engineering, the AI and the governance to get you there.
+                Describe the system and the deadline. We will come back with what we
+                would do first — including when the answer is that you do not need us.
               </p>
             </Reveal>
 
@@ -43,7 +43,7 @@ export default function ContactPage() {
               <div className="mt-12 grid gap-8 sm:grid-cols-2">
                 {footerNavigation.offices.map((office) => (
                   <div key={office.city}>
-                    <p className="font-heading font-medium text-ink">{office.city}</p>
+                    <p className="font-display font-medium text-ink">{office.city}</p>
                     <p className="mt-2 text-sm leading-relaxed text-ink-soft">{office.address}</p>
                     {office.phone && (
                       <a

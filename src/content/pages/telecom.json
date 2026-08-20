@@ -1,1 +1,135 @@
-{"slug":"telecom","type":"industry","title":"Telecom & Media","metaTitle":"Software Engineering for Telecom and Media | Maplecode","description":"Network, billing and streaming systems engineered for volumes where per-event cost dominates and a small correctness error becomes a large refund.","hero":{"eyebrow":"Industries","title":"Telecom & Media","lead":["Telecom systems fail differently from most software. The volumes are high enough that a fractional error rate is a material sum of money, and the events keep arriving whether or not your pipeline is healthy."]},"sections":[{"kind":"generic","heading":"At this volume, small errors are expensive","paragraphs":["A rating rule that is wrong in one case per hundred thousand is a rounding error in a test suite and a regulatory problem at production volume. The same arithmetic applies to duplicate event processing, to timestamps that drift between network elements, and to any reconciliation that runs monthly rather than continuously.","So the engineering emphasis sits on idempotency, ordering and reconciliation rather than on features. Every event needs an identity that makes reprocessing safe, and the pipeline needs to reconcile against source counts often enough that a discrepancy is a small correction instead of a restatement."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Mediation and rating","text":"Usage collection and charging where duplicate or out-of-order records are routine and must not become billing errors."},{"title":"Billing and revenue assurance","text":"Reconciliation between network usage, rated events and invoices, designed to surface leakage continuously."},{"title":"OSS/BSS integration","text":"Connecting provisioning, inventory and customer systems that were each built to be the system of record."},{"title":"Network data and observability","text":"High-volume telemetry pipelines where retention cost and query latency are the design drivers."},{"title":"Streaming and content delivery","text":"Delivery, DRM and playback analytics, where quality of experience matters more than aggregate bandwidth."},{"title":"Customer platforms","text":"Self-service, activation and support tooling that reflects network state accurately enough to reduce calls."}]},{"kind":"generic","heading":"Pipelines that survive being behind","paragraphs":["A streaming pipeline's real test is not steady state; it is recovery. When a consumer has been down for two hours, the backlog arrives compressed, out of order, and alongside current traffic. Systems designed only for the steady case fall further behind at exactly the moment they need to catch up.","That means back pressure rather than unbounded buffering, replay that cannot double-count, and watermarks that make late data a defined case. It also means load testing at the burst rate you get after an outage, not the average rate you get on a Tuesday."],"bullets":["Idempotent event identity, so replay is safe by construction","Explicit watermarks and a defined policy for late-arriving records","Back pressure instead of unbounded queues","Continuous reconciliation against source counts, not month-end","Retention tiers decided by query pattern rather than by default"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Can you work with our existing BSS stack?","a":"Yes, and replacing it is rarely the first recommendation. These systems encode years of commercial rules that exist nowhere else. The usual productive path is building alongside them and narrowing their responsibilities, rather than a migration whose main risk is the undocumented pricing logic."},{"q":"How do you approach revenue assurance?","a":"By reconciling counts at every hop — network element to mediation, mediation to rating, rating to invoice — and alerting on divergence rather than on absolute thresholds. Leakage is usually a small persistent gap rather than a dramatic failure, so the detection has to be continuous to be worth anything."},{"q":"What volumes have you designed for?","a":"We would rather discuss your volumes than quote ours, because the architecture turns on your event rate, cardinality and retention needs. Bring those three numbers to a first conversation and the design constraints become clear quickly."},{"q":"Batch or streaming for usage processing?","a":"Streaming for anything customers or fraud controls see quickly; batch remains perfectly reasonable for settlement and reporting. Converting everything to streaming because it is more modern usually adds operational cost without shortening the cycle that actually matters."}]}]}
+{
+  "slug": "telecom",
+  "type": "industry",
+  "title": "Telecom & Media",
+  "metaTitle": "Software Engineering for Telecom and Media | Maplecode",
+  "description": "Network, billing and streaming systems engineered for volumes where per-event cost dominates and a small correctness error becomes a large refund.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Telecom & Media",
+    "lead": [
+      "Telecom systems fail differently from most software. The volumes are high enough that a fractional error rate is a material sum of money, and the events keep arriving whether or not your pipeline is healthy."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "At this volume, small errors are expensive",
+      "paragraphs": [
+        "A rating rule that is wrong in one case per hundred thousand is a rounding error in a test suite and a regulatory problem at production volume. The same arithmetic applies to duplicate event processing, to timestamps that drift between network elements, and to any reconciliation that runs monthly rather than continuously.",
+        "So the engineering emphasis sits on idempotency, ordering and reconciliation rather than on features. Every event needs an identity that makes reprocessing safe, and the pipeline needs to reconcile against source counts often enough that a discrepancy is a small correction instead of a restatement."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Mediation and rating",
+          "text": "Usage collection and charging where duplicate or out-of-order records are routine and must not become billing errors."
+        },
+        {
+          "title": "Billing and revenue assurance",
+          "text": "Reconciliation between network usage, rated events and invoices, designed to surface leakage continuously."
+        },
+        {
+          "title": "OSS/BSS integration",
+          "text": "Connecting provisioning, inventory and customer systems that were each built to be the system of record."
+        },
+        {
+          "title": "Network data and observability",
+          "text": "High-volume telemetry pipelines where retention cost and query latency are the design drivers."
+        },
+        {
+          "title": "Streaming and content delivery",
+          "text": "Delivery, DRM and playback analytics, where quality of experience matters more than aggregate bandwidth."
+        },
+        {
+          "title": "Customer platforms",
+          "text": "Self-service, activation and support tooling that reflects network state accurately enough to reduce calls."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Volume turns rounding into money",
+          "text": "A one per cent error in rating is not a bug report, it is a revenue assurance incident. Correctness at the record level is the whole job."
+        },
+        {
+          "title": "Pipelines must survive being behind",
+          "text": "Backlogs happen. The system has to catch up without double-counting, reordering, or dropping records — and that has to be tested by deliberately falling behind."
+        },
+        {
+          "title": "OSS and BSS speak different languages",
+          "text": "Provisioning and billing disagree about what a customer has. Reconciliation between them is continuous work, not a migration task."
+        },
+        {
+          "title": "Retention is regulated and expensive",
+          "text": "How long records are kept, and in what form, is set by law and by storage cost. Both push in opposite directions and the design has to hold the line."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Pipelines that survive being behind",
+      "paragraphs": [
+        "A streaming pipeline's real test is not steady state; it is recovery. When a consumer has been down for two hours, the backlog arrives compressed, out of order, and alongside current traffic. Systems designed only for the steady case fall further behind at exactly the moment they need to catch up.",
+        "That means back pressure rather than unbounded buffering, replay that cannot double-count, and watermarks that make late data a defined case. It also means load testing at the burst rate you get after an outage, not the average rate you get on a Tuesday."
+      ],
+      "bullets": [
+        "Idempotent event identity, so replay is safe by construction",
+        "Explicit watermarks and a defined policy for late-arriving records",
+        "Back pressure instead of unbounded queues",
+        "Continuous reconciliation against source counts, not month-end",
+        "Retention tiers decided by query pattern rather than by default"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "We do not work on network elements or anything in the signalling path. Our work sits on the data that comes out of the network, not inside it.",
+        "The engagement we decline most often is a billing migration with no parallel run. Running old and new against live traffic until they agree is the only credible way to find the discrepancies, and it has to be in the plan from the start."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can you work with our existing BSS stack?",
+          "a": "Yes, and replacing it is rarely the first recommendation. These systems encode years of commercial rules that exist nowhere else. The usual productive path is building alongside them and narrowing their responsibilities, rather than a migration whose main risk is the undocumented pricing logic."
+        },
+        {
+          "q": "How do you approach revenue assurance?",
+          "a": "By reconciling counts at every hop — network element to mediation, mediation to rating, rating to invoice — and alerting on divergence rather than on absolute thresholds. Leakage is usually a small persistent gap rather than a dramatic failure, so the detection has to be continuous to be worth anything."
+        },
+        {
+          "q": "What volumes have you designed for?",
+          "a": "We would rather discuss your volumes than quote ours, because the architecture turns on your event rate, cardinality and retention needs. Bring those three numbers to a first conversation and the design constraints become clear quickly."
+        },
+        {
+          "q": "Batch or streaming for usage processing?",
+          "a": "Streaming for anything customers or fraud controls see quickly; batch remains perfectly reasonable for settlement and reporting. Converting everything to streaming because it is more modern usually adds operational cost without shortening the cycle that actually matters."
+        }
+      ]
+    }
+  ]
+}

@@ -1,26 +1,17 @@
 import Link from "next/link";
 import Reveal from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
-import { ArrowRight } from "@/components/ui/icons";
 import { formatDate } from "@/lib/format";
 import type { BlogIndexEntry } from "@/types/content";
 
-const ReadMore = ({ light = false }: { light?: boolean }) => (
-  <span
-    className={`inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] ${
-      light ? "text-paper" : "text-ink"
-    }`}
-  >
-    Read more
-    <span className="grid h-6 w-6 place-items-center rounded-full bg-accent text-white">
-      <ArrowRight className="h-3.5 w-3.5" />
-    </span>
-  </span>
-);
-
+/**
+ * Writing teaser. Deliberately typographic — no hero thumbnails. The generated
+ * blog art is a hairline drawing, and shrinking it into a card thumbnail turns
+ * it into grey mush (docs/BRAND-UI-REVAMP.md §2.4, `quilt`).
+ */
 export default function BlogTeaser({
   posts,
-  heading = "From the Maplecode Engineering Lab",
+  heading = "From the writing",
   lead,
 }: {
   posts: BlogIndexEntry[];
@@ -28,69 +19,64 @@ export default function BlogTeaser({
   lead?: string;
 }) {
   if (posts.length < 3) return null;
-  const [featured, ...grid] = posts.slice(0, 5);
+  const [lead_post, ...rest] = posts.slice(0, 4);
 
   return (
-    <section className="section bg-paper-2">
+    <section className="section wash-right border-t border-line">
       <div className="container-wide">
-        <Reveal className="mx-auto mb-12 max-w-2xl text-center">
-          <h2 className="text-[length:var(--text-h2)] font-medium tracking-tight text-ink">
-            {heading}
-          </h2>
-          {lead && <p className="mt-4 leading-relaxed text-ink-soft">{lead}</p>}
-        </Reveal>
-
-        <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr]">
-          {/* featured (dark) */}
+        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <Reveal className="max-w-2xl">
+            <span className="label">Writing</span>
+            <h2 className="mt-6 text-[length:var(--text-h2)]">{heading}</h2>
+            {lead && <p className="mt-5 max-w-xl text-ink-soft">{lead}</p>}
+          </Reveal>
           <Reveal>
             <Link
-              href={`/blog/${featured.slug}`}
-              className="section-dark group flex h-full flex-col justify-between rounded-2xl p-8"
+              href="/blog"
+              className="link-underline font-mono text-[0.8rem] uppercase tracking-[0.14em] text-ink"
             >
-              <div>
-                {featured.category && (
-                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-accent-2">
-                    {featured.category}
-                  </span>
+              All writing
+            </Link>
+          </Reveal>
+        </div>
+
+        <div className="mt-14 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
+          {/* the most recent post, given room */}
+          <Reveal>
+            <Link href={`/blog/${lead_post.slug}`} className="group block border-t border-ink pt-6">
+              <div className="flex items-center gap-4 font-mono text-[0.72rem] uppercase tracking-[0.14em] text-muted">
+                {lead_post.category && (
+                  <span className="text-accent-ink">{lead_post.category}</span>
                 )}
-                <span className="mt-6 block font-heading text-5xl leading-none text-paper/20">&ldquo;</span>
-                <h3 className="mt-4 font-heading text-2xl font-medium leading-snug tracking-tight text-paper">
-                  {featured.title}
-                </h3>
-                {featured.description && (
-                  <p className="mt-3 text-sm leading-relaxed text-paper/65 line-clamp-3">
-                    {featured.description}
-                  </p>
-                )}
+                <span>{formatDate(lead_post.date)}</span>
+                {lead_post.readingTime && <span>{lead_post.readingTime} min</span>}
               </div>
-              <div className="mt-8 border-t border-paper/15 pt-5">
-                <ReadMore light />
-              </div>
+              <h3 className="mt-5 font-display text-[length:var(--text-h3)] leading-tight text-ink">
+                <span className="link-underline">{lead_post.title}</span>
+              </h3>
+              {lead_post.description && (
+                <p className="mt-4 max-w-xl leading-relaxed text-ink-soft">
+                  {lead_post.description}
+                </p>
+              )}
             </Link>
           </Reveal>
 
-          {/* 2x2 grid */}
-          <Stagger className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
-            {grid.map((post) => (
-              <StaggerItem key={post.slug} className="h-full">
-                <Link href={`/blog/${post.slug}`} className="group flex h-full flex-col bg-surface p-6 transition-colors hover:bg-paper">
-                  {post.category && (
-                    <span className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-accent">
-                      {post.category}
-                    </span>
-                  )}
-                  <h3 className="mt-3 font-heading text-lg font-medium leading-snug tracking-tight text-ink transition-colors group-hover:text-accent">
-                    {post.title}
-                  </h3>
-                  {post.description && (
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft line-clamp-2">
-                      {post.description}
-                    </p>
-                  )}
-                  <div className="mt-5 flex items-center justify-between">
-                    <span className="font-mono text-xs text-muted">{formatDate(post.date)}</span>
-                    <ReadMore />
+          {/* the next three, as an index */}
+          <Stagger className="border-t border-line">
+            {rest.map((post) => (
+              <StaggerItem key={post.slug}>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="group block border-b border-line py-5"
+                >
+                  <div className="flex items-center gap-4 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted">
+                    {post.category && <span className="text-accent-ink">{post.category}</span>}
+                    <span>{formatDate(post.date)}</span>
                   </div>
+                  <h3 className="mt-2.5 font-display text-[1.15rem] leading-snug text-ink">
+                    <span className="link-underline">{post.title}</span>
+                  </h3>
                 </Link>
               </StaggerItem>
             ))}

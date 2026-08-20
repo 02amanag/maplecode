@@ -4,16 +4,17 @@ import Reveal from "@/components/motion/Reveal";
 
 interface SectionHeadingProps {
   eyebrow?: string;
+  /** Sequence marker. Only pass this where the order carries meaning —
+      ledger and branch-rail sections. See docs/BRAND-UI-REVAMP.md §2.4. */
   index?: string;
   title: ReactNode;
   intro?: string;
   align?: "left" | "center";
   className?: string;
-  /** Render on a dark section (inverts text colors). */
+  /** Render on the dark ground. */
   invert?: boolean;
 }
 
-/** Editorial section header — mono eyebrow + large display title + optional intro. */
 export default function SectionHeading({
   eyebrow,
   index,
@@ -25,44 +26,25 @@ export default function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <Reveal
-      className={cn(
-        "max-w-3xl",
-        align === "center" && "mx-auto text-center",
-        className
-      )}
+      className={cn("max-w-3xl", align === "center" && "mx-auto text-center", className)}
     >
       {(eyebrow || index) && (
         <div
           className={cn(
-            "mb-5 flex items-center gap-3",
+            "mb-6 flex items-baseline gap-3",
             align === "center" && "justify-center"
           )}
         >
-          {index && (
-            <span className={cn("section-index", invert && "text-paper/50")}>{index}</span>
-          )}
-          {eyebrow && (
-            <span className={cn("eyebrow", invert && "text-paper/60")}>{eyebrow}</span>
-          )}
+          {index && <span className="seq">{index}</span>}
+          {eyebrow && <span className="label">{eyebrow}</span>}
         </div>
       )}
-      <h2
-        className={cn(
-          "text-[length:var(--text-h2)] font-medium tracking-tight",
-          invert ? "text-paper" : "text-ink"
-        )}
-      >
-        {title}
-      </h2>
-      <div
-        className={cn("mt-4 h-0.5 w-10 rounded-full", align === "center" && "mx-auto")}
-        style={{ background: invert ? "rgba(255,255,255,0.2)" : "linear-gradient(90deg, #337bff, #06b6d4)" }}
-      />
+      <h2 className="text-[length:var(--text-h2)]">{title}</h2>
       {intro && (
         <p
           className={cn(
-            "mt-5 text-lg leading-relaxed",
-            invert ? "text-paper/70" : "text-ink-soft",
+            "mt-6 max-w-2xl text-[1.05rem] leading-relaxed",
+            invert ? "text-canvas/70" : "text-ink-soft",
             align === "center" && "mx-auto"
           )}
         >

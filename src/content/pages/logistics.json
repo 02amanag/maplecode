@@ -1,1 +1,135 @@
-{"slug":"logistics","type":"industry","title":"Logistics","metaTitle":"Software Engineering for Logistics | Maplecode","description":"Transport, warehouse and visibility systems built for a world where the physical event has already happened and your data is still catching up with it.","hero":{"eyebrow":"Industries","title":"Logistics","lead":["In logistics the software is always behind reality. The truck has already left, the pallet has already moved, the scan happened four minutes ago in a yard with no signal. Systems that assume otherwise produce confident answers that are wrong."]},"sections":[{"kind":"generic","heading":"Your data is a lagging, incomplete record","paragraphs":["A consignment's state arrives from carrier APIs of varying honesty, driver devices that were offline, EDI messages in inconsistent dialects, and scans that occasionally happen out of order. Treating any of it as the authoritative present tense is the root of most logistics data problems.","What works is modelling events rather than current state — an append-only record of what was reported and when, with current position derived from it. That makes late and out-of-order arrivals a normal case instead of a corruption, and it means you can answer what you knew at the time, which is the question that matters in a dispute."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Transport management","text":"Planning, tendering and execution across carriers, including the exception handling that is most of the operational day."},{"title":"Route optimisation","text":"Constraint-aware routing that accounts for time windows, vehicle limits and driver hours, and degrades sensibly under a tight deadline."},{"title":"Warehouse systems","text":"Receiving, picking and inventory accuracy, designed for handheld use in cold, noisy places by people wearing gloves."},{"title":"Track and trace","text":"Shipment visibility that reconciles conflicting carrier reports rather than displaying whichever arrived last."},{"title":"Freight settlement","text":"Rating, audit and invoice reconciliation, where the disagreement is usually about which accessorial applied."},{"title":"Carrier and EDI integration","text":"Onboarding carriers whose interfaces range from a clean REST API to a fixed-width file at 2am."}]},{"kind":"generic","heading":"Exceptions are the product","paragraphs":["Almost every logistics interface is designed around the shipment that goes to plan, and almost every hour of operational effort goes to the ones that do not. A screen that shows a green path beautifully and buries the failed delivery three clicks deep has optimised for the wrong case.","We design the exception path first: what an operator sees when a scan is missing, a carrier contradicts itself, or an address will not geocode. Getting that right is worth more than any amount of dashboard polish, because it is where the labour actually is."],"bullets":["Event-sourced shipment state, so late data is normal rather than corrupting","Exception queues designed as the primary workflow, not an afterthought","Conflicting carrier reports reconciled with a visible, explainable rule","Offline-tolerant mobile capture, syncing without duplicate events","Time zones and daylight saving handled once, properly, at the boundary"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Can you integrate with any carrier?","a":"Practically, yes, though effort varies enormously. A modern REST API is days; a carrier with a bespoke EDI dialect and no sandbox is weeks, most of it spent discovering undocumented behaviour. We size each one individually rather than quoting an average that will be wrong in both directions."},{"q":"Should we build or buy a TMS?","a":"Buy, for the great majority of operations. The category is mature and your differentiation is rarely in tendering mechanics. Building is defensible when your model genuinely does not fit — unusual multi-leg flows, or optimisation that is itself the commercial advantage. We will tell you which case you are in."},{"q":"How accurate can estimated arrival times be?","a":"More accurate than most carriers publish, and less than customers want. Useful predictions need historical performance on that lane, with that carrier, at that time of year. The honest deliverable is a confidence range; a single reassuring timestamp trains people to distrust the system."},{"q":"How do you handle devices that go offline?","a":"By treating offline as the expected state. Capture is local first, queued, and synced with idempotent event identifiers so a retry cannot double-count a scan. Designs that assume connectivity produce duplicate or missing movements in exactly the yards and basements where scanning happens."}]}]}
+{
+  "slug": "logistics",
+  "type": "industry",
+  "title": "Logistics",
+  "metaTitle": "Software Engineering for Logistics | Maplecode",
+  "description": "Transport, warehouse and visibility systems built for a world where the physical event has already happened and your data is still catching up with it.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Logistics",
+    "lead": [
+      "In logistics the software is always behind reality. The truck has already left, the pallet has already moved, the scan happened four minutes ago in a yard with no signal. Systems that assume otherwise produce confident answers that are wrong."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Your data is a lagging, incomplete record",
+      "paragraphs": [
+        "A consignment's state arrives from carrier APIs of varying honesty, driver devices that were offline, EDI messages in inconsistent dialects, and scans that occasionally happen out of order. Treating any of it as the authoritative present tense is the root of most logistics data problems.",
+        "What works is modelling events rather than current state — an append-only record of what was reported and when, with current position derived from it. That makes late and out-of-order arrivals a normal case instead of a corruption, and it means you can answer what you knew at the time, which is the question that matters in a dispute."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Transport management",
+          "text": "Planning, tendering and execution across carriers, including the exception handling that is most of the operational day."
+        },
+        {
+          "title": "Route optimisation",
+          "text": "Constraint-aware routing that accounts for time windows, vehicle limits and driver hours, and degrades sensibly under a tight deadline."
+        },
+        {
+          "title": "Warehouse systems",
+          "text": "Receiving, picking and inventory accuracy, designed for handheld use in cold, noisy places by people wearing gloves."
+        },
+        {
+          "title": "Track and trace",
+          "text": "Shipment visibility that reconciles conflicting carrier reports rather than displaying whichever arrived last."
+        },
+        {
+          "title": "Freight settlement",
+          "text": "Rating, audit and invoice reconciliation, where the disagreement is usually about which accessorial applied."
+        },
+        {
+          "title": "Carrier and EDI integration",
+          "text": "Onboarding carriers whose interfaces range from a clean REST API to a fixed-width file at 2am."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Every carrier disagrees",
+          "text": "Status codes, timestamps and event granularity differ by partner and by lane. Normalisation is the system; the tracking screen is the easy part."
+        },
+        {
+          "title": "Events arrive late and out of order",
+          "text": "A scan uploaded six hours after it happened is normal. Anything that assumes ordered, timely events will show customers a confidently wrong status."
+        },
+        {
+          "title": "Exceptions are the workload",
+          "text": "The happy path is a small fraction of operator time. Design for the delayed, split, damaged and re-routed consignment or you have automated the easy part only."
+        },
+        {
+          "title": "Settlement follows the data",
+          "text": "Freight invoices are disputed against the same event stream. If tracking and billing disagree, someone reconciles it by hand, every week, forever."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Exceptions are the product",
+      "paragraphs": [
+        "Almost every logistics interface is designed around the shipment that goes to plan, and almost every hour of operational effort goes to the ones that do not. A screen that shows a green path beautifully and buries the failed delivery three clicks deep has optimised for the wrong case.",
+        "We design the exception path first: what an operator sees when a scan is missing, a carrier contradicts itself, or an address will not geocode. Getting that right is worth more than any amount of dashboard polish, because it is where the labour actually is."
+      ],
+      "bullets": [
+        "Event-sourced shipment state, so late data is normal rather than corrupting",
+        "Exception queues designed as the primary workflow, not an afterthought",
+        "Conflicting carrier reports reconciled with a visible, explainable rule",
+        "Offline-tolerant mobile capture, syncing without duplicate events",
+        "Time zones and daylight saving handled once, properly, at the boundary"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "If your operation runs on a carrier portal and a spreadsheet and it works, a custom transport system is unlikely to pay for itself. We would rather tell you that than build it.",
+        "We also avoid route optimisation projects scoped without the dispatchers. They carry constraints that never appear in the data — which driver knows which site, which customer will refuse a late delivery — and a solver that ignores those produces plans nobody follows."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can you integrate with any carrier?",
+          "a": "Practically, yes, though effort varies enormously. A modern REST API is days; a carrier with a bespoke EDI dialect and no sandbox is weeks, most of it spent discovering undocumented behaviour. We size each one individually rather than quoting an average that will be wrong in both directions."
+        },
+        {
+          "q": "Should we build or buy a TMS?",
+          "a": "Buy, for the great majority of operations. The category is mature and your differentiation is rarely in tendering mechanics. Building is defensible when your model genuinely does not fit — unusual multi-leg flows, or optimisation that is itself the commercial advantage. We will tell you which case you are in."
+        },
+        {
+          "q": "How accurate can estimated arrival times be?",
+          "a": "More accurate than most carriers publish, and less than customers want. Useful predictions need historical performance on that lane, with that carrier, at that time of year. The honest deliverable is a confidence range; a single reassuring timestamp trains people to distrust the system."
+        },
+        {
+          "q": "How do you handle devices that go offline?",
+          "a": "By treating offline as the expected state. Capture is local first, queued, and synced with idempotent event identifiers so a retry cannot double-count a scan. Designs that assume connectivity produce duplicate or missing movements in exactly the yards and basements where scanning happens."
+        }
+      ]
+    }
+  ]
+}

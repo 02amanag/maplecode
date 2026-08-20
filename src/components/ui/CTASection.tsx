@@ -1,5 +1,6 @@
 import { Button } from "./Button";
 import Reveal from "@/components/motion/Reveal";
+import { BranchGlyph } from "@/components/brand/BranchRail";
 
 export type CTAVariant = "default" | "service" | "casestudy" | "blog";
 
@@ -15,31 +16,35 @@ interface CTASectionProps {
 const copy: Record<CTAVariant, { eyebrow: string; title: string; intro: string; button: string }> = {
   default: {
     eyebrow: "Start here",
-    title: "Let's build what's next.",
-    intro: "Tell us where you are and where you want to be. We'll bring the engineering, the AI, and the governance to get you there.",
-    button: "Talk with us",
+    title: "Tell us what you are trying to ship.",
+    intro:
+      "One call, no deck. Describe the system and the deadline, and we will tell you what we would do first — including when the answer is that you do not need us.",
+    button: "Start a conversation",
   },
   service: {
-    eyebrow: "Free consultation",
-    title: "Ready to start your project?",
-    intro: "Get a free technical discovery call. We'll map the right team, stack, and timeline to match your goals — no obligation.",
-    button: "Book a free call",
+    eyebrow: "Scoping call",
+    title: "Bring us the part that is stuck.",
+    intro:
+      "Send the constraint you are working around and we will come back with an approach, a rough shape of the work, and what it would take to hand it over.",
+    button: "Start a conversation",
   },
   casestudy: {
-    eyebrow: "Your project next",
-    title: "Let's build something like this.",
-    intro: "Share your challenge and we'll put together the right team, stack, and approach.",
+    eyebrow: "Similar problem?",
+    title: "Most of this work starts the same way.",
+    intro:
+      "Someone inherits a system nobody documented and needs it to do something new. If that sounds familiar, start here.",
     button: "Start a conversation",
   },
   blog: {
     eyebrow: "Work with us",
-    title: "Insights into action.",
-    intro: "We don't just write about engineering — we build it. Tell us your challenge and let's turn this into something real.",
-    button: "Talk with us",
+    title: "We write about what we build.",
+    intro:
+      "If a piece here matched a problem you are having, the fastest next step is a call about your version of it.",
+    button: "Start a conversation",
   },
 };
 
-/** Full-width dark CTA band — the inverted contrast moment. */
+/** The inverted anchor at the foot of every page. Full-bleed, not a card. */
 export default function CTASection({
   title,
   intro,
@@ -49,35 +54,25 @@ export default function CTASection({
   variant = "default",
 }: CTASectionProps) {
   const c = copy[variant];
-  const resolvedTitle = title ?? c.title;
-  const resolvedIntro = intro ?? c.intro;
-  const resolvedButton = buttonText ?? c.button;
-  const resolvedEyebrow = eyebrow ?? c.eyebrow;
 
   return (
-    <section className="section">
+    <section className="section surface-dark-deep on-dark wash-dark">
       <div className="container-wide">
-        <Reveal className="bg-brand-gradient grain relative overflow-hidden rounded-[28px] px-8 py-16 md:px-16 md:py-24">
-          <div className="relative z-10 max-w-3xl">
-            <span className="font-mono text-xs uppercase tracking-[0.18em] text-white/70">{resolvedEyebrow}</span>
-            <h2 className="mt-6 text-[length:var(--text-h1)] font-medium leading-[1.02] tracking-tight text-paper">
-              {resolvedTitle}
-            </h2>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-paper/70">
-              {resolvedIntro}
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Button href={buttonHref} variant="light" size="lg" arrow>
-                {resolvedButton}
-              </Button>
-              <Button href="/services" variant="outline" size="lg" className="border-paper/25 text-paper hover:bg-paper hover:text-ink">
-                What we do
-              </Button>
-            </div>
+        <Reveal className="max-w-3xl">
+          <BranchGlyph className="mb-10 opacity-70" />
+          <span className="label">{eyebrow ?? c.eyebrow}</span>
+          <h2 className="mt-7 text-[length:var(--text-h1)]">{title ?? c.title}</h2>
+          <p className="mt-7 max-w-xl text-[1.05rem] leading-relaxed text-canvas/70">
+            {intro ?? c.intro}
+          </p>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Button href={buttonHref} size="lg" arrow>
+              {buttonText ?? c.button}
+            </Button>
+            <Button href="/services" variant="light" size="lg">
+              What we do
+            </Button>
           </div>
-          <span className="pointer-events-none absolute -right-6 -bottom-16 select-none font-heading text-[18rem] leading-none text-paper/4 md:text-[26rem]">
-            &rarr;
-          </span>
         </Reveal>
       </div>
     </section>

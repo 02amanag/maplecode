@@ -1,1 +1,135 @@
-{"slug":"manufacturing","type":"industry","title":"Manufacturing","metaTitle":"Software Engineering for Manufacturing | Maplecode","description":"Shop-floor and supply chain systems built around OT network realities, plant latency and the fact that a line stopping costs money by the minute.","hero":{"eyebrow":"Industries","title":"Manufacturing","lead":["On a plant floor, the constraint is rarely the software. It is that the line cannot stop, the network was designed for isolation rather than convenience, and the equipment predates most of the protocols you would prefer to use."]},"sections":[{"kind":"generic","heading":"The plant sets the architecture","paragraphs":["Consumer-scale patterns assume reliable connectivity and tolerance for a retry. A production line assumes neither. If a control decision depends on a round trip to a cloud region, then a fibre cut is an outage on the line, and no amount of resilience engineering in the cloud changes that.","So the useful question is where each decision has to be made. Latency-sensitive and safety-adjacent logic stays local, near the equipment. Aggregation, analytics and planning go upstream, where scale is cheap. Getting that split right early avoids the far more expensive discovery that a feature cannot work where it was built."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Shop-floor data collection","text":"Telemetry from PLCs, sensors and older equipment over OPC UA, Modbus and whatever the machine actually speaks."},{"title":"MES and production visibility","text":"Order, batch and throughput tracking that reconciles with what the line physically produced rather than what was planned."},{"title":"Predictive and condition-based maintenance","text":"Models with an honest false-positive cost, because an unnecessary teardown is not a free outcome."},{"title":"Quality and traceability","text":"Genealogy from raw material to shipped unit, complete enough to scope a recall narrowly instead of broadly."},{"title":"Supply chain and planning integration","text":"Connecting ERP planning to actual plant state, so the schedule reflects the constraint rather than the forecast."},{"title":"OT/IT boundary engineering","text":"Getting data out of segmented networks without turning the segmentation into decoration."}]},{"kind":"generic","heading":"Security without breaking segmentation","paragraphs":["OT networks are isolated for good reason, and the pressure to expose them for analytics is where a lot of industrial risk now originates. The answer is not to flatten the network so the dashboard is easier to build.","Data should leave the plant through a narrow, one-directional path that cannot be used to reach back in. That constrains what is possible — some appealing remote-control features simply should not be built — and we would rather have that argument during design than after an incident."],"bullets":["One-way data egress by default; inbound control treated as exceptional","Local buffering so a network loss does not lose production history","Time synchronisation and ordering handled explicitly, not assumed","Changes staged and rehearsed against planned downtime windows","Failure modes agreed with plant engineering, not just with IT"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Can you work with our legacy equipment?","a":"Usually, though sometimes only by reading what it emits rather than talking to it properly. Machines without a modern interface can often be instrumented externally. Where the only option is a protocol converter of uncertain reliability, we will say that the data quality will reflect it."},{"q":"Does this require downtime to implement?","a":"Data collection generally does not. Anything that touches control paths does, and should — commissioning changes on a running line is not a risk worth taking to save a maintenance window. We plan around your shutdowns rather than asking you to create one."},{"q":"Should analytics run at the edge or in the cloud?","a":"Both, split by latency and consequence. Anything the line depends on within seconds runs locally. Cross-site comparison, model training and long-horizon analysis run centrally where compute is cheap. The mistake is choosing one for architectural tidiness."},{"q":"How do you handle multiple sites with different equipment?","a":"By normalising at the boundary rather than pretending the sites are identical. Each plant gets a local adapter producing a common shape; the differences are contained where they exist instead of leaking into every downstream consumer."}]}]}
+{
+  "slug": "manufacturing",
+  "type": "industry",
+  "title": "Manufacturing",
+  "metaTitle": "Software Engineering for Manufacturing | Maplecode",
+  "description": "Shop-floor and supply chain systems built around OT network realities, plant latency and the fact that a line stopping costs money by the minute.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Manufacturing",
+    "lead": [
+      "On a plant floor, the constraint is rarely the software. It is that the line cannot stop, the network was designed for isolation rather than convenience, and the equipment predates most of the protocols you would prefer to use."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The plant sets the architecture",
+      "paragraphs": [
+        "Consumer-scale patterns assume reliable connectivity and tolerance for a retry. A production line assumes neither. If a control decision depends on a round trip to a cloud region, then a fibre cut is an outage on the line, and no amount of resilience engineering in the cloud changes that.",
+        "So the useful question is where each decision has to be made. Latency-sensitive and safety-adjacent logic stays local, near the equipment. Aggregation, analytics and planning go upstream, where scale is cheap. Getting that split right early avoids the far more expensive discovery that a feature cannot work where it was built."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Shop-floor data collection",
+          "text": "Telemetry from PLCs, sensors and older equipment over OPC UA, Modbus and whatever the machine actually speaks."
+        },
+        {
+          "title": "MES and production visibility",
+          "text": "Order, batch and throughput tracking that reconciles with what the line physically produced rather than what was planned."
+        },
+        {
+          "title": "Predictive and condition-based maintenance",
+          "text": "Models with an honest false-positive cost, because an unnecessary teardown is not a free outcome."
+        },
+        {
+          "title": "Quality and traceability",
+          "text": "Genealogy from raw material to shipped unit, complete enough to scope a recall narrowly instead of broadly."
+        },
+        {
+          "title": "Supply chain and planning integration",
+          "text": "Connecting ERP planning to actual plant state, so the schedule reflects the constraint rather than the forecast."
+        },
+        {
+          "title": "OT/IT boundary engineering",
+          "text": "Getting data out of segmented networks without turning the segmentation into decoration."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "The equipment predates the software",
+          "text": "Machines with twenty-year service lives, protocols that were never designed for a network, and vendors who consider the interface a support risk."
+        },
+        {
+          "title": "The network is deliberately segmented",
+          "text": "OT and IT separation exists for good reasons. Data crosses that boundary in one direction through a broker, never by opening a firewall for convenience."
+        },
+        {
+          "title": "The line does not stop for a deploy",
+          "text": "Rollouts happen in planned maintenance windows measured in hours, with a rollback that has been rehearsed on a rig rather than argued about in a document."
+        },
+        {
+          "title": "Local first, cloud second",
+          "text": "Edge collection has to keep working through a broken uplink and reconcile afterwards. Any design that assumes connectivity will lose data on the first outage."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Security without breaking segmentation",
+      "paragraphs": [
+        "OT networks are isolated for good reason, and the pressure to expose them for analytics is where a lot of industrial risk now originates. The answer is not to flatten the network so the dashboard is easier to build.",
+        "Data should leave the plant through a narrow, one-directional path that cannot be used to reach back in. That constrains what is possible — some appealing remote-control features simply should not be built — and we would rather have that argument during design than after an incident."
+      ],
+      "bullets": [
+        "One-way data egress by default; inbound control treated as exceptional",
+        "Local buffering so a network loss does not lose production history",
+        "Time synchronisation and ordering handled explicitly, not assumed",
+        "Changes staged and rehearsed against planned downtime windows",
+        "Failure modes agreed with plant engineering, not just with IT"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "We do not touch control systems. PLC logic, safety instrumented systems and anything that can move a machine belongs to your controls engineers and their vendors, and we stay firmly on the read side of that boundary.",
+        "The project we most often turn down is a predictive maintenance programme where no historical failure data exists. Without labelled failures there is nothing to learn from, and a model trained on assumptions will fail quietly and expensively."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can you work with our legacy equipment?",
+          "a": "Usually, though sometimes only by reading what it emits rather than talking to it properly. Machines without a modern interface can often be instrumented externally. Where the only option is a protocol converter of uncertain reliability, we will say that the data quality will reflect it."
+        },
+        {
+          "q": "Does this require downtime to implement?",
+          "a": "Data collection generally does not. Anything that touches control paths does, and should — commissioning changes on a running line is not a risk worth taking to save a maintenance window. We plan around your shutdowns rather than asking you to create one."
+        },
+        {
+          "q": "Should analytics run at the edge or in the cloud?",
+          "a": "Both, split by latency and consequence. Anything the line depends on within seconds runs locally. Cross-site comparison, model training and long-horizon analysis run centrally where compute is cheap. The mistake is choosing one for architectural tidiness."
+        },
+        {
+          "q": "How do you handle multiple sites with different equipment?",
+          "a": "By normalising at the boundary rather than pretending the sites are identical. Each plant gets a local adapter producing a common shape; the differences are contained where they exist instead of leaking into every downstream consumer."
+        }
+      ]
+    }
+  ]
+}

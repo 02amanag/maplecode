@@ -1,5 +1,5 @@
 import Marquee from "@/components/ui/Marquee";
-import SectionHeading from "@/components/ui/SectionHeading";
+import Reveal from "@/components/motion/Reveal";
 import { techLogos, type TechLogo } from "@/data/tech-logos";
 
 /**
@@ -7,19 +7,20 @@ import { techLogos, type TechLogo } from "@/data/tech-logos";
  * scripts/build-tech-logos.mjs for the source and the licence. Four entries
  * carry no mark, because those rights holders asked for theirs not to be
  * redistributed. This strip is marks only, so those are skipped.
+ *
+ * Marks render in their own brand colours, at the owner's request (2026-08-21).
+ * They sit slightly held back and come to full strength on hover, so the band
+ * reads as one strip rather than as twenty-one competing logos.
  */
 function TechItem({ logo }: { logo: TechLogo }) {
   if (!logo.path) return null;
   return (
-    <div
-      title={logo.name}
-      className="mx-7 flex h-20 shrink-0 items-center md:mx-10"
-    >
+    <div title={logo.name} className="mx-7 flex h-16 shrink-0 items-center md:mx-10">
       <svg
         viewBox="0 0 24 24"
         role="img"
         aria-label={logo.name}
-        className="h-10 w-10 opacity-85 transition-opacity duration-300 hover:opacity-100 md:h-12 md:w-12"
+        className="h-9 w-9 opacity-80 transition-opacity duration-300 hover:opacity-100 md:h-10 md:w-10"
         style={{ fill: logo.hex ?? "currentColor" }}
       >
         <path d={logo.path} />
@@ -43,27 +44,21 @@ function Lane({ logos, reverse = false }: { logos: TechLogo[]; reverse?: boolean
 }
 
 export default function TechStrip() {
-  // Logos only. The four entries with no redistributable mark (Java, AWS,
-  // Azure, OpenAI) are omitted here rather than shown as bare text.
   const marks = techLogos.filter((l) => l.path);
   const half = Math.ceil(marks.length / 2);
   return (
-    <section className="section bg-tint">
+    <section className="section-tight surface-accent-tint overflow-hidden">
       <div className="container-wide">
-        <SectionHeading
-          eyebrow="Our stack"
-          title={
-            <>
-              Built with a <span className="text-gradient-brand">modern, proven</span> technology stack.
-            </>
-          }
-          intro="From AI frameworks to cloud-native platforms — we engineer with the tools that scale."
-          align="center"
-          className="mb-14"
-        />
+        <Reveal className="mb-10 flex flex-col gap-3 md:flex-row md:items-baseline md:justify-between">
+          <span className="label">The stack</span>
+          <p className="max-w-xl text-[0.95rem] leading-relaxed text-ink-soft">
+            Twenty-one technologies, one team. We pick from this list; we do not
+            add to it for the sake of a proposal.
+          </p>
+        </Reveal>
       </div>
       <Lane logos={marks.slice(0, half)} />
-      <div className="mt-2">
+      <div className="mt-1">
         <Lane logos={marks.slice(half)} reverse />
       </div>
     </section>

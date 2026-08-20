@@ -13,8 +13,8 @@ export default function ServicesPage() {
     <ListingPage
       type="service"
       eyebrow="Services"
-      title="Engineering services for every layer of the enterprise."
-      intro="From AI and cloud to security, data and managed IT — capabilities that span the full delivery lifecycle, governed end to end."
+      title="Nine practices. Most engagements need two."
+      intro="We would rather tell you which two than sell you the list. Each page below says what the work involves, how an engagement runs, and when we would decline it."
     />
   );
 }

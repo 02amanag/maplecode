@@ -1,1 +1,150 @@
-{"slug":"python-engineering","type":"technology","title":"Python","metaTitle":"Python Development Services | Maplecode","description":"Python for data platforms, ML systems and services — with honest handling of packaging, concurrency limits and the type discipline a growing codebase needs.","hero":{"eyebrow":"Technologies","title":"Python","lead":["Python is the easiest language to get a prototype working in and one of the easier ones to end up with an unmaintainable system in. The gap between those two outcomes is mostly discipline that the language does not enforce for you."]},"sections":[{"kind":"generic","heading":"Where Python codebases go wrong","paragraphs":["The failure pattern is consistent. A script becomes a service, the service grows, and because nothing forced module boundaries or type annotations, everything imports everything. Two years later a change to one function has effects nobody can predict, and the test suite is slow enough that people stop running it locally.","None of that is inherent to Python. It follows from the language being permissive enough that structure has to be a deliberate choice. We treat type annotations, enforced module boundaries and a fast test suite as non-negotiable from the first week — they cost very little then and are close to unaffordable to retrofit later."],"bullets":[],"images":[]},{"kind":"generic","heading":"What we build with it","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Data pipelines","text":"Batch and streaming processing with Airflow, dbt or Dagster, built so a failed run can be replayed without duplicating output."},{"title":"ML training and serving","text":"Training pipelines and inference services where the model is the easy part and reproducibility is the hard one."},{"title":"Backend APIs","text":"FastAPI or Django services, with async used where it genuinely helps rather than everywhere on principle."},{"title":"Integration and automation","text":"The connective work between systems that would otherwise be a spreadsheet and somebody's Tuesday afternoon."},{"title":"Scientific and numerical work","text":"NumPy, pandas and Polars workloads, including the point at which pandas stops being the right tool."},{"title":"Rescuing prototypes","text":"Taking a notebook or script that became load-bearing and turning it into something that can be operated."}]},{"kind":"generic","heading":"The two things that reliably bite","paragraphs":["Packaging and environments cause more lost days than any language feature. We pin dependencies with a lockfile, build container images that install from it, and treat a build that cannot be reproduced as broken. Requirements files with loose bounds are how a service that worked in March fails in April with no code change.","Concurrency is the other. The global interpreter lock means threads do not help CPU-bound work, and asyncio only helps if the whole call path is non-blocking — one synchronous database driver in an async handler serialises everything. We choose the model per workload and are explicit that CPU-bound work needs processes or another language."],"bullets":["Locked dependencies and reproducible builds, enforced in CI","Type annotations checked by mypy or pyright in the pipeline","Async used where the whole path is non-blocking, processes for CPU-bound work","A test suite fast enough that developers actually run it","Module boundaries enforced, not merely intended"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Is Python fast enough for production?","a":"For I/O-bound services, almost always — the time goes to the database and the network, not the interpreter. For CPU-bound hot paths it can be the constraint, and the usual answer is a native extension or moving that component rather than rewriting everything. We would profile before assuming either."},{"q":"Django or FastAPI?","a":"Django when you want the admin, ORM, auth and conventions and are building something CRUD-shaped — it saves months. FastAPI for API-first services where you want async and explicit schemas. Choosing FastAPI then rebuilding Django's features one by one is a common and expensive mistake."},{"q":"When should we not use Python?","a":"Hard latency requirements, heavy CPU-bound computation, or a team already fluent in something suitable. Also anywhere the deployment target makes the runtime awkward. Python being pleasant to write is not a reason to fight the environment."},{"q":"Can you take over an existing Python codebase?","a":"Yes, and it is common work. The first step is making it testable and typed enough to change safely, which usually means adding annotations at the boundaries and characterisation tests around behaviour nobody documented. That is unglamorous and it is what makes everything afterwards possible."}]}]}
+{
+  "slug": "python-engineering",
+  "type": "technology",
+  "title": "Python",
+  "metaTitle": "Python Development Services | Maplecode",
+  "description": "Python for data platforms, ML systems and services — with honest handling of packaging, concurrency limits and the type discipline a growing codebase needs.",
+  "hero": {
+    "eyebrow": "Technologies",
+    "title": "Python",
+    "lead": [
+      "Python is the easiest language to get a prototype working in and one of the easier ones to end up with an unmaintainable system in. The gap between those two outcomes is mostly discipline that the language does not enforce for you."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Where Python codebases go wrong",
+      "paragraphs": [
+        "The failure pattern is consistent. A script becomes a service, the service grows, and because nothing forced module boundaries or type annotations, everything imports everything. Two years later a change to one function has effects nobody can predict, and the test suite is slow enough that people stop running it locally.",
+        "None of that is inherent to Python. It follows from the language being permissive enough that structure has to be a deliberate choice. We treat type annotations, enforced module boundaries and a fast test suite as non-negotiable from the first week — they cost very little then and are close to unaffordable to retrofit later."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When we reach for it, and when we do not",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Reach for it",
+          "text": "For data work, ML, scientific computing and automation. The library ecosystem is decisive and no other language is close for this work."
+        },
+        {
+          "title": "Reach for it",
+          "text": "When a prototype needs to become a product and the people who wrote it should stay involved in making that happen."
+        },
+        {
+          "title": "Do not",
+          "text": "For latency-critical hot paths. Where microseconds are the requirement, the right answer is a different runtime for that component, not a faster Python."
+        },
+        {
+          "title": "Do not",
+          "text": "Without dependency and environment discipline agreed first. Python's flexibility is exactly what lets a codebase become unbuildable within a year."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What we build with it",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Data pipelines",
+          "text": "Batch and streaming processing with Airflow, dbt or Dagster, built so a failed run can be replayed without duplicating output."
+        },
+        {
+          "title": "ML training and serving",
+          "text": "Training pipelines and inference services where the model is the easy part and reproducibility is the hard one."
+        },
+        {
+          "title": "Backend APIs",
+          "text": "FastAPI or Django services, with async used where it genuinely helps rather than everywhere on principle."
+        },
+        {
+          "title": "Integration and automation",
+          "text": "The connective work between systems that would otherwise be a spreadsheet and somebody's Tuesday afternoon."
+        },
+        {
+          "title": "Scientific and numerical work",
+          "text": "NumPy, pandas and Polars workloads, including the point at which pandas stops being the right tool."
+        },
+        {
+          "title": "Rescuing prototypes",
+          "text": "Taking a notebook or script that became load-bearing and turning it into something that can be operated."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "The two things that reliably bite",
+      "paragraphs": [
+        "Packaging and environments cause more lost days than any language feature. We pin dependencies with a lockfile, build container images that install from it, and treat a build that cannot be reproduced as broken. Requirements files with loose bounds are how a service that worked in March fails in April with no code change.",
+        "Concurrency is the other. The global interpreter lock means threads do not help CPU-bound work, and asyncio only helps if the whole call path is non-blocking — one synchronous database driver in an async handler serialises everything. We choose the model per workload and are explicit that CPU-bound work needs processes or another language."
+      ],
+      "bullets": [
+        "Locked dependencies and reproducible builds, enforced in CI",
+        "Type annotations checked by mypy or pyright in the pipeline",
+        "Async used where the whole path is non-blocking, processes for CPU-bound work",
+        "A test suite fast enough that developers actually run it",
+        "Module boundaries enforced, not merely intended"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Ground rules we work to",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "One way to build",
+          "text": "A single, documented dependency and environment setup. Ambiguity here is the most common reason a Python project cannot be built by a new joiner."
+        },
+        {
+          "title": "Types where it counts",
+          "text": "Annotations on public interfaces and data boundaries, checked in CI. Not a doctrinal sweep of every function."
+        },
+        {
+          "title": "Notebooks are drafts",
+          "text": "Anything scheduled or depended upon is moved into tested modules. A notebook in production is an incident waiting for a quorum."
+        },
+        {
+          "title": "Pinned and reproducible",
+          "text": "Exact versions, lockfile committed, and a build that produces the same result on a colleague's machine and in CI."
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Is Python fast enough for production?",
+          "a": "For I/O-bound services, almost always — the time goes to the database and the network, not the interpreter. For CPU-bound hot paths it can be the constraint, and the usual answer is a native extension or moving that component rather than rewriting everything. We would profile before assuming either."
+        },
+        {
+          "q": "Django or FastAPI?",
+          "a": "Django when you want the admin, ORM, auth and conventions and are building something CRUD-shaped — it saves months. FastAPI for API-first services where you want async and explicit schemas. Choosing FastAPI then rebuilding Django's features one by one is a common and expensive mistake."
+        },
+        {
+          "q": "When should we not use Python?",
+          "a": "Hard latency requirements, heavy CPU-bound computation, or a team already fluent in something suitable. Also anywhere the deployment target makes the runtime awkward. Python being pleasant to write is not a reason to fight the environment."
+        },
+        {
+          "q": "Can you take over an existing Python codebase?",
+          "a": "Yes, and it is common work. The first step is making it testable and typed enough to change safely, which usually means adding annotations at the boundaries and characterisation tests around behaviour nobody documented. That is unglamorous and it is what makes everything afterwards possible."
+        }
+      ]
+    }
+  ]
+}

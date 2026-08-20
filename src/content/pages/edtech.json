@@ -1,1 +1,135 @@
-{"slug":"edtech","type":"industry","title":"Education","metaTitle":"Software Engineering for Education | Maplecode","description":"Learning platforms and institutional systems built for term-time load spikes, student data protection, and the accessibility obligations education carries.","hero":{"eyebrow":"Industries","title":"Education","lead":["Education software has a load profile unlike almost anything else: near-idle for weeks, then every student in the institution submitting within the same twenty minutes because the deadline is the same for all of them."]},"sections":[{"kind":"generic","heading":"The load is synchronised, and that changes everything","paragraphs":["Commercial traffic arrives spread across a day. Academic traffic is deliberately synchronised — enrolment opens, a deadline closes, results publish. Capacity planned against averages will be wrong by more than an order of magnitude at exactly the moment failure is most visible and least forgivable.","The practical consequences are unglamorous: submission has to be durable and idempotent so a student retrying on a failing connection does not lose work or duplicate it, and the queue behind it must accept the spike even when processing lags. A submission lost at a deadline is an academic dispute, not a support ticket."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Learning platforms","text":"Course delivery, assessment and progress tracking, including the offline and low-bandwidth cases."},{"title":"Student information systems","text":"Enrolment, records and timetabling, integrated with the finance and identity systems already in place."},{"title":"Assessment and integrity","text":"Submission, grading workflows and plagiarism handling, with an appeals trail that holds up."},{"title":"Institutional integration","text":"LTI, SIS and identity federation, so a new tool does not mean another set of credentials."},{"title":"Learning analytics","text":"Progress and at-risk indicators built with explicit care about what a prediction is allowed to trigger."},{"title":"Accessibility remediation","text":"Bringing existing platforms up to standard, prioritised by which students are currently excluded."}]},{"kind":"generic","heading":"Student data deserves more caution than it usually gets","paragraphs":["Education data is disproportionately about minors, and the sector has a pattern of collecting engagement telemetry far beyond what any pedagogical purpose requires. The safest position is to collect less, and to be able to explain the purpose of every field you do collect.","Where analytics identify students as at risk, the design question is not only accuracy but consequence. A model that quietly influences how a student is treated, without a human decision and a route to challenge it, is a governance problem regardless of how good the model is."],"bullets":["Data minimisation as a design rule — a purpose for every field collected","WCAG 2.2 AA verified with assistive technology; content authoring included","Durable, idempotent submission so a deadline retry cannot lose work","Predictions surfaced to humans with reasons, never acting autonomously","Retention and deletion aligned to institutional policy and law"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Can you integrate with our existing LMS?","a":"Yes — LTI for tool integration, plus whatever the platform exposes for rosters and grades. The friction is usually in grade passback and identity mapping rather than in launching the tool, so we would test those two paths early rather than at the end."},{"q":"How do you handle deadline load spikes?","a":"By making submission the durable part and everything after it asynchronous. Accept, persist and acknowledge quickly; process, convert and check afterwards. Then load test at the spike rate rather than the average, because the average tells you nothing about the only hour that matters."},{"q":"What about student data protection?","a":"Collect less than you can, document a purpose for each field, and keep analytics telemetry separate from records with an educational purpose. Specific obligations vary by jurisdiction and by student age, so we establish yours with your data protection lead before designing rather than assuming."},{"q":"Do you build proctoring or surveillance features?","a":"We build assessment integrity tooling — submission provenance, similarity detection, audit trails. We are cautious about invasive monitoring of students in their homes, and where you want it we will set out the accessibility and equity problems it creates before building, so the decision is made with those in view."}]}]}
+{
+  "slug": "edtech",
+  "type": "industry",
+  "title": "Education",
+  "metaTitle": "Software Engineering for Education | Maplecode",
+  "description": "Learning platforms and institutional systems built for term-time load spikes, student data protection, and the accessibility obligations education carries.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Education",
+    "lead": [
+      "Education software has a load profile unlike almost anything else: near-idle for weeks, then every student in the institution submitting within the same twenty minutes because the deadline is the same for all of them."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The load is synchronised, and that changes everything",
+      "paragraphs": [
+        "Commercial traffic arrives spread across a day. Academic traffic is deliberately synchronised — enrolment opens, a deadline closes, results publish. Capacity planned against averages will be wrong by more than an order of magnitude at exactly the moment failure is most visible and least forgivable.",
+        "The practical consequences are unglamorous: submission has to be durable and idempotent so a student retrying on a failing connection does not lose work or duplicate it, and the queue behind it must accept the spike even when processing lags. A submission lost at a deadline is an academic dispute, not a support ticket."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Learning platforms",
+          "text": "Course delivery, assessment and progress tracking, including the offline and low-bandwidth cases."
+        },
+        {
+          "title": "Student information systems",
+          "text": "Enrolment, records and timetabling, integrated with the finance and identity systems already in place."
+        },
+        {
+          "title": "Assessment and integrity",
+          "text": "Submission, grading workflows and plagiarism handling, with an appeals trail that holds up."
+        },
+        {
+          "title": "Institutional integration",
+          "text": "LTI, SIS and identity federation, so a new tool does not mean another set of credentials."
+        },
+        {
+          "title": "Learning analytics",
+          "text": "Progress and at-risk indicators built with explicit care about what a prediction is allowed to trigger."
+        },
+        {
+          "title": "Accessibility remediation",
+          "text": "Bringing existing platforms up to standard, prioritised by which students are currently excluded."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "The load arrives all at once",
+          "text": "Nine on Monday, and every deadline evening. Average capacity is meaningless here; the system is sized for a synchronised spike or it fails in public."
+        },
+        {
+          "title": "Accessibility is a legal floor",
+          "text": "Public institutions have statutory obligations. WCAG conformance is a requirement of the build, with evidence, not a remediation project scheduled for later."
+        },
+        {
+          "title": "Rostering is nobody's favourite",
+          "text": "SIS integrations, mid-term enrolment changes and identity across systems generate most of the support load in any learning platform."
+        },
+        {
+          "title": "Minors change the rules",
+          "text": "Data minimisation, retention and parental consent are structural constraints on the schema, and they differ by jurisdiction."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Student data deserves more caution than it usually gets",
+      "paragraphs": [
+        "Education data is disproportionately about minors, and the sector has a pattern of collecting engagement telemetry far beyond what any pedagogical purpose requires. The safest position is to collect less, and to be able to explain the purpose of every field you do collect.",
+        "Where analytics identify students as at risk, the design question is not only accuracy but consequence. A model that quietly influences how a student is treated, without a human decision and a route to challenge it, is a governance problem regardless of how good the model is."
+      ],
+      "bullets": [
+        "Data minimisation as a design rule — a purpose for every field collected",
+        "WCAG 2.2 AA verified with assistive technology; content authoring included",
+        "Durable, idempotent submission so a deadline retry cannot lose work",
+        "Predictions surfaced to humans with reasons, never acting autonomously",
+        "Retention and deletion aligned to institutional policy and law"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "We do not build proctoring or surveillance features — camera monitoring, keystroke analysis, or behavioural flagging of students. The evidence for their effectiveness is weak and the harm to students is not.",
+        "We also decline platform builds scoped without teaching staff. Learning tools designed around administrative reporting rather than around a lesson get quietly abandoned by the people meant to use them."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can you integrate with our existing LMS?",
+          "a": "Yes — LTI for tool integration, plus whatever the platform exposes for rosters and grades. The friction is usually in grade passback and identity mapping rather than in launching the tool, so we would test those two paths early rather than at the end."
+        },
+        {
+          "q": "How do you handle deadline load spikes?",
+          "a": "By making submission the durable part and everything after it asynchronous. Accept, persist and acknowledge quickly; process, convert and check afterwards. Then load test at the spike rate rather than the average, because the average tells you nothing about the only hour that matters."
+        },
+        {
+          "q": "What about student data protection?",
+          "a": "Collect less than you can, document a purpose for each field, and keep analytics telemetry separate from records with an educational purpose. Specific obligations vary by jurisdiction and by student age, so we establish yours with your data protection lead before designing rather than assuming."
+        },
+        {
+          "q": "Do you build proctoring or surveillance features?",
+          "a": "We build assessment integrity tooling — submission provenance, similarity detection, audit trails. We are cautious about invasive monitoring of students in their homes, and where you want it we will set out the accessibility and equity problems it creates before building, so the decision is made with those in view."
+        }
+      ]
+    }
+  ]
+}

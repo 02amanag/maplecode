@@ -1,56 +1,49 @@
 import Link from "next/link";
-import Image from "next/image";
-import SectionHeading from "@/components/ui/SectionHeading";
+import Reveal from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { ArrowUpRight } from "@/components/ui/icons";
 import { homeIndustries } from "@/data/home";
 
+/**
+ * Ledger archetype (docs/BRAND-UI-REVAMP.md §2.4) — the sectors are a flat set,
+ * so they read as a typed index rather than as eight identical image cards.
+ * The old version stacked stock-art tiles, which said nothing.
+ */
 export default function Industries() {
   return (
-    <section className="section">
+    <section className="section wash-left relative">
       <div className="container-wide">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <SectionHeading
-            eyebrow="Sectors"
-            index="03"
-            title={
-              <>
-                Domain depth across the{" "}
-                <span className="text-gradient-brand">verticals that matter.</span>
-              </>
-            }
-            className="max-w-2xl"
-          />
-          <Link href="/industries" className="link-underline self-start font-mono text-sm text-ink md:self-end">
-            Every sector
-          </Link>
+          <Reveal className="max-w-2xl">
+            <span className="label">Sectors</span>
+            <h2 className="mt-6 text-[length:var(--text-h2)]">
+              Where we have actually done the work.
+            </h2>
+          </Reveal>
+          <Reveal>
+            <Link
+              href="/industries"
+              className="link-underline font-mono text-[0.8rem] uppercase tracking-[0.14em] text-ink"
+            >
+              Every sector
+            </Link>
+          </Reveal>
         </div>
 
-        <Stagger className="mt-14 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+        <Stagger className="mt-14 border-t border-line-strong">
           {homeIndustries.map((ind) => (
-            <StaggerItem key={ind.name} className="h-full">
+            <StaggerItem key={ind.name}>
               <Link
                 href={ind.href}
-                className="group relative block aspect-[4/5] overflow-hidden rounded-2xl border border-line"
+                className="group grid grid-cols-1 items-baseline gap-2 border-b border-line py-6 transition-colors duration-300 hover:bg-surface md:grid-cols-[minmax(0,16rem)_1fr_auto] md:gap-8 md:px-4"
               >
-                {ind.image ? (
-                  <Image
-                    src={ind.image}
-                    alt={ind.name}
-                    fill
-                    sizes="(max-width:768px) 50vw, 25vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                ) : (
-                  <div className="bg-brand-gradient absolute inset-0" />
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/25 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 p-4">
-                  <span className="font-heading text-lg font-medium leading-tight text-white">
-                    {ind.name}
-                  </span>
-                  <ArrowUpRight className="h-5 w-5 shrink-0 text-white/80 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                </div>
+                <span className="font-display text-[1.35rem] leading-tight text-ink">
+                  {ind.name}
+                </span>
+                <span className="text-[0.95rem] leading-relaxed text-ink-soft">
+                  {ind.note}
+                </span>
+                <ArrowUpRight className="hidden h-4 w-4 text-muted transition-all duration-300 group-hover:-translate-y-0.5 group-hover:text-accent-ink md:block" />
               </Link>
             </StaggerItem>
           ))}

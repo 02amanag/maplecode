@@ -1,1 +1,163 @@
-{"slug":"ai-engineering","type":"service","title":"AI Engineering","metaTitle":"AI Engineering Services | Maplecode","description":"AI systems that survive contact with production: retrieval pipelines, agent workflows and evaluation, with the cost controls that keep them running.","hero":{"eyebrow":"Services","title":"AI Engineering","lead":["Most AI projects do not fail at the model. They fail at everything around it — the retrieval that returns the wrong chunk, the evaluation nobody built, the cost curve that only appears at scale. We engineer the parts that decide whether a prototype becomes a product."]},"sections":[{"kind":"generic","heading":"The gap between a demo and a system","paragraphs":["A working demo takes an afternoon. A system that answers correctly on the four-hundredth question, at a cost you can defend, with a trace you can debug when it goes wrong — that is a different discipline, and it is the one we practise.","We start by writing down what correct means for your use case, because a team that cannot measure quality cannot improve it. That means an evaluation set drawn from real inputs, graded against real expectations, run automatically on every change. Everything else follows from having that in place."],"bullets":[],"images":[]},{"kind":"generic","heading":"What we build","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Retrieval systems","text":"Document pipelines that handle the messy reality of enterprise content — inconsistent formats, tables that matter, permissions that must be respected at query time. We tune chunking and ranking against your evaluation set rather than against defaults."},{"title":"Agent workflows","text":"Multi-step processes where the model calls tools, checks its work and hands off to a human at defined points. We are deliberate about where autonomy helps and where it introduces risk you would rather not carry."},{"title":"Evaluation harnesses","text":"Test suites for non-deterministic systems: graded sets, regression detection, and dashboards that show quality moving over time instead of vibes reported in a meeting."},{"title":"Inference infrastructure","text":"Routing between models by task, caching what repeats, batching what can wait. Cost per request becomes a number you watch and control, not a surprise on the monthly invoice."},{"title":"Guardrails and review","text":"Input validation, output constraints, escalation paths and audit logging — designed with your compliance requirements in the room, not retrofitted after the first incident."},{"title":"Model operations","text":"Versioned prompts, staged rollouts, and the ability to roll back a change in minutes when quality drops. The same rigour you would expect of any other production dependency."}]},{"kind":"generic","heading":"How we work","paragraphs":["We prefer to start narrow. One workflow, one measurable outcome, four to six weeks. That is long enough to hit the real problems — the awkward documents, the edge cases, the latency budget — and short enough that you find out early if the approach is wrong.","From there the work compounds. The evaluation harness built for the first workflow serves the second. The retrieval layer gets reused. The team that shipped it stays on it, so nothing is relearned from scratch at each phase."],"bullets":["A defined evaluation set before any model work begins","Weekly demos against real data, not curated examples","Cost and latency tracked from the first week","Your engineers in the codebase throughout, not handed a black box"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Should we build on a commercial model or host our own?","a":"For most teams, start with a commercial API. The quality is higher, the operational burden is lower, and you learn what you actually need before committing to infrastructure. Self-hosting earns its keep when data residency requires it, when volume makes the unit economics clearly favourable, or when you need a level of latency control the APIs cannot give you. We help you work out which case you are in rather than assuming."},{"q":"How do you handle sensitive data?","a":"We design for the constraint from the start. That can mean processing inside your own cloud account, redacting before anything leaves your perimeter, or selecting providers with contractual terms that satisfy your regulator. The right answer depends on your obligations, and we would rather establish those in week one than discover them in a security review."},{"q":"What does an engagement typically cost?","a":"An initial workflow — scoped, built, evaluated and deployed — usually runs six to twelve weeks with a small team. We will give you a fixed range after a scoping conversation, and we would rather tell you the problem is not worth solving with AI than sell you a project that will not pay for itself."},{"q":"Can you work with our existing team?","a":"That is our preference. The engagements that hold up are the ones where your engineers own the system afterwards. We pair, we review, we document decisions and the reasoning behind them, and we plan for the handover from the beginning rather than treating it as a final phase."}]}]}
+{
+  "slug": "ai-engineering",
+  "type": "service",
+  "title": "AI Engineering",
+  "metaTitle": "AI Engineering Services | Maplecode",
+  "description": "AI systems that survive contact with production: retrieval pipelines, agent workflows and evaluation, with the cost controls that keep them running.",
+  "hero": {
+    "eyebrow": "Services",
+    "title": "AI Engineering",
+    "lead": [
+      "Most AI projects do not fail at the model. They fail at everything around it — the retrieval that returns the wrong chunk, the evaluation nobody built, the cost curve that only appears at scale. We engineer the parts that decide whether a prototype becomes a product."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The gap between a demo and a system",
+      "paragraphs": [
+        "A working demo takes an afternoon. A system that answers correctly on the four-hundredth question, at a cost you can defend, with a trace you can debug when it goes wrong — that is a different discipline, and it is the one we practise.",
+        "We start by writing down what correct means for your use case, because a team that cannot measure quality cannot improve it. That means an evaluation set drawn from real inputs, graded against real expectations, run automatically on every change. Everything else follows from having that in place."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "What we build",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Retrieval systems",
+          "text": "Document pipelines that handle the messy reality of enterprise content — inconsistent formats, tables that matter, permissions that must be respected at query time. We tune chunking and ranking against your evaluation set rather than against defaults."
+        },
+        {
+          "title": "Agent workflows",
+          "text": "Multi-step processes where the model calls tools, checks its work and hands off to a human at defined points. We are deliberate about where autonomy helps and where it introduces risk you would rather not carry."
+        },
+        {
+          "title": "Evaluation harnesses",
+          "text": "Test suites for non-deterministic systems: graded sets, regression detection, and dashboards that show quality moving over time instead of vibes reported in a meeting."
+        },
+        {
+          "title": "Inference infrastructure",
+          "text": "Routing between models by task, caching what repeats, batching what can wait. Cost per request becomes a number you watch and control, not a surprise on the monthly invoice."
+        },
+        {
+          "title": "Guardrails and review",
+          "text": "Input validation, output constraints, escalation paths and audit logging — designed with your compliance requirements in the room, not retrofitted after the first incident."
+        },
+        {
+          "title": "Model operations",
+          "text": "Versioned prompts, staged rollouts, and the ability to roll back a change in minutes when quality drops. The same rigour you would expect of any other production dependency."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "How an engagement runs",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Write down what correct means",
+          "text": "Two weeks, usually. We build the evaluation set with the people who will judge the answers, from real inputs rather than invented ones. Nothing else starts until this exists."
+        },
+        {
+          "title": "Get the retrieval right first",
+          "text": "Most quality problems are retrieval problems wearing a model costume. Chunking, ranking and permissions are tuned against the evaluation set before anyone touches a prompt."
+        },
+        {
+          "title": "Put it in front of ten real users",
+          "text": "A closed pilot with logging on everything. The failures that matter are the ones nobody predicted, and they only appear when the questions stop being ours."
+        },
+        {
+          "title": "Harden the cost and the traces",
+          "text": "Caching, model routing and a cost line per feature. Every answer traceable back to the documents that produced it, because you will need that on the day it is wrong."
+        },
+        {
+          "title": "Hand over the evaluation set",
+          "text": "The harness is the asset. Your team should be able to change a prompt, run the suite and know whether they made it better — without us in the room."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What you are left with",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Evaluation harness",
+          "text": "A graded set that runs in CI, with the scoring rules written down and argued over."
+        },
+        {
+          "title": "Cost model",
+          "text": "Spend per feature and per thousand requests, with the levers that move it identified."
+        },
+        {
+          "title": "Traces",
+          "text": "Every response linked to its retrieved context, retained long enough to investigate a complaint."
+        },
+        {
+          "title": "Runbook",
+          "text": "What to do when quality drops, the provider degrades, or a model version is deprecated."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "How we work",
+      "paragraphs": [
+        "We prefer to start narrow. One workflow, one measurable outcome, four to six weeks. That is long enough to hit the real problems — the awkward documents, the edge cases, the latency budget — and short enough that you find out early if the approach is wrong.",
+        "From there the work compounds. The evaluation harness built for the first workflow serves the second. The retrieval layer gets reused. The team that shipped it stays on it, so nothing is relearned from scratch at each phase."
+      ],
+      "bullets": [
+        "A defined evaluation set before any model work begins",
+        "Weekly demos against real data, not curated examples",
+        "Cost and latency tracked from the first week",
+        "Your engineers in the codebase throughout, not handed a black box"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "If the honest answer to your problem is a database query, a report, or three lines of business logic, we will tell you that in the first call and not send an invoice.",
+        "We also turn down work where nobody on your side can say what a correct answer looks like. Without that, an AI system cannot be evaluated, only demonstrated — and demonstrations are not something we are willing to charge for."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Should we build on a commercial model or host our own?",
+          "a": "For most teams, start with a commercial API. The quality is higher, the operational burden is lower, and you learn what you actually need before committing to infrastructure. Self-hosting earns its keep when data residency requires it, when volume makes the unit economics clearly favourable, or when you need a level of latency control the APIs cannot give you. We help you work out which case you are in rather than assuming."
+        },
+        {
+          "q": "How do you handle sensitive data?",
+          "a": "We design for the constraint from the start. That can mean processing inside your own cloud account, redacting before anything leaves your perimeter, or selecting providers with contractual terms that satisfy your regulator. The right answer depends on your obligations, and we would rather establish those in week one than discover them in a security review."
+        },
+        {
+          "q": "What does an engagement typically cost?",
+          "a": "An initial workflow — scoped, built, evaluated and deployed — usually runs six to twelve weeks with a small team. We will give you a fixed range after a scoping conversation, and we would rather tell you the problem is not worth solving with AI than sell you a project that will not pay for itself."
+        },
+        {
+          "q": "Can you work with our existing team?",
+          "a": "That is our preference. The engagements that hold up are the ones where your engineers own the system afterwards. We pair, we review, we document decisions and the reasoning behind them, and we plan for the handover from the beginning rather than treating it as a final phase."
+        }
+      ]
+    }
+  ]
+}

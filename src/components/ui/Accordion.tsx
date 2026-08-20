@@ -22,7 +22,7 @@ export default function Accordion({ items }: { items: FaqItem[] }) {
             >
               <span
                 className={cn(
-                  "font-heading text-lg tracking-tight transition-colors",
+                  "font-display text-lg tracking-tight transition-colors",
                   isOpen ? "text-ink" : "text-ink-soft"
                 )}
               >
@@ -31,7 +31,7 @@ export default function Accordion({ items }: { items: FaqItem[] }) {
               <span
                 className={cn(
                   "relative grid h-6 w-6 shrink-0 place-items-center rounded-full border transition-colors",
-                  isOpen ? "border-ink bg-ink text-paper" : "border-line-strong text-ink"
+                  isOpen ? "border-ink bg-ground-800 text-canvas" : "border-line-strong text-ink"
                 )}
               >
                 <span className="absolute h-[1.5px] w-3 bg-current" />

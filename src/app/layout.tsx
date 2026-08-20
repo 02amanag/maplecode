@@ -1,26 +1,29 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Source_Serif_4, Public_Sans, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import PageTransition from "@/components/motion/PageTransition";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-heading",
+// Display. A calm optical-size serif that echoes the serif wordmark in the logo.
+// Fraunces was tried first and read too much like a fashion masthead.
+// See docs/BRAND-UI-REVAMP.md §2.2.
+const sourceSerif = Source_Serif_4({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  axes: ["opsz"],
   display: "swap",
 });
 
-const inter = Inter({
+const publicSans = Public_Sans({
   variable: "--font-body",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const plexMono = IBM_Plex_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -28,8 +31,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://maplecode.it.com"),
   title: {
-    default: "Maplecode — AI-Native Engineering for Enterprise Transformation",
+    default: "Maplecode — software you can still run after we leave",
     template: "%s | Maplecode",
   },
   icons: {
@@ -44,30 +48,30 @@ export const metadata: Metadata = {
     ],
   },
   description:
-    "Maplecode is an engineering partner for AI-native software, cloud modernization, cybersecurity, and data platforms — senior teams that take ownership of the hard parts and hand back systems your own engineers can run.",
+    "Maplecode is a small senior engineering team. We build software, modernize what you already run, and hand it over with the runbooks and decision records your own engineers need to take it from there.",
   keywords: [
     "Maplecode",
-    "AI Engineering",
-    "Enterprise Software",
-    "Cloud Services",
-    "Digital Transformation",
-    "IT Consulting",
-    "Software Development",
+    "software engineering",
+    "legacy modernization",
+    "cloud migration",
+    "data platforms",
+    "AI engineering",
+    "quality engineering",
   ],
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.maplecode.com",
+    url: "https://maplecode.it.com",
     siteName: "Maplecode",
-    title: "Maplecode — AI-Native Engineering for Enterprise Transformation",
+    title: "Maplecode — software you can still run after we leave",
     description:
-      "Engineering partner for AI-native software, cloud modernization and data platforms. Senior teams, documented handover, systems you can run without us.",
+      "A small senior engineering team. We build software, modernize what you already have, and hand it over documented — so your engineers can ship the next change without us.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maplecode — AI-Native Engineering",
+    title: "Maplecode — software you can still run after we leave",
     description:
-      "Engineering partner for AI-native software, cloud modernization and data platforms.",
+      "A small senior engineering team. Built to be handed over, not held onto.",
   },
   robots: {
     index: true,
@@ -83,25 +87,23 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${sourceSerif.variable} ${publicSans.variable} ${plexMono.variable}`}
     >
       <head>
-        {/* TODO: analytics. The container that used to load here, GTM-WC82ML5,
-            belongs to the site this content was inherited from — every visit was
-            reporting into their property, and any tag they added to it ran here.
-            Removed. Add Maplecode's own container id before relying on analytics. */}
+        {/* The scroll reveals below the fold are JavaScript-driven and render at
+            opacity 0 on the server. Without this, a visitor with scripting off
+            gets a page of blank sections. `@media (scripting: none)` is not
+            reliable enough to be the only guard. */}
+        <noscript>
+          <style>{`[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+        {/* TODO: analytics. The tag manager container that used to load here was
+            the inherited one — every visit reported into the prior owner's property
+            and ran whatever tags they had configured. Removed. Add Maplecode's own
+            container id before relying on analytics. The retired id is recorded in
+            docs/HANDOFF.md. */}
       </head>
       <body className="min-h-screen flex flex-col">
-        {/* Global gradient used by stroke="url(#brandGrad)" icons */}
-        <svg width="0" height="0" className="absolute" aria-hidden focusable="false">
-          <defs>
-            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#337BFF" />
-              <stop offset="100%" stopColor="#06B6D4" />
-            </linearGradient>
-          </defs>
-        </svg>
-
         <SmoothScroll>
           <Header />
           <main className="flex-1">
@@ -116,12 +118,13 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "Maplecode",
-              url: "https://www.maplecode.com",
+              url: "https://maplecode.it.com",
               description:
-                "Engineering partner for AI-native software, cloud modernization, cybersecurity and data platforms.",
-              // No foundingDate. The inherited value claimed 1998, which is the
-              // prior entity's history, not Maplecode's. Add one only when it is
-              // Maplecode's own incorporation date.
+                "A small senior engineering team building, modernizing and handing over software systems.",
+              // No founding year. The inherited value claimed a history that is the
+              // prior entity's, not Maplecode's, and it survived four text sweeps by
+              // hiding in this JSON-LD block. Add one only when it is Maplecode's own
+              // incorporation date.
               address: [
                 {
                   "@type": "PostalAddress",

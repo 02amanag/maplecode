@@ -42,7 +42,7 @@ export default function Header() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 transition-all duration-300",
           scrolled
-            ? "border-b border-line bg-paper/80 backdrop-blur-xl"
+            ? "border-b border-line bg-canvas/85 backdrop-blur-xl"
             : "border-b border-transparent bg-transparent"
         )}
       >
@@ -71,7 +71,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     className={cn(
-                      "flex items-center gap-1 rounded-full px-3.5 py-2 text-sm transition-colors",
+                      "flex items-center gap-1 rounded-[3px] px-3.5 py-2 text-sm transition-colors",
                       activeMenu === item.label ? "text-ink" : "text-ink-soft hover:text-ink"
                     )}
                   >
@@ -103,7 +103,10 @@ export default function Header() {
             <div className="flex items-center gap-3">
               <Link
                 href="/contact"
-                className="hidden items-center gap-1.5 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-ink-soft sm:inline-flex"
+                className={cn(
+                  "hidden items-center gap-1.5 rounded-[3px] px-5 py-2.5 text-sm font-semibold transition-colors sm:inline-flex",
+                  "bg-ink text-canvas hover:bg-ground-800"
+                )}
               >
                 Let&rsquo;s talk
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -136,7 +139,7 @@ function MenuLink({ link }: { link: { label: string; href: string } }) {
   return (
     <Link
       href={link.href}
-      className="group/i flex items-center justify-between gap-3 rounded-lg px-3 py-2 text-sm text-ink-soft transition-colors hover:bg-paper-2 hover:text-ink"
+      className="group/i flex items-center justify-between gap-3 rounded-[3px] px-3 py-2 text-sm text-ink-soft transition-colors hover:bg-canvas-2 hover:text-ink"
     >
       <span>{link.label}</span>
       <ArrowUpRight className="h-3.5 w-3.5 shrink-0 -translate-x-1 text-accent opacity-0 transition-all duration-200 group-hover/i:translate-x-0 group-hover/i:opacity-100" />
@@ -161,13 +164,9 @@ function MegaMenu({ item }: { item: NavItem }) {
     >
       <div
         className={cn(
-          "overflow-hidden rounded-2xl border border-[#337bff]/15 shadow-[0_32px_80px_-20px_rgba(14,14,16,0.28)]",
+          "overflow-hidden rounded-[4px] border border-line-strong bg-surface shadow-[0_32px_80px_-24px_rgba(22,23,26,0.22)]",
           width
         )}
-        style={{
-          background:
-            "linear-gradient(135deg, #f5f5f5 0%, #f0f0f0 55%, #eaf0ff 100%)",
-        }}
       >
         <div className="flex">
           {single ? (
@@ -185,7 +184,7 @@ function MegaMenu({ item }: { item: NavItem }) {
             >
               {groups.map((group) => (
                 <div key={group.title}>
-                  <h4 className="mb-3 flex items-center gap-2 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-accent">
+                  <h4 className="mb-3 flex items-center gap-2 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-accent-ink">
                     <span className="h-px w-3.5 bg-accent" />
                     {group.title}
                   </h4>
@@ -202,18 +201,18 @@ function MegaMenu({ item }: { item: NavItem }) {
           )}
 
           {single && (
-            <div className="bg-ink-glow relative m-2.5 hidden w-[220px] shrink-0 flex-col justify-between overflow-hidden rounded-xl p-6 text-paper md:flex">
+            <div className="surface-dark-deep relative m-2.5 hidden w-[220px] shrink-0 flex-col justify-between overflow-hidden rounded-[4px] p-6 text-canvas md:flex">
               <div>
-                <span className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-paper/55">
+                <span className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-canvas/55">
                   Not sure where to start?
                 </span>
-                <p className="mt-4 font-heading text-base font-medium leading-snug text-paper">
+                <p className="mt-4 font-display text-base font-medium leading-snug text-canvas">
                   Tell us your goal — we&rsquo;ll map the right team and stack.
                 </p>
               </div>
               <Link
                 href="/contact"
-                className="mt-6 inline-flex w-fit items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-medium text-ink transition-colors hover:bg-paper-2"
+                className="mt-6 inline-flex w-fit items-center gap-1.5 rounded-[3px] bg-canvas px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-canvas-2"
               >
                 Talk with us
                 <ArrowUpRight className="h-3.5 w-3.5" />
@@ -236,13 +235,13 @@ function MobileMenu({ items, onClose }: { items: NavItem[]; onClose: () => void 
       transition={{ duration: 0.25 }}
       className="fixed inset-0 z-40 lg:hidden"
     >
-      <div className="absolute inset-0 bg-ink/20 backdrop-blur-sm" onClick={onClose} />
+      <div className="absolute inset-0 bg-ground-800/20 backdrop-blur-sm" onClick={onClose} />
       <motion.div
         initial={{ x: "100%" }}
         animate={{ x: 0 }}
         exit={{ x: "100%" }}
         transition={{ type: "spring", damping: 32, stiffness: 320 }}
-        className="absolute right-0 top-0 bottom-0 w-full max-w-sm overflow-y-auto border-l border-line bg-paper"
+        className="absolute right-0 top-0 bottom-0 w-full max-w-sm overflow-y-auto border-l border-line bg-canvas"
       >
         <div className="p-6 pt-24">
           {items.map((item) => (
@@ -251,7 +250,7 @@ function MobileMenu({ items, onClose }: { items: NavItem[]; onClose: () => void 
                 onClick={() => setExpanded(expanded === item.label ? null : item.label)}
                 className="flex w-full items-center justify-between py-4 text-left"
               >
-                <span className="font-heading text-lg font-medium text-ink">{item.label}</span>
+                <span className="font-display text-lg font-medium text-ink">{item.label}</span>
                 {item.children && (
                   <svg
                     className={cn("h-4 w-4 text-muted transition-transform", expanded === item.label && "rotate-180")}
@@ -296,7 +295,7 @@ function MobileMenu({ items, onClose }: { items: NavItem[]; onClose: () => void 
           <Link
             href="/contact"
             onClick={onClose}
-            className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 font-medium text-paper"
+            className="mt-6 flex w-full items-center justify-center gap-2 rounded-[3px] bg-ink px-6 py-3 font-semibold text-canvas"
           >
             Let&rsquo;s talk
             <ArrowUpRight className="h-4 w-4" />

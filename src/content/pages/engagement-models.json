@@ -1,1 +1,121 @@
-{"slug":"engagement-models","type":"company","title":"How we engage","metaTitle":"Engagement Models | Maplecode","description":"Fixed price, time and materials, embedded team or managed service — what each model rewards, what it costs you, and which one we would recommend.","hero":{"eyebrow":"Company","title":"How we engage","lead":["A commercial model is not an administrative detail. It decides what both sides are rewarded for, and most disappointing engagements can be traced back to a structure that quietly paid someone for the wrong thing."]},"sections":[{"kind":"generic","heading":"The model shapes the behaviour","paragraphs":["Fixed price rewards a supplier for narrowing scope and resisting change. Time and materials rewards duration. Per-ticket support rewards recurring tickets. None of this requires bad faith — it is simply what the incentive is, and over a long engagement incentives win against good intentions.","The useful response is to pick the model that fits the shape of the uncertainty, and to say out loud what it will push us toward. Where a model's incentive works against you, that is worth naming in the contract rather than discovering in month four."],"bullets":[],"images":[]},{"kind":"generic","heading":"The four we use","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Fixed price","text":"Suits genuinely well-defined work — a migration with a known inventory, a bounded integration. Requires enough discovery to price honestly, and makes change requests adversarial by design. We will decline fixed price on work that is not actually specified."},{"title":"Time and materials","text":"Suits work where the requirements will move, which is most product development. Needs a cap or a review cadence so it does not become open-ended, and it puts the estimating risk on you rather than on us."},{"title":"Embedded team","text":"A monthly rate for named people working inside your process, managed by your leads. Best when the work is continuous and priorities shift week to week. Predictable cost, and you carry the direction."},{"title":"Managed service","text":"A fixed monthly fee for operating something to agreed measures, rather than per ticket. Priced so that eliminating a recurring failure is in our interest too."}]},{"kind":"generic","heading":"How we choose one with you","paragraphs":["The question we ask first is how much is genuinely unknown. High uncertainty and fixed price is a trap for both sides — we pad the estimate, you pay for the padding, and every discovery becomes a negotiation. Low uncertainty and time and materials means you carry a risk you did not need to.","Where uncertainty is high but a fixed cost is genuinely required, the honest structure is a paid discovery phase that ends in a real estimate, with no obligation to continue with us. That is usually two to four weeks and it is the only way a fixed price on unfamiliar work means anything."],"bullets":["Discovery phase priced separately, with no obligation to continue","Named people, not a rotating pool","Change handled by an agreed cadence rather than by exception","Notice period and handover scope agreed at the start","Your repositories, your accounts, your infrastructure throughout"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Will you do fixed price?","a":"For genuinely specified work, yes. For product development with moving requirements we will usually decline, because pricing it fixed means either padding the number or arguing about scope later. Where you need cost certainty on unfamiliar work, we would propose paid discovery first, then a fixed price on what that produces."},{"q":"What is the smallest engagement you take?","a":"A two-to-four week assessment or discovery piece. Below that we cannot learn enough about your system to be useful, and you would be paying for our ramp-up. If you need a few hours of advice, ask — that conversation is usually free and sometimes ends with us saying you do not need us."},{"q":"Can we change models partway?","a":"Yes, and it is common — discovery on time and materials, then a fixed-price build, then a managed service. We would rather restructure at a natural boundary than keep a model that has stopped fitting the work."},{"q":"What happens if we want to stop early?","a":"You give the agreed notice and we run the agreed handover. Because work lives in your systems and your engineers review it throughout, there is no extraction project. If leaving us would be difficult, we designed the engagement badly."}]}]}
+{
+  "slug": "engagement-models",
+  "type": "company",
+  "title": "How we engage",
+  "metaTitle": "Engagement Models | Maplecode",
+  "description": "Fixed price, time and materials, embedded team or managed service — what each model rewards, what it costs you, and which one we would recommend.",
+  "hero": {
+    "eyebrow": "Company",
+    "title": "How we engage",
+    "lead": [
+      "A commercial model is not an administrative detail. It decides what both sides are rewarded for, and most disappointing engagements can be traced back to a structure that quietly paid someone for the wrong thing."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The model shapes the behaviour",
+      "paragraphs": [
+        "Fixed price rewards a supplier for narrowing scope and resisting change. Time and materials rewards duration. Per-ticket support rewards recurring tickets. None of this requires bad faith — it is simply what the incentive is, and over a long engagement incentives win against good intentions.",
+        "The useful response is to pick the model that fits the shape of the uncertainty, and to say out loud what it will push us toward. Where a model's incentive works against you, that is worth naming in the contract rather than discovering in month four."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "The four we use",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Fixed price",
+          "text": "Suits genuinely well-defined work — a migration with a known inventory, a bounded integration. Requires enough discovery to price honestly, and makes change requests adversarial by design. We will decline fixed price on work that is not actually specified."
+        },
+        {
+          "title": "Time and materials",
+          "text": "Suits work where the requirements will move, which is most product development. Needs a cap or a review cadence so it does not become open-ended, and it puts the estimating risk on you rather than on us."
+        },
+        {
+          "title": "Embedded team",
+          "text": "A monthly rate for named people working inside your process, managed by your leads. Best when the work is continuous and priorities shift week to week. Predictable cost, and you carry the direction."
+        },
+        {
+          "title": "Managed service",
+          "text": "A fixed monthly fee for operating something to agreed measures, rather than per ticket. Priced so that eliminating a recurring failure is in our interest too."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "How we choose one with you",
+      "paragraphs": [
+        "The question we ask first is how much is genuinely unknown. High uncertainty and fixed price is a trap for both sides — we pad the estimate, you pay for the padding, and every discovery becomes a negotiation. Low uncertainty and time and materials means you carry a risk you did not need to.",
+        "Where uncertainty is high but a fixed cost is genuinely required, the honest structure is a paid discovery phase that ends in a real estimate, with no obligation to continue with us. That is usually two to four weeks and it is the only way a fixed price on unfamiliar work means anything."
+      ],
+      "bullets": [
+        "Discovery phase priced separately, with no obligation to continue",
+        "Named people, not a rotating pool",
+        "Change handled by an agreed cadence rather than by exception",
+        "Notice period and handover scope agreed at the start",
+        "Your repositories, your accounts, your infrastructure throughout"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "How an engagement runs",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "A call, not a deck",
+          "text": "You describe the system and the constraint. We say what we would do first, what we would not do at all, and whether we are the right people. Sometimes the answer is no, and that call is free."
+        },
+        {
+          "title": "Discovery, if it is warranted",
+          "text": "Two to four weeks, paid, ending in a written plan with a shape and a number. If the plan concludes the project should not go ahead, the engagement can end there and you have saved a great deal more than it cost."
+        },
+        {
+          "title": "A small first slice",
+          "text": "Something real, deployed to your infrastructure inside the first few weeks. It proves the pipeline, the access and the working relationship while the stakes are still low."
+        },
+        {
+          "title": "Cycles in the open",
+          "text": "Weekly, against real data, with your engineers reviewing our pull requests from the first one. Nothing is demonstrated on a branch that has not been deployed."
+        },
+        {
+          "title": "A handover with a date",
+          "text": "Agreed at the start, not negotiated at the end. Your team runs a change end to end while we are still available to answer questions."
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Will you do fixed price?",
+          "a": "For genuinely specified work, yes. For product development with moving requirements we will usually decline, because pricing it fixed means either padding the number or arguing about scope later. Where you need cost certainty on unfamiliar work, we would propose paid discovery first, then a fixed price on what that produces."
+        },
+        {
+          "q": "What is the smallest engagement you take?",
+          "a": "A two-to-four week assessment or discovery piece. Below that we cannot learn enough about your system to be useful, and you would be paying for our ramp-up. If you need a few hours of advice, ask — that conversation is usually free and sometimes ends with us saying you do not need us."
+        },
+        {
+          "q": "Can we change models partway?",
+          "a": "Yes, and it is common — discovery on time and materials, then a fixed-price build, then a managed service. We would rather restructure at a natural boundary than keep a model that has stopped fitting the work."
+        },
+        {
+          "q": "What happens if we want to stop early?",
+          "a": "You give the agreed notice and we run the agreed handover. Because work lives in your systems and your engineers review it throughout, there is no extraction project. If leaving us would be difficult, we designed the engagement badly."
+        }
+      ]
+    }
+  ]
+}

@@ -13,8 +13,8 @@ export default function IndustriesPage() {
     <ListingPage
       type="industry"
       eyebrow="Industries"
-      title="Domain depth across the verticals that matter."
-      intro="Industry context engineered into every build — compliance, workflows and outcomes that fit your sector."
+      title="Eight sectors, and what makes each one awkward."
+      intro="Every sector page says what actually constrains engineering there — the interfaces you do not control, the windows you cannot deploy in, the failures that cost real money — and where we would decline the work."
     />
   );
 }

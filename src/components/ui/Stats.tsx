@@ -28,11 +28,11 @@ export default function StatsRow({
       )}
     >
       {stats.map((s, i) => (
-        <StaggerItem key={i} className={cn("border-l pl-5", invert ? "border-paper/15" : "border-line")}>
+        <StaggerItem key={i} className={cn("border-l pl-5", invert ? "border-canvas/15" : "border-line")}>
           <div
             className={cn(
-              "font-heading text-[length:var(--text-h1)] font-medium leading-none tracking-tight",
-              invert ? "text-paper" : "text-ink"
+              "font-display text-[length:var(--text-h1)] font-medium leading-none tracking-tight",
+              invert ? "text-canvas" : "text-ink"
             )}
           >
             <StatCounter
@@ -45,7 +45,7 @@ export default function StatsRow({
           <p
             className={cn(
               "mt-3 font-mono text-xs uppercase tracking-[0.14em]",
-              invert ? "text-paper/55" : "text-muted"
+              invert ? "text-canvas/55" : "text-muted"
             )}
           >
             {s.label}

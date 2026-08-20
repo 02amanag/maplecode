@@ -45,7 +45,7 @@ export const navigation: NavItem[] = [
           {
             label: "Quality Engineering",
             href: "/quality-engineering",
-            description: "Test strategy, automation and release confidence",
+            description: "Test strategy, automation, and a rollback you have rehearsed",
           },
           {
             label: "Security Engineering",
@@ -102,29 +102,34 @@ export const footerNavigation = {
   offices: [
     {
       city: "USA",
+      locality: "Emeryville",
       address: "5822 Horton Street, Suite 101, Emeryville, CA 94608, USA",
       phone: "",
     },
     {
       city: "UAE",
+      locality: "Dubai",
       address: "Meydan Grandstand, 2nd Floor, Nad Al Sheba, Dubai, U.A.E.",
       phone: "",
     },
     {
       city: "UK",
+      locality: "London",
       address: "67 Hackney Rd, London E2 8ET, UK",
       phone: "",
     },
     {
       city: "Canada",
+      locality: "Edmonton",
       address: "17009, 102 Ave NW, Edmonton, AB T5s 1K7, Canada",
       phone: "",
     },
     {
       city: "Australia",
+      locality: "Parramatta",
       address: "Suite 4010, 10 Hassall St, Parramatta, NSW 2150, Australia",
       phone: "",
     },
-  ] as { city: string; address: string; phone: string }[],
+  ] as { city: string; locality: string; address: string; phone: string }[],
   social: [] as { label: string; href: string; icon: string }[],
 };

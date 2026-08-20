@@ -24,7 +24,7 @@ export default function FeaturedWork() {
   if (!items.length) return null;
 
   return (
-    <section className="section bg-paper-2">
+    <section className="section bg-canvas-2">
       <div className="container-wide">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <SectionHeading
@@ -42,7 +42,7 @@ export default function FeaturedWork() {
           {items.map((item, i) => (
             <StaggerItem key={item.slug} className={i % 3 === 0 ? "md:col-span-2" : ""}>
               <Link href={`/${item.slug}`} className="group block">
-                <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-surface">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[4px] border border-line bg-surface">
                   {item.image ? (
                     <Image
                       src={item.image}
@@ -52,7 +52,7 @@ export default function FeaturedWork() {
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                     />
                   ) : (
-                    <div className="absolute inset-0 grid place-items-center font-heading text-2xl text-muted">
+                    <div className="absolute inset-0 grid place-items-center font-display text-2xl text-muted">
                       {item.title}
                     </div>
                   )}

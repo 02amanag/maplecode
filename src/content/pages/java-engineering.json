@@ -1,1 +1,150 @@
-{"slug":"java-engineering","type":"technology","title":"Java","metaTitle":"Java Development Services | Maplecode","description":"Java for long-lived enterprise systems: Spring services, JVM tuning, and incremental modernisation of codebases running for a decade or more.","hero":{"eyebrow":"Technologies","title":"Java","lead":["Java's reputation for verbosity is mostly out of date, and its actual advantage is unfashionable: code written a decade ago still compiles, still runs, and can still be understood by someone who joined last month."]},"sections":[{"kind":"generic","heading":"The language most enterprise systems will still be running in","paragraphs":["Java gets chosen for systems expected to last, and the ecosystem has earned that. Backwards compatibility is taken seriously, the tooling around profiling and diagnostics is genuinely excellent, and the operational behaviour of the JVM is better understood than almost any other runtime.","The cost is accumulated weight. Long-lived Java systems collect framework generations — a Spring XML layer under a Spring Boot layer, two logging frameworks, a homegrown abstraction over an ORM. Modernising means peeling those back in an order that keeps the system shippable, not rewriting on a green field."],"bullets":[],"images":[]},{"kind":"generic","heading":"What we build with it","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Spring Boot services","text":"Backend services and APIs, structured so the framework stays replaceable rather than becoming the architecture."},{"title":"Enterprise integration","text":"Messaging and integration work with Kafka, JMS or an existing bus, including the transactional edge cases."},{"title":"Version and framework migration","text":"Moving off end-of-life JDKs and framework generations incrementally, keeping the system releasable throughout."},{"title":"Performance and JVM tuning","text":"Diagnosing latency and memory problems with profilers and flight recorder rather than by changing flags hopefully."},{"title":"Monolith decomposition","text":"Extracting services along real boundaries, when there is a reason beyond the architecture diagram looking better."},{"title":"Batch processing","text":"Scheduled and high-volume batch work where restartability matters more than throughput."}]},{"kind":"generic","heading":"Modernising without a rewrite","paragraphs":["The instinct with an old Java codebase is to rebuild it on the current stack. That programme is usually longer than estimated, and it competes with feature work for years while delivering nothing until the end. The alternative is less satisfying and much more likely to finish.","Upgrade the JDK first, since recent versions are faster and the compatibility work is bounded and testable. Then add tests around the behaviour you are about to touch. Then replace framework layers one at a time, shipping after each. Every step leaves a working system, which means the programme can be paused without leaving you halfway."],"bullets":["JDK upgrade before restructuring — bounded work, immediate benefit","Characterisation tests before changing undocumented behaviour","One framework generation removed at a time, shipping in between","Profiling before optimising; JVM flags changed with evidence","Build modernised early, because a slow build blocks everything else"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"We are on an old JDK. Is upgrading risky?","a":"Less than most teams expect, and the risk is concentrated in known places — removed internal APIs, reflection, older bytecode manipulation libraries. It is testable work with a clear finish line, and each step brings real performance improvement. Staying put is the option that accumulates risk."},{"q":"Should we break our monolith into microservices?","a":"Only for a specific reason: independent scaling, independent deployment cadence, or team boundaries that genuinely conflict inside one codebase. A distributed system is harder to operate and debug. A well-structured monolith with clear internal modules beats a poorly-bounded set of services comfortably."},{"q":"Java or Kotlin for new work?","a":"Either, and it matters less than the ecosystem choice. Kotlin is more concise with better null handling; Java is more universally known, which affects hiring and handover. Mixing them in one codebase is fine. We would follow your team's existing fluency rather than impose a preference."},{"q":"Can you diagnose a performance problem in a system you did not build?","a":"Yes, and the JVM is unusually good for this — flight recorder and async-profiler show where time and allocation actually go. Most such engagements find the problem somewhere nobody suspected, which is precisely why measuring beats reasoning about it."}]}]}
+{
+  "slug": "java-engineering",
+  "type": "technology",
+  "title": "Java",
+  "metaTitle": "Java Development Services | Maplecode",
+  "description": "Java for long-lived enterprise systems: Spring services, JVM tuning, and incremental modernisation of codebases running for a decade or more.",
+  "hero": {
+    "eyebrow": "Technologies",
+    "title": "Java",
+    "lead": [
+      "Java's reputation for verbosity is mostly out of date, and its actual advantage is unfashionable: code written a decade ago still compiles, still runs, and can still be understood by someone who joined last month."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The language most enterprise systems will still be running in",
+      "paragraphs": [
+        "Java gets chosen for systems expected to last, and the ecosystem has earned that. Backwards compatibility is taken seriously, the tooling around profiling and diagnostics is genuinely excellent, and the operational behaviour of the JVM is better understood than almost any other runtime.",
+        "The cost is accumulated weight. Long-lived Java systems collect framework generations — a Spring XML layer under a Spring Boot layer, two logging frameworks, a homegrown abstraction over an ORM. Modernising means peeling those back in an order that keeps the system shippable, not rewriting on a green field."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When we reach for it, and when we do not",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Reach for it",
+          "text": "When the system has to run for a decade, the team turns over, and you need a language whose long-term support and tooling are not in question."
+        },
+        {
+          "title": "Reach for it",
+          "text": "For high-throughput batch and integration work, where the JVM's profiling and observability tooling is still the best available anywhere."
+        },
+        {
+          "title": "Do not",
+          "text": "For a small service that starts once a request. Startup time and memory floor make it a poor fit for scale-to-zero workloads unless you are set up for native images."
+        },
+        {
+          "title": "Do not",
+          "text": "Because a monolith is old. Age is not a defect. Decompose where the change rate and team boundaries justify it, and leave the rest alone."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What we build with it",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Spring Boot services",
+          "text": "Backend services and APIs, structured so the framework stays replaceable rather than becoming the architecture."
+        },
+        {
+          "title": "Enterprise integration",
+          "text": "Messaging and integration work with Kafka, JMS or an existing bus, including the transactional edge cases."
+        },
+        {
+          "title": "Version and framework migration",
+          "text": "Moving off end-of-life JDKs and framework generations incrementally, keeping the system releasable throughout."
+        },
+        {
+          "title": "Performance and JVM tuning",
+          "text": "Diagnosing latency and memory problems with profilers and flight recorder rather than by changing flags hopefully."
+        },
+        {
+          "title": "Monolith decomposition",
+          "text": "Extracting services along real boundaries, when there is a reason beyond the architecture diagram looking better."
+        },
+        {
+          "title": "Batch processing",
+          "text": "Scheduled and high-volume batch work where restartability matters more than throughput."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Modernising without a rewrite",
+      "paragraphs": [
+        "The instinct with an old Java codebase is to rebuild it on the current stack. That programme is usually longer than estimated, and it competes with feature work for years while delivering nothing until the end. The alternative is less satisfying and much more likely to finish.",
+        "Upgrade the JDK first, since recent versions are faster and the compatibility work is bounded and testable. Then add tests around the behaviour you are about to touch. Then replace framework layers one at a time, shipping after each. Every step leaves a working system, which means the programme can be paused without leaving you halfway."
+      ],
+      "bullets": [
+        "JDK upgrade before restructuring — bounded work, immediate benefit",
+        "Characterisation tests before changing undocumented behaviour",
+        "One framework generation removed at a time, shipping in between",
+        "Profiling before optimising; JVM flags changed with evidence",
+        "Build modernised early, because a slow build blocks everything else"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Ground rules we work to",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Upgrade before rewriting",
+          "text": "Most Java modernisation is a version and framework upgrade, done incrementally, and it is dramatically cheaper than a rewrite."
+        },
+        {
+          "title": "Measure before tuning",
+          "text": "JVM changes are made against a profile from your workload, not from a blog post about someone else's."
+        },
+        {
+          "title": "Seams before services",
+          "text": "Module boundaries proven inside the monolith first. A service extracted along the wrong seam is much harder to undo."
+        },
+        {
+          "title": "One build",
+          "text": "The same build produces the artefact for every environment. Environment-specific builds hide differences until deployment day."
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "We are on an old JDK. Is upgrading risky?",
+          "a": "Less than most teams expect, and the risk is concentrated in known places — removed internal APIs, reflection, older bytecode manipulation libraries. It is testable work with a clear finish line, and each step brings real performance improvement. Staying put is the option that accumulates risk."
+        },
+        {
+          "q": "Should we break our monolith into microservices?",
+          "a": "Only for a specific reason: independent scaling, independent deployment cadence, or team boundaries that genuinely conflict inside one codebase. A distributed system is harder to operate and debug. A well-structured monolith with clear internal modules beats a poorly-bounded set of services comfortably."
+        },
+        {
+          "q": "Java or Kotlin for new work?",
+          "a": "Either, and it matters less than the ecosystem choice. Kotlin is more concise with better null handling; Java is more universally known, which affects hiring and handover. Mixing them in one codebase is fine. We would follow your team's existing fluency rather than impose a preference."
+        },
+        {
+          "q": "Can you diagnose a performance problem in a system you did not build?",
+          "a": "Yes, and the JVM is unusually good for this — flight recorder and async-profiler show where time and allocation actually go. Most such engagements find the problem somewhere nobody suspected, which is precisely why measuring beats reasoning about it."
+        }
+      ]
+    }
+  ]
+}

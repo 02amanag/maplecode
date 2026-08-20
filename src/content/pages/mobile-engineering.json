@@ -1,1 +1,150 @@
-{"slug":"mobile-engineering","type":"technology","title":"React Native","metaTitle":"React Native Development Services | Maplecode","description":"Cross-platform mobile with a clear-eyed account of what shares well, what does not, and when two native apps turn out to be the cheaper answer.","hero":{"eyebrow":"Technologies","title":"React Native","lead":["React Native genuinely shares most of a codebase across iOS and Android. It does not share the parts that tend to consume a mobile project: permissions, background execution, push behaviour, and whatever the platforms changed this year."]},"sections":[{"kind":"generic","heading":"What actually shares, and what does not","paragraphs":["Business logic, state management, API layers and most screen composition share cleanly, and that is a real saving — typically the majority of the code. The claim that goes wrong is the implication that platform knowledge stops mattering.","Permissions flows differ. Background execution differs substantially, and Android's behaviour varies by manufacturer. Push notification semantics differ. Deep linking, keyboard handling and list performance at scale all need platform-specific attention. A team without iOS and Android experience will hit these and mistake them for framework problems."],"bullets":[],"images":[]},{"kind":"generic","heading":"What we build with it","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Cross-platform applications","text":"Shared codebase with platform-specific work where the platforms genuinely differ, rather than an abstraction over both."},{"title":"Native module work","text":"Bridging to platform APIs and SDKs the ecosystem does not cover, written to be maintainable by your team."},{"title":"Offline-capable apps","text":"Local persistence and sync with conflict resolution, for apps used in warehouses, vehicles and basements."},{"title":"Performance work","text":"Diagnosing list jank, slow startup and memory growth with platform profilers rather than by guesswork."},{"title":"Adding React Native to a native app","text":"Brownfield integration, where new screens are shared and the existing native app stays intact."},{"title":"Release and update pipelines","text":"Build automation, store submission and over-the-air updates within what the store rules actually permit."}]},{"kind":"generic","heading":"When we would advise against it","paragraphs":["If the application's core value is a demanding platform capability — sustained camera processing, complex gestures, tight hardware integration, heavy graphics — the bridge becomes the constraint and native is the better answer. Same if you have one platform only: React Native's saving is cross-platform, and for a single target it adds a layer for nothing.","It is also the wrong choice if your team is strong in Swift and Kotlin and has no React experience. The framework's cost is not writing it; it is debugging across a JavaScript and native boundary at two in the morning, which is much harder without both skill sets."],"bullets":["iOS and Android specifics treated as expected work, not surprises","Native modules written to be readable by your team, not by us alone","Performance measured with platform profilers, not framework metrics","Store review constraints understood before shipping an update mechanism","A clear recommendation for native when that is the right call"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"React Native or Flutter?","a":"Both are credible. React Native if your team knows React and you want shared types with a TypeScript backend. Flutter for more consistent rendering across platforms and a more uniform widget model. Existing team skills should decide it; the frameworks are closer in capability than the debate implies."},{"q":"How much code is genuinely shared?","a":"Usually most of it, with platform-specific work concentrated in permissions, background tasks, notifications and a few UI details. We would rather set that expectation than quote a percentage, because it varies enormously with how much the app touches the device."},{"q":"Will performance match a native app?","a":"For typical application UI, close enough that users will not notice. For sustained animation, large complex lists or heavy media processing, native retains an advantage. Most performance complaints we investigate turn out to be architectural — over-rendering or unbatched work — rather than the framework's ceiling."},{"q":"Can you add React Native to our existing native app?","a":"Yes, and it is often the lower-risk path. New feature areas get built once and shared; the existing native app keeps working. The main cost is build complexity, since you now maintain both toolchains, which is worth knowing before starting."}]}]}
+{
+  "slug": "mobile-engineering",
+  "type": "technology",
+  "title": "React Native",
+  "metaTitle": "React Native Development Services | Maplecode",
+  "description": "Cross-platform mobile with a clear-eyed account of what shares well, what does not, and when two native apps turn out to be the cheaper answer.",
+  "hero": {
+    "eyebrow": "Technologies",
+    "title": "React Native",
+    "lead": [
+      "React Native genuinely shares most of a codebase across iOS and Android. It does not share the parts that tend to consume a mobile project: permissions, background execution, push behaviour, and whatever the platforms changed this year."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "What actually shares, and what does not",
+      "paragraphs": [
+        "Business logic, state management, API layers and most screen composition share cleanly, and that is a real saving — typically the majority of the code. The claim that goes wrong is the implication that platform knowledge stops mattering.",
+        "Permissions flows differ. Background execution differs substantially, and Android's behaviour varies by manufacturer. Push notification semantics differ. Deep linking, keyboard handling and list performance at scale all need platform-specific attention. A team without iOS and Android experience will hit these and mistake them for framework problems."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When we reach for it, and when we do not",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Reach for it",
+          "text": "When the app is mostly screens, forms and network calls, and one team shipping to both platforms matters more than platform-specific polish."
+        },
+        {
+          "title": "Reach for it",
+          "text": "When you have web React engineers and a small mobile need. The shared mental model is worth real money in delivery speed."
+        },
+        {
+          "title": "Do not",
+          "text": "For anything built around continuous camera, audio processing, or heavy real-time graphics. Write it native and stop fighting the bridge."
+        },
+        {
+          "title": "Do not",
+          "text": "When the product's whole value is a platform-idiomatic experience. Users notice, and the gap costs more to close than the sharing saved."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What we build with it",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Cross-platform applications",
+          "text": "Shared codebase with platform-specific work where the platforms genuinely differ, rather than an abstraction over both."
+        },
+        {
+          "title": "Native module work",
+          "text": "Bridging to platform APIs and SDKs the ecosystem does not cover, written to be maintainable by your team."
+        },
+        {
+          "title": "Offline-capable apps",
+          "text": "Local persistence and sync with conflict resolution, for apps used in warehouses, vehicles and basements."
+        },
+        {
+          "title": "Performance work",
+          "text": "Diagnosing list jank, slow startup and memory growth with platform profilers rather than by guesswork."
+        },
+        {
+          "title": "Adding React Native to a native app",
+          "text": "Brownfield integration, where new screens are shared and the existing native app stays intact."
+        },
+        {
+          "title": "Release and update pipelines",
+          "text": "Build automation, store submission and over-the-air updates within what the store rules actually permit."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "When we would advise against it",
+      "paragraphs": [
+        "If the application's core value is a demanding platform capability — sustained camera processing, complex gestures, tight hardware integration, heavy graphics — the bridge becomes the constraint and native is the better answer. Same if you have one platform only: React Native's saving is cross-platform, and for a single target it adds a layer for nothing.",
+        "It is also the wrong choice if your team is strong in Swift and Kotlin and has no React experience. The framework's cost is not writing it; it is debugging across a JavaScript and native boundary at two in the morning, which is much harder without both skill sets."
+      ],
+      "bullets": [
+        "iOS and Android specifics treated as expected work, not surprises",
+        "Native modules written to be readable by your team, not by us alone",
+        "Performance measured with platform profilers, not framework metrics",
+        "Store review constraints understood before shipping an update mechanism",
+        "A clear recommendation for native when that is the right call"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Ground rules we work to",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Native modules are normal",
+          "text": "Expect to write some. A cross-platform project that refuses to touch native code ends up reimplementing the platform badly."
+        },
+        {
+          "title": "Offline is a design, not a cache",
+          "text": "Conflict resolution and queued writes are decided up front. Bolting them on later means rewriting the data layer."
+        },
+        {
+          "title": "Two release trains",
+          "text": "Store review, staged rollout and forced upgrade paths differ per platform. The pipeline accounts for both from the start."
+        },
+        {
+          "title": "Test on real devices",
+          "text": "Low-end Android hardware, not just a simulator on a fast laptop. That is where the performance problems live."
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "React Native or Flutter?",
+          "a": "Both are credible. React Native if your team knows React and you want shared types with a TypeScript backend. Flutter for more consistent rendering across platforms and a more uniform widget model. Existing team skills should decide it; the frameworks are closer in capability than the debate implies."
+        },
+        {
+          "q": "How much code is genuinely shared?",
+          "a": "Usually most of it, with platform-specific work concentrated in permissions, background tasks, notifications and a few UI details. We would rather set that expectation than quote a percentage, because it varies enormously with how much the app touches the device."
+        },
+        {
+          "q": "Will performance match a native app?",
+          "a": "For typical application UI, close enough that users will not notice. For sustained animation, large complex lists or heavy media processing, native retains an advantage. Most performance complaints we investigate turn out to be architectural — over-rendering or unbatched work — rather than the framework's ceiling."
+        },
+        {
+          "q": "Can you add React Native to our existing native app?",
+          "a": "Yes, and it is often the lower-risk path. New feature areas get built once and shared; the existing native app keeps working. The main cost is build complexity, since you now maintain both toolchains, which is worth knowing before starting."
+        }
+      ]
+    }
+  ]
+}

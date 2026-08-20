@@ -1,1 +1,135 @@
-{"slug":"retail-ecommerce","type":"industry","title":"Retail & eCommerce","metaTitle":"Software Engineering for Retail and eCommerce | Maplecode","description":"Commerce platforms, inventory accuracy and pricing systems built to hold up on the few days of the year when the traffic actually arrives at once.","hero":{"eyebrow":"Industries","title":"Retail & eCommerce","lead":["Retail systems are sized for a handful of days a year. The rest of the time capacity is a rounding error, and on those days every weakness in the inventory model becomes a customer-service problem."]},"sections":[{"kind":"generic","heading":"Inventory accuracy is the real constraint","paragraphs":["Most visible commerce failures trace back to stock. Overselling, phantom availability, items reserved by abandoned carts that nobody released — all of it is one problem: the number in the database and the number on the shelf have diverged, and the system was designed as though they could not.","Reservations with expiry, an explicit and auditable reconciliation with physical counts, and a considered answer to what happens when two customers want the last unit at the same moment. That last case is a business decision about which channel wins, not something to leave to whichever transaction commits first."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Commerce platform engineering","text":"Extending or replacing storefront and checkout systems, including the integrations that make a replatform expensive."},{"title":"Inventory and order management","text":"Availability across channels and locations, with reservations that expire and counts that reconcile."},{"title":"Pricing and promotions","text":"Rules engines where an unexpected discount stack is caught before it reaches customers rather than after."},{"title":"Fulfilment integration","text":"Warehouse, courier and store-fulfilment flows including returns, which are usually scoped last and cost the most."},{"title":"Search and merchandising","text":"Relevance tuned against your catalogue and actual queries, not against a benchmark from someone else's data."},{"title":"Customer data and personalisation","text":"Segmentation and recommendations built on a consent model that survives a privacy review."}]},{"kind":"generic","heading":"Peak is a design constraint, not a capacity setting","paragraphs":["Autoscaling handles a busy day. It does not handle a system whose slowest component is a synchronous call to a third party that has also had a busy day. Peak failures are usually structural — a dependency that cannot be scaled, a lock held too long, a queue with no back pressure — and no instance count fixes them.","The productive exercise is deciding in advance what degrades. If the recommendation service is slow, the page should render without it. If tax calculation times out, checkout needs a defined answer. Choosing those behaviours in October is much cheaper than discovering them in November."],"bullets":["Load tested against realistic catalogue and cart shapes, not synthetic uniformity","Non-essential features degrade independently rather than blocking a page","Third-party dependencies wrapped in timeouts and circuit breakers","Idempotent order handling, so a retried payment cannot double-charge","A rehearsed freeze and rollback plan for the peak window"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Should we replatform or extend what we have?","a":"Extend, unless the platform is genuinely the constraint. Replatforms are dominated by the integrations nobody documented — tax, fulfilment, loyalty, the report finance depends on — rather than by the storefront. We would audit what actually touches your current system before recommending a migration."},{"q":"Headless or a monolithic platform?","a":"Headless buys presentation flexibility and costs you an entire tier to build and operate. Worth it when you have several channels or genuinely bespoke experience needs; a poor trade when you have one web storefront and a small team, where the platform's built-in front end will serve you better."},{"q":"How do you prevent overselling?","a":"Reservations at the point of intent with expiry, a single authority for availability rather than per-channel caches, and reconciliation against physical counts on a defined cadence. Then an explicit rule for genuine contention. Eliminating it entirely means holding stock nobody buys, so the goal is a chosen trade rather than zero."},{"q":"Can you help with peak readiness on an existing system?","a":"Yes, and it is a well-bounded piece of work: load test against realistic data, find the components that cannot scale, add timeouts and graceful degradation, rehearse the rollback. Most of the value comes from deciding what is allowed to fail, which is a business conversation as much as an engineering one."}]}]}
+{
+  "slug": "retail-ecommerce",
+  "type": "industry",
+  "title": "Retail & eCommerce",
+  "metaTitle": "Software Engineering for Retail and eCommerce | Maplecode",
+  "description": "Commerce platforms, inventory accuracy and pricing systems built to hold up on the few days of the year when the traffic actually arrives at once.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Retail & eCommerce",
+    "lead": [
+      "Retail systems are sized for a handful of days a year. The rest of the time capacity is a rounding error, and on those days every weakness in the inventory model becomes a customer-service problem."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "Inventory accuracy is the real constraint",
+      "paragraphs": [
+        "Most visible commerce failures trace back to stock. Overselling, phantom availability, items reserved by abandoned carts that nobody released — all of it is one problem: the number in the database and the number on the shelf have diverged, and the system was designed as though they could not.",
+        "Reservations with expiry, an explicit and auditable reconciliation with physical counts, and a considered answer to what happens when two customers want the last unit at the same moment. That last case is a business decision about which channel wins, not something to leave to whichever transaction commits first."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Commerce platform engineering",
+          "text": "Extending or replacing storefront and checkout systems, including the integrations that make a replatform expensive."
+        },
+        {
+          "title": "Inventory and order management",
+          "text": "Availability across channels and locations, with reservations that expire and counts that reconcile."
+        },
+        {
+          "title": "Pricing and promotions",
+          "text": "Rules engines where an unexpected discount stack is caught before it reaches customers rather than after."
+        },
+        {
+          "title": "Fulfilment integration",
+          "text": "Warehouse, courier and store-fulfilment flows including returns, which are usually scoped last and cost the most."
+        },
+        {
+          "title": "Search and merchandising",
+          "text": "Relevance tuned against your catalogue and actual queries, not against a benchmark from someone else's data."
+        },
+        {
+          "title": "Customer data and personalisation",
+          "text": "Segmentation and recommendations built on a consent model that survives a privacy review."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Stock accuracy sets the ceiling",
+          "text": "Oversell rate, not page speed, is what turns customers away. Every architecture decision here is downstream of how reliably you know what you have."
+        },
+        {
+          "title": "Peak is a different system",
+          "text": "The behaviour that matters happens in four hours a year. Capacity, caching and queueing are designed for that window, then proved by load testing against it."
+        },
+        {
+          "title": "Promotions collide",
+          "text": "Stacking rules, exclusions and edge cases are business logic, not configuration. They need tests, because they will be changed under time pressure by someone who is not an engineer."
+        },
+        {
+          "title": "Fulfilment is asynchronous",
+          "text": "Warehouse and courier systems answer late and sometimes not at all. Order state has to be recoverable when a downstream system loses a message."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Peak is a design constraint, not a capacity setting",
+      "paragraphs": [
+        "Autoscaling handles a busy day. It does not handle a system whose slowest component is a synchronous call to a third party that has also had a busy day. Peak failures are usually structural — a dependency that cannot be scaled, a lock held too long, a queue with no back pressure — and no instance count fixes them.",
+        "The productive exercise is deciding in advance what degrades. If the recommendation service is slow, the page should render without it. If tax calculation times out, checkout needs a defined answer. Choosing those behaviours in October is much cheaper than discovering them in November."
+      ],
+      "bullets": [
+        "Load tested against realistic catalogue and cart shapes, not synthetic uniformity",
+        "Non-essential features degrade independently rather than blocking a page",
+        "Third-party dependencies wrapped in timeouts and circuit breakers",
+        "Idempotent order handling, so a retried payment cannot double-charge",
+        "A rehearsed freeze and rollback plan for the peak window"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "If you are on a hosted platform and your problems are merchandising and margin, replatforming is an expensive way to avoid a commercial decision. We will say so in the first call.",
+        "We are also the wrong choice for a rebuild scheduled to launch inside your peak trading window. Nobody should be finding out how a new checkout behaves under real load on the busiest day of the year."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Should we replatform or extend what we have?",
+          "a": "Extend, unless the platform is genuinely the constraint. Replatforms are dominated by the integrations nobody documented — tax, fulfilment, loyalty, the report finance depends on — rather than by the storefront. We would audit what actually touches your current system before recommending a migration."
+        },
+        {
+          "q": "Headless or a monolithic platform?",
+          "a": "Headless buys presentation flexibility and costs you an entire tier to build and operate. Worth it when you have several channels or genuinely bespoke experience needs; a poor trade when you have one web storefront and a small team, where the platform's built-in front end will serve you better."
+        },
+        {
+          "q": "How do you prevent overselling?",
+          "a": "Reservations at the point of intent with expiry, a single authority for availability rather than per-channel caches, and reconciliation against physical counts on a defined cadence. Then an explicit rule for genuine contention. Eliminating it entirely means holding stock nobody buys, so the goal is a chosen trade rather than zero."
+        },
+        {
+          "q": "Can you help with peak readiness on an existing system?",
+          "a": "Yes, and it is a well-bounded piece of work: load test against realistic data, find the components that cannot scale, add timeouts and graceful degradation, rehearse the rollback. Most of the value comes from deciding what is allowed to fail, which is a business conversation as much as an engineering one."
+        }
+      ]
+    }
+  ]
+}

@@ -16,16 +16,15 @@ export default function Badge({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-2 rounded-full px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.16em]",
+        "inline-flex items-center gap-2 rounded-[2px] px-2.5 py-1 font-mono text-[0.68rem] uppercase tracking-[0.16em]",
         accent
-          ? "chip-accent"
+          ? "border border-accent/40 bg-accent-soft text-accent-ink"
           : invert
-          ? "border border-paper/20 text-paper/80"
+          ? "border border-canvas/20 text-canvas/75"
           : "border border-line-strong text-muted",
         className
       )}
     >
-      {accent && <span className="h-1.5 w-1.5 rounded-full bg-accent" />}
       {children}
     </span>
   );

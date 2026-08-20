@@ -13,8 +13,8 @@ export default function TechnologiesPage() {
     <ListingPage
       type="technology"
       eyebrow="Technologies"
-      title="The stack we build on, mastered."
-      intro="Deep, certified expertise across cloud platforms, languages, frameworks and emerging technology."
+      title="What we build with, and when we would not."
+      intro="Each page says plainly where the technology earns its place and where it is the wrong choice. A technology page that only advocates is an advertisement."
     />
   );
 }

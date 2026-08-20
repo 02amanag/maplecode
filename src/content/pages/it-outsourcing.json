@@ -1,1 +1,168 @@
-{"slug":"it-outsourcing","type":"service","title":"Team Extension","metaTitle":"Team Extension & IT Outsourcing | Maplecode","description":"Senior engineers embedded in your team, with the context-transfer and documentation discipline that decides whether outsourced work outlives the contract.","hero":{"eyebrow":"Services","title":"Team Extension","lead":["Outsourced engineering rarely fails on skill. It fails on context — the accumulated knowledge of why a system is shaped the way it is, which lives in your team's heads and does not travel in a statement of work."]},"sections":[{"kind":"generic","heading":"The problem is context, not capability","paragraphs":["Most disappointing engagements were staffed by capable people. What went wrong earlier: the vendor was given tickets rather than problems, could not see the constraint that made the obvious solution wrong, and produced work that was technically complete and practically unusable. Nobody was incompetent. The information was never transferred.","So the first weeks matter more than the rate card. We spend them reading your code, sitting in your incidents, and asking why decisions were made — and we would rather bill you for that than skip it and guess. If a vendor is productive on day three, they are working on something that did not need understanding."],"bullets":[],"images":[]},{"kind":"generic","heading":"How teams use us","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Embedded engineers","text":"Individuals joining your existing team, your stand-ups and your review process. Managed by your leads, not by ours."},{"title":"A complete squad","text":"A self-contained team owning a service or workstream end to end, with its own tech lead accountable for delivery."},{"title":"Specialist for a specific problem","text":"Short, bounded work where you need someone who has done this particular thing before — a migration, a performance problem, a compliance deadline."},{"title":"Overflow during a push","text":"Extra capacity for a fixed period, on work parallel enough that adding people genuinely helps rather than slowing the team down."},{"title":"Taking over an inherited system","text":"Adopting software whose original team has gone. Starts with reconstructing how it works, which is the part most handovers skip."},{"title":"Covering a gap","text":"Holding a service while you recruit, with the explicit goal of handing it to your permanent hire rather than becoming the permanent answer."}]},{"kind":"generic","heading":"How we keep the work yours","paragraphs":["An outsourcing relationship that becomes hard to leave was designed badly, whether or not that was deliberate. The mechanics of avoiding it are unglamorous and mostly about where knowledge is allowed to accumulate.","We work in your repositories, your cloud accounts and your ticketing system. Decisions get written down where your team can find them. Your engineers review our pull requests — which is slower than reviewing each other's, and is the point."],"bullets":["Your repositories, your infrastructure, your accounts — nothing important only we can reach","Architecture decisions recorded in your repo, not in our project notes","Your engineers on our pull requests, from the first week","Named people, not a rotating pool — continuity is most of the value","Notice period and handover scope agreed at the start, not negotiated at the end"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"How do you handle timezone differences?","a":"We overlap with your working hours for the things that need synchrony — design reviews, incidents, cut-over nights — then asynchronously for everything else. Operating from the US, UK, UAE, Canada and Australia covers most business hours. If your team is elsewhere, we say honestly how much overlap you would actually get rather than promising follow-the-sun coverage."},{"q":"What happens if we want to stop?","a":"You give notice, we run the handover we agreed at the start, and you keep everything. Because the work already lives in your systems and your engineers have been reviewing it, there is no extraction project. A vendor who needs one has been accumulating knowledge in the wrong place."},{"q":"Who owns the code and the IP?","a":"You do, from the moment it is written, in your repository. We do not retain licences to work produced for you, and we do not reuse client-specific code elsewhere. Anything we bring that is genuinely ours is named in the contract before it goes near your codebase."},{"q":"How long before a new engineer is productive?","a":"Two to four weeks for meaningful contribution on a system of ordinary complexity, longer on a large undocumented estate. We would rather quote that honestly than have someone shipping in week one against constraints they have not learned yet."},{"q":"Is this cheaper than hiring?","a":"Per hour, often not. What it changes is commitment and time to start — you get senior capacity in weeks without a permanent headcount decision, and you can stop. For a long-term core capability, hiring is usually the better answer and we will say so."}]}]}
+{
+  "slug": "it-outsourcing",
+  "type": "service",
+  "title": "Team Extension",
+  "metaTitle": "Team Extension & IT Outsourcing | Maplecode",
+  "description": "Senior engineers embedded in your team, with the context-transfer and documentation discipline that decides whether outsourced work outlives the contract.",
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Team Extension",
+    "lead": [
+      "Outsourced engineering rarely fails on skill. It fails on context — the accumulated knowledge of why a system is shaped the way it is, which lives in your team's heads and does not travel in a statement of work."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The problem is context, not capability",
+      "paragraphs": [
+        "Most disappointing engagements were staffed by capable people. What went wrong earlier: the vendor was given tickets rather than problems, could not see the constraint that made the obvious solution wrong, and produced work that was technically complete and practically unusable. Nobody was incompetent. The information was never transferred.",
+        "So the first weeks matter more than the rate card. We spend them reading your code, sitting in your incidents, and asking why decisions were made — and we would rather bill you for that than skip it and guess. If a vendor is productive on day three, they are working on something that did not need understanding."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "How teams use us",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Embedded engineers",
+          "text": "Individuals joining your existing team, your stand-ups and your review process. Managed by your leads, not by ours."
+        },
+        {
+          "title": "A complete squad",
+          "text": "A self-contained team owning a service or workstream end to end, with its own tech lead accountable for delivery."
+        },
+        {
+          "title": "Specialist for a specific problem",
+          "text": "Short, bounded work where you need someone who has done this particular thing before — a migration, a performance problem, a compliance deadline."
+        },
+        {
+          "title": "Overflow during a push",
+          "text": "Extra capacity for a fixed period, on work parallel enough that adding people genuinely helps rather than slowing the team down."
+        },
+        {
+          "title": "Taking over an inherited system",
+          "text": "Adopting software whose original team has gone. Starts with reconstructing how it works, which is the part most handovers skip."
+        },
+        {
+          "title": "Covering a gap",
+          "text": "Holding a service while you recruit, with the explicit goal of handing it to your permanent hire rather than becoming the permanent answer."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "How an engagement runs",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Read before writing",
+          "text": "The first week is spent in your codebase and your incident history, not in planning meetings. We come back with what we think is fragile, and you tell us which parts we have wrong."
+        },
+        {
+          "title": "Ship one small change",
+          "text": "A real change through your full process — review, deploy, verify. It surfaces every undocumented step in the pipeline while the stakes are still low."
+        },
+        {
+          "title": "Take a slice of ownership",
+          "text": "One service, one workflow, one area. Named people, on-call if that is part of the role, accountable in your standups rather than reporting in parallel."
+        },
+        {
+          "title": "Write down what we learn",
+          "text": "Decision records and runbooks go in your repository as we go. The knowledge we accumulate has to be recoverable when we are gone, or we have made you more dependent, not less."
+        },
+        {
+          "title": "Agree the exit before you need it",
+          "text": "Notice period, handover scope and a named receiver, settled at the start. An exit clause negotiated during a dispute is worth nothing."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What you are left with",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Named engineers",
+          "text": "The same people throughout, not a pool. Continuity is most of the value of this arrangement."
+        },
+        {
+          "title": "Your accounts",
+          "text": "Your repositories, your infrastructure, your credentials. Nothing important lives with us."
+        },
+        {
+          "title": "Written context",
+          "text": "Runbooks and decision records committed to your repository as the work happens."
+        },
+        {
+          "title": "An exit",
+          "text": "Agreed notice and handover, defined on day one, exercisable without a negotiation."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "How we keep the work yours",
+      "paragraphs": [
+        "An outsourcing relationship that becomes hard to leave was designed badly, whether or not that was deliberate. The mechanics of avoiding it are unglamorous and mostly about where knowledge is allowed to accumulate.",
+        "We work in your repositories, your cloud accounts and your ticketing system. Decisions get written down where your team can find them. Your engineers review our pull requests — which is slower than reviewing each other's, and is the point."
+      ],
+      "bullets": [
+        "Your repositories, your infrastructure, your accounts — nothing important only we can reach",
+        "Architecture decisions recorded in your repo, not in our project notes",
+        "Your engineers on our pull requests, from the first week",
+        "Named people, not a rotating pool — continuity is most of the value",
+        "Notice period and handover scope agreed at the start, not negotiated at the end"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "If you need twenty engineers next month, we cannot help. We are a small senior team with no bench, which is exactly why context transfers quickly — and also why we cannot scale into a body shop for you.",
+        "We also do not take work where our engineers would be barred from talking to the people who use the software. Second-hand requirements are how teams build the wrong thing very efficiently."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "How do you handle timezone differences?",
+          "a": "We overlap with your working hours for the things that need synchrony — design reviews, incidents, cut-over nights — then asynchronously for everything else. Operating from the US, UK, UAE, Canada and Australia covers most business hours. If your team is elsewhere, we say honestly how much overlap you would actually get rather than promising follow-the-sun coverage."
+        },
+        {
+          "q": "What happens if we want to stop?",
+          "a": "You give notice, we run the handover we agreed at the start, and you keep everything. Because the work already lives in your systems and your engineers have been reviewing it, there is no extraction project. A vendor who needs one has been accumulating knowledge in the wrong place."
+        },
+        {
+          "q": "Who owns the code and the IP?",
+          "a": "You do, from the moment it is written, in your repository. We do not retain licences to work produced for you, and we do not reuse client-specific code elsewhere. Anything we bring that is genuinely ours is named in the contract before it goes near your codebase."
+        },
+        {
+          "q": "How long before a new engineer is productive?",
+          "a": "Two to four weeks for meaningful contribution on a system of ordinary complexity, longer on a large undocumented estate. We would rather quote that honestly than have someone shipping in week one against constraints they have not learned yet."
+        },
+        {
+          "q": "Is this cheaper than hiring?",
+          "a": "Per hour, often not. What it changes is commitment and time to start — you get senior capacity in weeks without a permanent headcount decision, and you can stop. For a long-term core capability, hiring is usually the better answer and we will say so."
+        }
+      ]
+    }
+  ]
+}

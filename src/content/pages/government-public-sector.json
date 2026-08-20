@@ -1,1 +1,135 @@
-{"slug":"government-public-sector","type":"industry","title":"Public Sector","metaTitle":"Software Engineering for the Public Sector | Maplecode","description":"Citizen services and internal systems built for accessibility obligations, procurement reality, records retention and the certainty of public scrutiny.","hero":{"eyebrow":"Industries","title":"Public Sector","lead":["Public sector software has a user base it cannot choose and cannot ask to upgrade a browser. That single fact rules out a lot of otherwise reasonable engineering decisions."]},"sections":[{"kind":"generic","heading":"You do not get to pick your users","paragraphs":["A commercial product can accept that some proportion of visitors will not manage to use it. A statutory service cannot. If someone must renew a licence or claim a benefit, then an interface that fails on an old device, a slow connection, or with a screen reader is not a conversion problem — it is a person unable to access something they are entitled to.","That makes accessibility and progressive enhancement requirements rather than preferences, and it usually means less client-side complexity than a comparable commercial build. Server-rendered pages that work without JavaScript are not a nostalgic choice here; they are the only way to reach everyone who has to be reached."],"bullets":[],"images":[]},{"kind":"generic","heading":"Where we work","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Citizen-facing services","text":"Applications, renewals and payments built to work on old devices, poor connections and assistive technology."},{"title":"Case management","text":"Caseworker tools with the audit trail, delegation and retention that public accountability requires."},{"title":"Legacy modernisation","text":"Replacing systems that have run for decades, incrementally, without a cutover weekend that ends up in the press."},{"title":"Open data and transparency","text":"Publishing datasets with schemas and provenance stable enough that third parties can build on them."},{"title":"Identity and eligibility","text":"Verification and entitlement checking with a documented path for people whose circumstances the rules did not anticipate."},{"title":"Internal platforms","text":"Shared infrastructure and standards so individual departments stop solving the same problem separately."}]},{"kind":"generic","heading":"Built to be handed over","paragraphs":["A procurement cycle will eventually move the work to another supplier, or in-house. Software that only its original vendor can maintain converts that transition into a rebuild, at public expense. This is the strongest argument for boring technology and thorough documentation, and it is why we make handover a deliverable rather than a phase.","In practice that means widely known languages and frameworks over interesting ones, infrastructure defined in code, and architecture decisions recorded with their reasoning. A future team should be able to understand why the system is shaped this way without finding anyone who was there."],"bullets":["WCAG 2.2 AA verified with assistive technology, not just automated checks","Works without JavaScript for anything statutory","Widely known technology chosen deliberately over novel technology","Records retention and disposal designed in, per your schedule","Architecture decision records, so the next supplier inherits the reasoning"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Can you work within our procurement framework?","a":"Generally yes, and we would rather understand the constraints early than design something the framework cannot buy. Tell us the route and the evaluation criteria at the outset; they often shape sensible architecture as much as the requirements do."},{"q":"How do you handle data residency and sovereignty?","a":"As a hard design constraint rather than a deployment detail. It determines which regions and managed services are available, and therefore the architecture. We establish your specific obligations with your information governance function before choosing anything, because the rules differ by jurisdiction and by data class."},{"q":"Our system is decades old. Where do you start?","a":"By reconstructing what it does, which is rarely written down and often lives with a small number of people. Then new capability alongside it, read traffic first, shrinking its responsibilities over years. Single-cutover replacements of long-lived public systems have a poor and well-documented record."},{"q":"Do you meet accessibility regulations?","a":"We build to WCAG 2.2 AA and test with keyboard and screen reader before release. We will also tell you where an existing service currently fails, and prioritise by who is actually blocked rather than by the raw number of automated violations, which is a much better use of a limited budget."}]}]}
+{
+  "slug": "government-public-sector",
+  "type": "industry",
+  "title": "Public Sector",
+  "metaTitle": "Software Engineering for the Public Sector | Maplecode",
+  "description": "Citizen services and internal systems built for accessibility obligations, procurement reality, records retention and the certainty of public scrutiny.",
+  "hero": {
+    "eyebrow": "Industries",
+    "title": "Public Sector",
+    "lead": [
+      "Public sector software has a user base it cannot choose and cannot ask to upgrade a browser. That single fact rules out a lot of otherwise reasonable engineering decisions."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "You do not get to pick your users",
+      "paragraphs": [
+        "A commercial product can accept that some proportion of visitors will not manage to use it. A statutory service cannot. If someone must renew a licence or claim a benefit, then an interface that fails on an old device, a slow connection, or with a screen reader is not a conversion problem — it is a person unable to access something they are entitled to.",
+        "That makes accessibility and progressive enhancement requirements rather than preferences, and it usually means less client-side complexity than a comparable commercial build. Server-rendered pages that work without JavaScript are not a nostalgic choice here; they are the only way to reach everyone who has to be reached."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Where we work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Citizen-facing services",
+          "text": "Applications, renewals and payments built to work on old devices, poor connections and assistive technology."
+        },
+        {
+          "title": "Case management",
+          "text": "Caseworker tools with the audit trail, delegation and retention that public accountability requires."
+        },
+        {
+          "title": "Legacy modernisation",
+          "text": "Replacing systems that have run for decades, incrementally, without a cutover weekend that ends up in the press."
+        },
+        {
+          "title": "Open data and transparency",
+          "text": "Publishing datasets with schemas and provenance stable enough that third parties can build on them."
+        },
+        {
+          "title": "Identity and eligibility",
+          "text": "Verification and entitlement checking with a documented path for people whose circumstances the rules did not anticipate."
+        },
+        {
+          "title": "Internal platforms",
+          "text": "Shared infrastructure and standards so individual departments stop solving the same problem separately."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Constraints that shape the work",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "You do not get to pick your users",
+          "text": "Old devices, poor connections, assistive technology, and people using the service once under stress. The service has to work at the bottom of that range."
+        },
+        {
+          "title": "Procurement shapes the architecture",
+          "text": "Contract boundaries become system boundaries. Anything that only works while one supplier is engaged is a lock-in risk with a public cost."
+        },
+        {
+          "title": "The record is disclosable",
+          "text": "Decisions, data and sometimes the code itself can be requested. That is a reason to write things down well, not a reason to write less."
+        },
+        {
+          "title": "Open standards are not optional",
+          "text": "The next supplier has to be able to take over. Proprietary formats and undocumented interfaces transfer cost to the public purse."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Built to be handed over",
+      "paragraphs": [
+        "A procurement cycle will eventually move the work to another supplier, or in-house. Software that only its original vendor can maintain converts that transition into a rebuild, at public expense. This is the strongest argument for boring technology and thorough documentation, and it is why we make handover a deliverable rather than a phase.",
+        "In practice that means widely known languages and frameworks over interesting ones, infrastructure defined in code, and architecture decisions recorded with their reasoning. A future team should be able to understand why the system is shaped this way without finding anyone who was there."
+      ],
+      "bullets": [
+        "WCAG 2.2 AA verified with assistive technology, not just automated checks",
+        "Works without JavaScript for anything statutory",
+        "Widely known technology chosen deliberately over novel technology",
+        "Records retention and disposal designed in, per your schedule",
+        "Architecture decision records, so the next supplier inherits the reasoning"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When not to hire us",
+      "paragraphs": [
+        "If your procurement requires certifications, cleared personnel or a national framework listing, we do not hold them. That is a hard constraint and no relationship changes it.",
+        "We also will not take work that depends on a proprietary framework of ours remaining in place after we leave. Public systems should be transferable to the next supplier without a negotiation, and that principle is worth more than the revenue."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Can you work within our procurement framework?",
+          "a": "Generally yes, and we would rather understand the constraints early than design something the framework cannot buy. Tell us the route and the evaluation criteria at the outset; they often shape sensible architecture as much as the requirements do."
+        },
+        {
+          "q": "How do you handle data residency and sovereignty?",
+          "a": "As a hard design constraint rather than a deployment detail. It determines which regions and managed services are available, and therefore the architecture. We establish your specific obligations with your information governance function before choosing anything, because the rules differ by jurisdiction and by data class."
+        },
+        {
+          "q": "Our system is decades old. Where do you start?",
+          "a": "By reconstructing what it does, which is rarely written down and often lives with a small number of people. Then new capability alongside it, read traffic first, shrinking its responsibilities over years. Single-cutover replacements of long-lived public systems have a poor and well-documented record."
+        },
+        {
+          "q": "Do you meet accessibility regulations?",
+          "a": "We build to WCAG 2.2 AA and test with keyboard and screen reader before release. We will also tell you where an existing service currently fails, and prioritise by who is actually blocked rather than by the raw number of automated violations, which is a much better use of a limited budget."
+        }
+      ]
+    }
+  ]
+}

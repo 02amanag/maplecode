@@ -1,67 +1,60 @@
 import Link from "next/link";
-import SectionHeading from "@/components/ui/SectionHeading";
+import Reveal from "@/components/motion/Reveal";
 import { Stagger, StaggerItem } from "@/components/motion/Stagger";
-import { ArrowRight, ArrowUpRight } from "@/components/ui/icons";
-import {
-  IconAI, IconCloud, IconApp, IconShield, IconChart, IconTransform,
-  IconQuality, IconServer,
-} from "@/components/ui/ServiceIcons";
-import { homeServices, type ServiceIconKey } from "@/data/home";
+import { ArrowRight } from "@/components/ui/icons";
+import { homeServices } from "@/data/home";
 
-const icons: Record<ServiceIconKey, (p: { className?: string }) => React.ReactElement> = {
-  ai: IconAI, cloud: IconCloud, app: IconApp, security: IconShield,
-  data: IconChart, transform: IconTransform, quality: IconQuality, managed: IconServer,
-};
-
+/**
+ * Split-sticky archetype (docs/BRAND-UI-REVAMP.md §2.4). The heading holds
+ * position while the practices scroll past it — the practices are a list, not
+ * a sequence, so they carry no numbers.
+ */
 export default function Services() {
   return (
-    <section id="services" className="section">
+    <section id="services" className="section wash-top relative">
       <div className="container-wide">
-        <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-          <SectionHeading
-            eyebrow="What we do"
-            index="01"
-            title={
-              <>
-                Six practices, and the judgement to say{" "}
-                <span className="text-gradient-brand">which one you need.</span>
-              </>
-            }
-            className="max-w-2xl"
-          />
-          <Link href="/services" className="link-underline self-start font-mono text-sm text-ink md:self-end">
-            Every practice
-          </Link>
-        </div>
+        <div className="grid gap-14 lg:grid-cols-[minmax(0,22rem)_1fr] lg:gap-20">
+          <div className="lg:sticky lg:top-32 lg:self-start">
+            <Reveal>
+              <span className="label">What we do</span>
+              <h2 className="mt-6 text-[length:var(--text-h2)]">
+                Nine practices, and the honesty to tell you which two you need.
+              </h2>
+              <p className="mt-6 text-ink-soft">
+                Six of them are below. Most engagements need two, and we will say
+                which in the first conversation rather than the third.
+              </p>
+              <Link
+                href="/services"
+                className="link-underline mt-8 inline-block font-mono text-[0.8rem] uppercase tracking-[0.14em] text-ink"
+              >
+                Every practice
+              </Link>
+            </Reveal>
+          </div>
 
-        <Stagger className="mt-14 grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
-          {homeServices.map((s) => {
-            const Icon = icons[s.icon];
-            return (
-              <StaggerItem key={s.title} className="h-full">
+          <Stagger className="border-t border-line">
+            {homeServices.map((s) => (
+              <StaggerItem key={s.title}>
                 <Link
                   href={s.href}
-                  className="group relative flex h-full flex-col bg-paper p-7 transition-colors duration-300 hover:bg-surface"
+                  className="group flex items-start gap-6 border-b border-line py-8 transition-colors duration-300 hover:bg-surface md:gap-10 md:px-4"
                 >
-                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-accent-soft ring-1 ring-accent/15 transition-colors group-hover:bg-accent/10">
-                    <Icon className="h-6 w-6" />
+                  <span className="mt-3 h-px w-6 shrink-0 bg-line-strong transition-all duration-300 group-hover:w-12 group-hover:bg-accent md:w-10" />
+                  <span className="min-w-0 flex-1">
+                    <span className="block font-display text-[length:var(--text-h3)] leading-tight text-ink">
+                      {s.title}
+                    </span>
+                    <span className="mt-3 block max-w-xl text-[0.98rem] leading-relaxed text-ink-soft">
+                      {s.description}
+                    </span>
                   </span>
-                  <h3 className="mt-6 text-lg font-medium leading-snug tracking-tight text-ink">
-                    {s.title}
-                  </h3>
-                  <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-soft">
-                    {s.description}
-                  </p>
-                  <span className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.12em] text-accent">
-                    View services
-                    <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
-                  </span>
-                  <ArrowUpRight className="absolute right-6 top-7 h-4 w-4 text-muted opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <ArrowRight className="mt-3 h-4 w-4 shrink-0 text-muted transition-all duration-300 group-hover:translate-x-1 group-hover:text-accent-ink" />
                 </Link>
               </StaggerItem>
-            );
-          })}
-        </Stagger>
+            ))}
+          </Stagger>
+        </div>
       </div>
     </section>
   );

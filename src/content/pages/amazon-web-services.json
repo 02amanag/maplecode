@@ -1,1 +1,150 @@
-{"slug":"amazon-web-services","type":"technology","title":"AWS","metaTitle":"AWS Engineering Services | Maplecode","description":"AWS architecture, migration and cost control, with the account structure, IAM boundaries and spend discipline that keep a platform manageable.","hero":{"eyebrow":"Technologies","title":"AWS","lead":["Most AWS problems are not technical. They are the compound result of decisions made quickly in the first year — one account, permissive IAM, resources created by hand — which are all far more expensive to fix at year three."]},"sections":[{"kind":"generic","heading":"The foundations decide everything after","paragraphs":["The choices that matter most get made before anything interesting is built: how accounts are separated, how identity and permissions work, whether infrastructure is defined in code, and whether spend can be attributed to a team. None of them feel urgent early, and all of them are painful to retrofit once workloads depend on them.","A single account holding production and development, with broad IAM policies because narrowing them was slow, is the most common inherited situation. It makes blast radius unbounded, cost attribution guesswork, and least privilege effectively unachievable. Fixing it later means moving live workloads between accounts, which is real work."],"bullets":[],"images":[]},{"kind":"generic","heading":"What we do","paragraphs":[],"bullets":[],"images":[],"items":[{"title":"Landing zones and account structure","text":"Multi-account organisation with separation by environment and blast radius, and guardrails applied centrally."},{"title":"Migration to AWS","text":"Moving workloads in with a rollback path at each step, and an honest view of what should be rearchitected versus lifted."},{"title":"Infrastructure as code","text":"Terraform or CDK, with drift detection, so the console is for looking rather than for changing."},{"title":"Cost engineering","text":"Attribution by team and service first, then right-sizing, commitment purchases and removal of the spend nobody owns."},{"title":"IAM and security posture","text":"Least-privilege roles, boundaries that hold under pressure, and logging that would actually support an investigation."},{"title":"Serverless and container platforms","text":"Lambda, ECS or EKS chosen against your operational capacity rather than against a reference architecture."}]},{"kind":"generic","heading":"Cost is an architecture output","paragraphs":["AWS bills grow through architecture, not through pricing. Data transfer between availability zones, NAT gateway traffic, over-provisioned managed databases, and the storage of logs nobody queries typically account for more than any instance decision. Chasing per-instance savings while a cross-zone data path runs continuously is optimising the wrong line.","So we start with attribution. Until spend can be traced to a team and a workload, every optimisation is guesswork and nobody owns the outcome. Tagging and account separation come first; commitment purchases come last, once the shape of steady-state usage is actually known."],"bullets":["Attribution before optimisation — tags and accounts that make spend ownable","Data transfer and NAT paths reviewed, since they are usually mispriced by accident","Right-sizing from observed usage, not from the original guess","Commitments purchased after steady state is understood, not before","Log retention tiered by whether anyone ever queries it"],"images":[]},{"kind":"faq","heading":"Common questions","paragraphs":[],"bullets":[],"images":[],"faqs":[{"q":"Should we lift and shift or rearchitect?","a":"Usually lift and shift first, then rearchitect what the bill or the roadmap justifies. Rearchitecting during a migration means two hard problems at once and no clean rollback. Expect the lift-and-shift bill to exceed the data centre it replaced — that is normal, and it is what funds the next step."},{"q":"Lambda, ECS or EKS?","a":"By operational capacity as much as by workload. Lambda for event-driven and spiky work with minimal ops. ECS or Fargate for long-running services where you want containers without a control plane to run. EKS when you genuinely need Kubernetes and have someone to operate it — choosing it for portability you never exercise is a common and costly mistake."},{"q":"Can you reduce our AWS bill?","a":"Usually, and typically more from architecture than from purchasing. First we make spend attributable, then find the structural costs — cross-zone transfer, idle environments, oversized databases, log retention. We would rather show you what is causing spend than quote a percentage saving before looking."},{"q":"How do we avoid vendor lock-in?","a":"Partly by keeping business logic separate from provider APIs, and partly by accepting that some lock-in is a reasonable price for managed services that work. Avoiding every proprietary service usually means rebuilding it worse. The decision worth taking seriously is data gravity, which is what actually makes leaving expensive."}]}]}
+{
+  "slug": "amazon-web-services",
+  "type": "technology",
+  "title": "AWS",
+  "metaTitle": "AWS Engineering Services | Maplecode",
+  "description": "AWS architecture, migration and cost control, with the account structure, IAM boundaries and spend discipline that keep a platform manageable.",
+  "hero": {
+    "eyebrow": "Technologies",
+    "title": "AWS",
+    "lead": [
+      "Most AWS problems are not technical. They are the compound result of decisions made quickly in the first year — one account, permissive IAM, resources created by hand — which are all far more expensive to fix at year three."
+    ]
+  },
+  "sections": [
+    {
+      "kind": "generic",
+      "heading": "The foundations decide everything after",
+      "paragraphs": [
+        "The choices that matter most get made before anything interesting is built: how accounts are separated, how identity and permissions work, whether infrastructure is defined in code, and whether spend can be attributed to a team. None of them feel urgent early, and all of them are painful to retrofit once workloads depend on them.",
+        "A single account holding production and development, with broad IAM policies because narrowing them was slow, is the most common inherited situation. It makes blast radius unbounded, cost attribution guesswork, and least privilege effectively unachievable. Fixing it later means moving live workloads between accounts, which is real work."
+      ],
+      "bullets": [],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "When we reach for it, and when we do not",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Reach for it",
+          "text": "When you need managed data services, broad regional coverage, or the deepest hiring pool of any cloud. The operational maturity of the core services is genuinely hard to match elsewhere."
+        },
+        {
+          "title": "Reach for it",
+          "text": "When compliance requires specific regional data residency and audit artefacts that already exist rather than ones a provider promises to produce."
+        },
+        {
+          "title": "Do not",
+          "text": "For a single small service with predictable load. A container on a boring host costs less and needs less of your attention than the equivalent on AWS."
+        },
+        {
+          "title": "Do not",
+          "text": "When nobody on the team will own the account structure. Unowned AWS estates accumulate cost and permissions faster than anything else in software."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "What we do",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Landing zones and account structure",
+          "text": "Multi-account organisation with separation by environment and blast radius, and guardrails applied centrally."
+        },
+        {
+          "title": "Migration to AWS",
+          "text": "Moving workloads in with a rollback path at each step, and an honest view of what should be rearchitected versus lifted."
+        },
+        {
+          "title": "Infrastructure as code",
+          "text": "Terraform or CDK, with drift detection, so the console is for looking rather than for changing."
+        },
+        {
+          "title": "Cost engineering",
+          "text": "Attribution by team and service first, then right-sizing, commitment purchases and removal of the spend nobody owns."
+        },
+        {
+          "title": "IAM and security posture",
+          "text": "Least-privilege roles, boundaries that hold under pressure, and logging that would actually support an investigation."
+        },
+        {
+          "title": "Serverless and container platforms",
+          "text": "Lambda, ECS or EKS chosen against your operational capacity rather than against a reference architecture."
+        }
+      ]
+    },
+    {
+      "kind": "generic",
+      "heading": "Cost is an architecture output",
+      "paragraphs": [
+        "AWS bills grow through architecture, not through pricing. Data transfer between availability zones, NAT gateway traffic, over-provisioned managed databases, and the storage of logs nobody queries typically account for more than any instance decision. Chasing per-instance savings while a cross-zone data path runs continuously is optimising the wrong line.",
+        "So we start with attribution. Until spend can be traced to a team and a workload, every optimisation is guesswork and nobody owns the outcome. Tagging and account separation come first; commitment purchases come last, once the shape of steady-state usage is actually known."
+      ],
+      "bullets": [
+        "Attribution before optimisation — tags and accounts that make spend ownable",
+        "Data transfer and NAT paths reviewed, since they are usually mispriced by accident",
+        "Right-sizing from observed usage, not from the original guess",
+        "Commitments purchased after steady state is understood, not before",
+        "Log retention tiered by whether anyone ever queries it"
+      ],
+      "images": []
+    },
+    {
+      "kind": "generic",
+      "heading": "Ground rules we work to",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "items": [
+        {
+          "title": "Infrastructure as code",
+          "text": "No console clicking in anything above a scratch account. If it is not in the repository, it does not exist."
+        },
+        {
+          "title": "Least privilege by default",
+          "text": "Roles scoped per workload. Wildcard permissions are a finding, not a shortcut."
+        },
+        {
+          "title": "Tagged at deploy",
+          "text": "Cost attribution enforced by the pipeline, because tagging policies applied afterwards never hold."
+        },
+        {
+          "title": "One landing zone",
+          "text": "Accounts, networking and guardrails established before workloads land, not retrofitted around them."
+        }
+      ]
+    },
+    {
+      "kind": "faq",
+      "heading": "Common questions",
+      "paragraphs": [],
+      "bullets": [],
+      "images": [],
+      "faqs": [
+        {
+          "q": "Should we lift and shift or rearchitect?",
+          "a": "Usually lift and shift first, then rearchitect what the bill or the roadmap justifies. Rearchitecting during a migration means two hard problems at once and no clean rollback. Expect the lift-and-shift bill to exceed the data centre it replaced — that is normal, and it is what funds the next step."
+        },
+        {
+          "q": "Lambda, ECS or EKS?",
+          "a": "By operational capacity as much as by workload. Lambda for event-driven and spiky work with minimal ops. ECS or Fargate for long-running services where you want containers without a control plane to run. EKS when you genuinely need Kubernetes and have someone to operate it — choosing it for portability you never exercise is a common and costly mistake."
+        },
+        {
+          "q": "Can you reduce our AWS bill?",
+          "a": "Usually, and typically more from architecture than from purchasing. First we make spend attributable, then find the structural costs — cross-zone transfer, idle environments, oversized databases, log retention. We would rather show you what is causing spend than quote a percentage saving before looking."
+        },
+        {
+          "q": "How do we avoid vendor lock-in?",
+          "a": "Partly by keeping business logic separate from provider APIs, and partly by accepting that some lock-in is a reasonable price for managed services that work. Avoiding every proprietary service usually means rebuilding it worse. The decision worth taking seriously is data gravity, which is what actually makes leaving expensive."
+        }
+      ]
+    }
+  ]
+}

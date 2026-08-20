@@ -52,9 +52,9 @@ function BudgetDropdown({
         type="button"
         onClick={() => setOpen((v) => !v)}
         className={cn(
-          "flex w-full items-center justify-between rounded-xl border bg-paper px-4 py-3 text-left outline-none transition-colors",
-          error ? "border-rose" : "border-line-strong",
-          open ? "border-accent ring-3 ring-accent/10" : "hover:border-accent/50"
+          "flex w-full items-center justify-between rounded-[4px] border bg-canvas px-4 py-3 text-left outline-none transition-colors",
+          error ? "border-accent-ink" : "border-line-strong",
+          open ? "border-ink" : "hover:border-line-strong"
         )}
       >
         <span className={cn("text-sm", value ? "text-ink" : "text-muted")}>
@@ -65,7 +65,7 @@ function BudgetDropdown({
 
       {/* dropdown panel */}
       {open && (
-        <div className="absolute left-0 right-0 top-full z-50 mt-1.5 overflow-hidden rounded-xl border border-line bg-surface shadow-[0_20px_48px_-12px_rgba(14,14,16,0.18)]">
+        <div className="absolute left-0 right-0 top-full z-50 mt-1.5 overflow-hidden rounded-[4px] border border-line bg-surface shadow-[0_20px_48px_-12px_rgba(14,14,16,0.18)]">
           {budgets.map((b) => (
             <button
               key={b}
@@ -74,8 +74,8 @@ function BudgetDropdown({
               className={cn(
                 "flex w-full items-center justify-between px-4 py-3 text-sm transition-colors",
                 value === b
-                  ? "bg-accent-soft font-medium text-accent"
-                  : "text-ink hover:bg-accent-soft/60 hover:text-accent"
+                  ? "bg-accent-soft font-medium text-accent-ink"
+                  : "text-ink hover:bg-accent-soft/60 hover:text-accent-ink"
               )}
             >
               {b}
@@ -111,8 +111,8 @@ export default function ContactForm() {
 
   if (sent) {
     return (
-      <div className="flex h-full flex-col items-start justify-center rounded-3xl border border-line bg-surface p-10">
-        <div className="bg-brand-gradient grid h-12 w-12 place-items-center rounded-full text-white">
+      <div className="flex h-full flex-col items-start justify-center rounded-[4px] border border-line bg-surface p-10">
+        <div className="grid h-12 w-12 place-items-center rounded-full bg-ink text-canvas">
           <Check className="h-6 w-6" />
         </div>
         <h3 className="mt-6 text-2xl font-medium tracking-tight text-ink">Message received.</h3>
@@ -131,8 +131,8 @@ export default function ContactForm() {
 
   const inputCls = (name: keyof Fields) =>
     cn(
-      "w-full rounded-xl border bg-paper px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-muted focus:border-accent focus:ring-3 focus:ring-accent/10",
-      errors[name] ? "border-rose" : "border-line-strong hover:border-accent/50"
+      "w-full rounded-[4px] border bg-canvas px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-muted focus:border-ink",
+      errors[name] ? "border-accent-ink" : "border-line-strong hover:border-ink/40"
     );
 
   const label = (name: keyof Fields, text: string) => (
@@ -145,12 +145,12 @@ export default function ContactForm() {
     setValues((v) => ({ ...v, [name]: e.target.value }));
 
   return (
-    <form onSubmit={onSubmit} noValidate className="rounded-3xl border border-line bg-surface p-8 md:p-10">
+    <form onSubmit={onSubmit} noValidate className="rounded-[4px] border border-line bg-surface p-8 md:p-10">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           {label("name", "Your name")}
           <input id="name" value={values.name} onChange={set("name")} className={inputCls("name")} placeholder="Jane Doe" />
-          {errors.name && <p className="mt-1.5 text-sm text-rose">{errors.name}</p>}
+          {errors.name && <p className="mt-1.5 text-sm text-accent-ink">{errors.name}</p>}
         </div>
         <div>
           {label("phone", "Phone (optional)")}
@@ -159,7 +159,7 @@ export default function ContactForm() {
         <div>
           {label("email", "Your email")}
           <input id="email" type="email" value={values.email} onChange={set("email")} className={inputCls("email")} placeholder="you@company.com" />
-          {errors.email && <p className="mt-1.5 text-sm text-rose">{errors.email}</p>}
+          {errors.email && <p className="mt-1.5 text-sm text-accent-ink">{errors.email}</p>}
         </div>
         <div>
           {label("budget", "Approximate budget")}
@@ -179,15 +179,15 @@ export default function ContactForm() {
       <div className="mt-5">
         {label("message", "Describe your project")}
         <textarea id="message" rows={5} value={values.message} onChange={set("message")} className={cn(inputCls("message"), "resize-none")} placeholder="What are you trying to build?" />
-        {errors.message && <p className="mt-1.5 text-sm text-rose">{errors.message}</p>}
+        {errors.message && <p className="mt-1.5 text-sm text-accent-ink">{errors.message}</p>}
       </div>
 
       <label className="mt-6 flex cursor-pointer items-center gap-3 text-sm text-ink-soft">
         <span
           onClick={() => setNda((v) => !v)}
           className={cn(
-            "grid h-5 w-5 place-items-center rounded-md border transition-colors",
-            nda ? "border-accent bg-accent text-white" : "border-line-strong"
+            "grid h-5 w-5 place-items-center rounded-[3px] border transition-colors",
+            nda ? "border-ink bg-ink text-canvas" : "border-line-strong"
           )}
         >
           {nda && <Check className="h-3.5 w-3.5" />}
